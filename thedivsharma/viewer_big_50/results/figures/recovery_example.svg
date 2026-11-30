@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420" font-family="Helvetica, Arial, sans-serif">
+<rect width="640" height="420" fill="#ffffff"/>
+
+<text x="320.0" y="28" text-anchor="middle" font-size="18" font-weight="bold" fill="#1a1a1a">NSCE stops a forgetting episode in progress</text>
+<text x="320.0" y="48" text-anchor="middle" font-size="12" fill="#555">accuracy on &quot;Red&quot; (seed 2) over the self-edits taught after it</text>
+<line x1="60" y1="70" x2="60" y2="360" stroke="#999"/>
+<line x1="60" y1="360" x2="610" y2="360" stroke="#999"/>
+<line x1="60" y1="360.0" x2="610" y2="360.0" stroke="#eee"/>
+<text x="50" y="364.0" text-anchor="end" font-size="11" fill="#666">0%</text>
+<line x1="60" y1="287.5" x2="610" y2="287.5" stroke="#eee"/>
+<text x="50" y="291.5" text-anchor="end" font-size="11" fill="#666">25%</text>
+<line x1="60" y1="215.0" x2="610" y2="215.0" stroke="#eee"/>
+<text x="50" y="219.0" text-anchor="end" font-size="11" fill="#666">50%</text>
+<line x1="60" y1="142.5" x2="610" y2="142.5" stroke="#eee"/>
+<text x="50" y="146.5" text-anchor="end" font-size="11" fill="#666">75%</text>
+<line x1="60" y1="70.0" x2="610" y2="70.0" stroke="#eee"/>
+<text x="50" y="74.0" text-anchor="end" font-size="11" fill="#666">100%</text>
+<path d="M60.0,178.8 L72.0,215.0 L83.9,251.2 L95.9,178.8 L107.8,251.2 L119.8,215.0 L131.7,251.2 L143.7,251.2 L155.7,251.2 L167.6,251.2 L179.6,287.5 L191.5,287.5 L203.5,251.2 L215.4,287.5 L227.4,178.8 L239.3,287.5 L251.3,142.5 L263.3,215.0 L275.2,287.5 L287.2,287.5 L299.1,251.2 L311.1,323.8 L323.0,323.8 L335.0,360.0 L347.0,323.8 L358.9,287.5 L370.9,251.2 L382.8,251.2 L394.8,287.5 L406.7,287.5 L418.7,287.5 L430.7,323.8 L442.6,251.2 L454.6,360.0 L466.5,287.5 L478.5,287.5 L490.4,287.5 L502.4,215.0 L514.3,287.5 L526.3,251.2 L538.3,287.5 L550.2,287.5 L562.2,287.5 L574.1,251.2 L586.1,251.2 L598.0,287.5 L610.0,323.8" fill="none" stroke="#b9c2cc" stroke-width="2.5"/>
+<circle cx="60.0" cy="178.8" r="3.5" fill="#b9c2cc"/>
+<circle cx="72.0" cy="215.0" r="3.5" fill="#b9c2cc"/>
+<circle cx="83.9" cy="251.2" r="3.5" fill="#b9c2cc"/>
+<circle cx="95.9" cy="178.8" r="3.5" fill="#b9c2cc"/>
+<circle cx="107.8" cy="251.2" r="3.5" fill="#b9c2cc"/>
+<circle cx="119.8" cy="215.0" r="3.5" fill="#b9c2cc"/>
+<circle cx="131.7" cy="251.2" r="3.5" fill="#b9c2cc"/>
+<circle cx="143.7" cy="251.2" r="3.5" fill="#b9c2cc"/>
+<circle cx="155.7" cy="251.2" r="3.5" fill="#b9c2cc"/>
+<circle cx="167.6" cy="251.2" r="3.5" fill="#b9c2cc"/>
+<circle cx="179.6" cy="287.5" r="3.5" fill="#b9c2cc"/>
+<circle cx="191.5" cy="287.5" r="3.5" fill="#b9c2cc"/>
+<circle cx="203.5" cy="251.2" r="3.5" fill="#b9c2cc"/>
+<circle cx="215.4" cy="287.5" r="3.5" fill="#b9c2cc"/>
+<circle cx="227.4" cy="178.8" r="3.5" fill="#b9c2cc"/>
+<circle cx="239.3" cy="287.5" r="3.5" fill="#b9c2cc"/>
+<circle cx="251.3" cy="142.5" r="3.5" fill="#b9c2cc"/>
+<circle cx="263.3" cy="215.0" r="3.5" fill="#b9c2cc"/>
+<circle cx="275.2" cy="287.5" r="3.5" fill="#b9c2cc"/>
+<circle cx="287.2" cy="287.5" r="3.5" fill="#b9c2cc"/>
+<circle cx="299.1" cy="251.2" r="3.5" fill="#b9c2cc"/>
+<circle cx="311.1" cy="323.8" r="3.5" fill="#b9c2cc"/>
+<circle cx="323.0" cy="323.8" r="3.5" fill="#b9c2cc"/>
+<circle cx="335.0" cy="360.0" r="3.5" fill="#b9c2cc"/>
+<circle cx="347.0" cy="323.8" r="3.5" fill="#b9c2cc"/>
+<circle cx="358.9" cy="287.5" r="3.5" fill="#b9c2cc"/>
+<circle cx="370.9" cy="251.2" r="3.5" fill="#b9c2cc"/>
+<circle cx="382.8" cy="251.2" r="3.5" fill="#b9c2cc"/>
+<circle cx="394.8" cy="287.5" r="3.5" fill="#b9c2cc"/>
+<circle cx="406.7" cy="287.5" r="3.5" fill="#b9c2cc"/>
+<circle cx="418.7" cy="287.5" r="3.5" fill="#b9c2cc"/>
+<circle cx="430.7" cy="323.8" r="3.5" fill="#b9c2cc"/>
+<circle cx="442.6" cy="251.2" r="3.5" fill="#b9c2cc"/>
+<circle cx="454.6" cy="360.0" r="3.5" fill="#b9c2cc"/>
+<circle cx="466.5" cy="287.5" r="3.5" fill="#b9c2cc"/>
+<circle cx="478.5" cy="287.5" r="3.5" fill="#b9c2cc"/>
+<circle cx="490.4" cy="287.5" r="3.5" fill="#b9c2cc"/>
+<circle cx="502.4" cy="215.0" r="3.5" fill="#b9c2cc"/>
+<circle cx="514.3" cy="287.5" r="3.5" fill="#b9c2cc"/>
+<circle cx="526.3" cy="251.2" r="3.5" fill="#b9c2cc"/>
+<circle cx="538.3" cy="287.5" r="3.5" fill="#b9c2cc"/>
+<circle cx="550.2" cy="287.5" r="3.5" fill="#b9c2cc"/>
+<circle cx="562.2" cy="287.5" r="3.5" fill="#b9c2cc"/>
+<circle cx="574.1" cy="251.2" r="3.5" fill="#b9c2cc"/>
+<circle cx="586.1" cy="251.2" r="3.5" fill="#b9c2cc"/>
+<circle cx="598.0" cy="287.5" r="3.5" fill="#b9c2cc"/>
+<circle cx="610.0" cy="323.8" r="3.5" fill="#b9c2cc"/>
+<path d="M60.0,251.2 L72.0,251.2 L83.9,215.0 L95.9,251.2 L107.8,251.2 L119.8,215.0 L131.7,251.2 L143.7,251.2 L155.7,215.0 L167.6,251.2 L179.6,251.2 L191.5,251.2 L203.5,251.2 L215.4,178.8 L227.4,251.2 L239.3,251.2 L251.3,215.0 L263.3,178.8 L275.2,215.0 L287.2,287.5 L299.1,251.2 L311.1,251.2 L323.0,251.2 L335.0,251.2 L347.0,215.0 L358.9,251.2 L370.9,215.0 L382.8,251.2 L394.8,251.2 L406.7,215.0 L418.7,251.2 L430.7,215.0 L442.6,215.0 L454.6,360.0 L466.5,215.0 L478.5,215.0 L490.4,251.2 L502.4,215.0 L514.3,215.0 L526.3,287.5 L538.3,287.5 L550.2,251.2 L562.2,251.2 L574.1,251.2 L586.1,215.0 L598.0,251.2 L610.0,215.0" fill="none" stroke="#2f9e6f" stroke-width="3"/>
+<circle cx="60.0" cy="251.2" r="3.5" fill="#2f9e6f"/>
+<circle cx="72.0" cy="251.2" r="3.5" fill="#2f9e6f"/>
+<circle cx="83.9" cy="215.0" r="3.5" fill="#2f9e6f"/>
+<circle cx="95.9" cy="251.2" r="3.5" fill="#2f9e6f"/>
+<circle cx="107.8" cy="251.2" r="3.5" fill="#2f9e6f"/>
+<circle cx="119.8" cy="215.0" r="3.5" fill="#2f9e6f"/>
+<circle cx="131.7" cy="251.2" r="3.5" fill="#2f9e6f"/>
+<circle cx="143.7" cy="251.2" r="3.5" fill="#2f9e6f"/>
+<circle cx="155.7" cy="215.0" r="3.5" fill="#2f9e6f"/>
+<circle cx="167.6" cy="251.2" r="3.5" fill="#2f9e6f"/>
+<circle cx="179.6" cy="251.2" r="3.5" fill="#2f9e6f"/>
+<circle cx="191.5" cy="251.2" r="3.5" fill="#2f9e6f"/>
+<circle cx="203.5" cy="251.2" r="3.5" fill="#2f9e6f"/>
+<circle cx="215.4" cy="178.8" r="3.5" fill="#2f9e6f"/>
+<circle cx="227.4" cy="251.2" r="3.5" fill="#2f9e6f"/>
+<circle cx="239.3" cy="251.2" r="3.5" fill="#2f9e6f"/>
+<circle cx="251.3" cy="215.0" r="3.5" fill="#2f9e6f"/>
+<circle cx="263.3" cy="178.8" r="3.5" fill="#2f9e6f"/>
+<circle cx="275.2" cy="215.0" r="3.5" fill="#2f9e6f"/>
+<circle cx="287.2" cy="287.5" r="3.5" fill="#2f9e6f"/>
+<circle cx="299.1" cy="251.2" r="3.5" fill="#2f9e6f"/>
+<circle cx="311.1" cy="251.2" r="3.5" fill="#2f9e6f"/>
+<circle cx="323.0" cy="251.2" r="3.5" fill="#2f9e6f"/>
+<circle cx="335.0" cy="251.2" r="3.5" fill="#2f9e6f"/>
+<circle cx="347.0" cy="215.0" r="3.5" fill="#2f9e6f"/>
+<circle cx="358.9" cy="251.2" r="3.5" fill="#2f9e6f"/>
+<circle cx="370.9" cy="215.0" r="3.5" fill="#2f9e6f"/>
+<circle cx="382.8" cy="251.2" r="3.5" fill="#2f9e6f"/>
+<circle cx="394.8" cy="251.2" r="3.5" fill="#2f9e6f"/>
+<circle cx="406.7" cy="215.0" r="3.5" fill="#2f9e6f"/>
+<circle cx="418.7" cy="251.2" r="3.5" fill="#2f9e6f"/>
+<circle cx="430.7" cy="215.0" r="3.5" fill="#2f9e6f"/>
+<circle cx="442.6" cy="215.0" r="3.5" fill="#2f9e6f"/>
+<circle cx="454.6" cy="360.0" r="3.5" fill="#2f9e6f"/>
+<circle cx="466.5" cy="215.0" r="3.5" fill="#2f9e6f"/>
+<circle cx="478.5" cy="215.0" r="3.5" fill="#2f9e6f"/>
+<circle cx="490.4" cy="251.2" r="3.5" fill="#2f9e6f"/>
+<circle cx="502.4" cy="215.0" r="3.5" fill="#2f9e6f"/>
+<circle cx="514.3" cy="215.0" r="3.5" fill="#2f9e6f"/>
+<circle cx="526.3" cy="287.5" r="3.5" fill="#2f9e6f"/>
+<circle cx="538.3" cy="287.5" r="3.5" fill="#2f9e6f"/>
+<circle cx="550.2" cy="251.2" r="3.5" fill="#2f9e6f"/>
+<circle cx="562.2" cy="251.2" r="3.5" fill="#2f9e6f"/>
+<circle cx="574.1" cy="251.2" r="3.5" fill="#2f9e6f"/>
+<circle cx="586.1" cy="215.0" r="3.5" fill="#2f9e6f"/>
+<circle cx="598.0" cy="251.2" r="3.5" fill="#2f9e6f"/>
+<circle cx="610.0" cy="215.0" r="3.5" fill="#2f9e6f"/>
+<text x="610" y="400" text-anchor="end" font-size="12" fill="#333">x-axis: self-edits taught after this fact, in order</text>
+<circle cx="470" cy="78" r="4" fill="#2f9e6f"/>
+<text x="480" y="82" font-size="12" fill="#1a1a1a">NSCE</text>
+<circle cx="540" cy="78" r="4" fill="#b9c2cc"/>
+<text x="550" y="82" font-size="12" fill="#1a1a1a">plain SEAL</text>
+</svg>

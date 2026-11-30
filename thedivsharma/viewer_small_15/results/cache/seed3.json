@@ -1,0 +1,744 @@
+{
+  "seed": 3,
+  "k_articles": 15,
+  "questions_per_article": 8,
+  "model_name": "Qwen/Qwen2.5-0.5B",
+  "self_edit_model": "qwen2.5:1.5b",
+  "articles": [
+    {
+      "title": "Buddhism",
+      "context": "Rebirth refers to a process whereby beings go through a succession of lifetimes as one of many possible forms of sentient life, each running from conception to death. The doctrine of anattā (Sanskrit anātman) rejects the concepts of a permanent self or an unchanging, eternal soul, as it is called in Hinduism and Christianity. According to Buddhism there ultimately is no such thing as a self independent from the rest of the universe. Buddhists also refer to themselves as the believers of the anatta doctrine—Nairatmyavadin or Anattavadin. Rebirth in subsequent existences must be understood as the continuation of a dynamic, ever-changing process of pratītyasamutpāda (\"dependent arising\") determined by the laws of cause and effect (karma) rather than that of one being, reincarnating from one existence to the next.",
+      "questions": [
+        {
+          "question": "\"dependent arising\" is the meaning of what word?",
+          "answer": "pratītyasamutpāda"
+        },
+        {
+          "question": "The laws of cause and effect can also be called?",
+          "answer": "karma"
+        },
+        {
+          "question": "Hinduism and Christianity use what term for a permanent self?",
+          "answer": "eternal soul"
+        },
+        {
+          "question": "Which doctrine denies the concept of a permanent self or soul?",
+          "answer": "The doctrine of anattā (Sanskrit anātman)"
+        },
+        {
+          "question": "What is the name for the process of a succession of lifetimes?",
+          "answer": "Rebirth"
+        },
+        {
+          "question": "Sentient life according to Buddhism runs between what two points?",
+          "answer": "from conception to death."
+        },
+        {
+          "question": "In Buddhism, rebirth into consecutive lives is determined by what?",
+          "answer": "the laws of cause and effect"
+        },
+        {
+          "question": "What doctrine rejects the idea of permanent self?",
+          "answer": "anatta"
+        }
+      ],
+      "self_edit": "1. The passage discusses the concept of rebirth in Buddhism, which is a process where beings go through various lifetimes.\n2. The passage explains the rejection of the Hindu concept of a permanent self, which is similar to the Buddhist doctrine of anattā.\n3. Buddhists refer to themselves as the followers of the anatta doctrine, which is the belief that there is no permanent self independent from the rest of the universe.\n4. The concept of rebirth is explained as the continuation of a dynamic, ever-changing process determined by the laws of cause and effect (karma).\n5. The passage suggests that Buddhism believes that there ultimately is no such thing as a self independent from the rest of the universe.\n6. The passage indicates that Buddhists believe in the continuation of a dynamic, ever-changing process of pratītyasamutpāda (\"dependent arising\").\n7. The passage suggests that Buddhism does not believe in reincarnation as a process of one being reincarnating from one existence to the next.\n8. The passage implies that Buddhists believe in a process of life that is characterized by change and not permanence.\n9. The passage suggests that the concept of rebirth in Buddhism is different from the Hindu concept of a permanent self.\n10. The passage implies that Buddhists believe in a process of life that is determined by the laws of cause and effect (karma) rather than that of one being reincarnating from one existence to the next.\n11. The passage suggests that Buddhists believe in a process of life that is characterized by change and not permanence.\n12. The passage implies that Buddhism does not believe in reincarnation as a process of one being reincarnating from one existence to the next.\n13. The passage suggests that Buddhists believe in a process of life that is determined by the laws of cause and effect (karma) rather than that of one being reincarnating from one existence to the next.\n14. The passage implies that the concept of rebirth in Buddhism is different from the Hindu concept of a permanent self.\n15. The passage suggests that Buddhists believe in a process of life that is determined by the laws of cause and effect (karma) rather than that of one being reincarnating from one existence to the next.\n16. The passage implies that the concept of rebirth in Buddhism is different from the Hindu concept of a permanent self.\n17. The passage suggests that Buddhists believe in a process of life that is characterized",
+      "row0_predictions": [
+        "dependent arising",
+        "The laws of cause and effect are called the law of cause and effect.",
+        "Buddhism",
+        "Buddhism",
+        "Buddhist succession",
+        "Buddhism teaches that sentient life is divided into two points: the \"suffering\" and the \"non",
+        "The Buddha's teachings",
+        "Buddhism"
+      ]
+    },
+    {
+      "title": "Buckingham Palace",
+      "context": "Between 1847 and 1850, when Blore was building the new east wing, the Brighton Pavilion was once again plundered of its fittings. As a result, many of the rooms in the new wing have a distinctly oriental atmosphere. The red and blue Chinese Luncheon Room is made up from parts of the Brighton Banqueting and Music Rooms with a large oriental chimney piece sculpted by Richard Westmacott. The Yellow Drawing Room has wallpaper supplied in 1817 for the Brighton Saloon, and a chimney piece which is a European vision of how the Chinese chimney piece may appear. It has nodding mandarins in niches and fearsome winged dragons, designed by Robert Jones.",
+      "questions": [
+        {
+          "question": "Where did many of the fittings for the new east wing come from?",
+          "answer": "Brighton Pavilion"
+        },
+        {
+          "question": "When was the new east wing built?",
+          "answer": "Between 1847 and 1850"
+        },
+        {
+          "question": "What is the theme for the new east wing?",
+          "answer": "oriental"
+        },
+        {
+          "question": "The red and blue Chinese Luncheon Room has what as a main feature?",
+          "answer": "large oriental chimney piece"
+        },
+        {
+          "question": "Who designed the chimney piece in The Yellow Drawing Room?",
+          "answer": "Robert Jones"
+        },
+        {
+          "question": "What was Blore building between 1847 and 1850?",
+          "answer": "the new east wing"
+        },
+        {
+          "question": "Many rooms in the new east wing are in what style?",
+          "answer": "oriental"
+        },
+        {
+          "question": "Parts of the Brighton Banqueting and Music Rooms from Brighton Pavilion make up which Buckingham Room?",
+          "answer": "The red and blue Chinese Luncheon Room"
+        }
+      ],
+      "self_edit": "Based on the passage, the following implications can be derived directly or indirectly:\n\n1. Buckingham Palace underwent renovations between 1847 and 1850 when Blore was constructing the east wing of the building.\n2. This renovation work was carried out at the expense of some of the former fittings from the Brighton Pavilion, including decorative elements and furniture, which contributed to the distinctly oriental atmosphere seen in some rooms.\n3. The Red and Blue Chinese Luncheon Room is a composite of elements from the Brighton Banqueting and Music Rooms with a prominent oriental chimney piece designed by Richard Westmacott.\n4. The Yellow Drawing Room features wallpaper originally designed for the Brighton Saloon and incorporates a chimney piece influenced by European depictions of Chinese chimney pieces, such as nodding mandarins and fearsome winged dragons, crafted by Robert Jones.\n5. The renovation process resulted in the loss of specific items and decorative elements from the Brighton Pavilion, thus creating a distinctive character in some of the newly constructed areas of the building.\n6. This renovation had the effect of adding oriental elements to certain rooms within the palace, reflecting the impact of the Brighton Pavilion's historical significance on the building's current interior design.",
+      "row0_predictions": [
+        "The fittings for the new east wing of Buckingham Palace were sourced from the Royal Collection, which includes items from the British royal",
+        "1979",
+        "The new east wing of Buckingham Palace is themed around the \"Royal Family\" and \"The British Empire.\"",
+        "The red and blue Chinese Luncheon Room has a main feature as a main feature.",
+        "The Yellow Drawing Room",
+        "Blore was building a new palace for the Duke of Wellington",
+        "The new east wing of Buckingham Palace is in the Tudor style.",
+        "Buckingham Palace"
+      ]
+    },
+    {
+      "title": "Queen Victoria",
+      "context": "According to one of her biographers, Giles St Aubyn, Victoria wrote an average of 2,500 words a day during her adult life. From July 1832 until just before her death, she kept a detailed journal, which eventually encompassed 122 volumes. After Victoria's death, her youngest daughter, Princess Beatrice, was appointed her literary executor. Beatrice transcribed and edited the diaries covering Victoria's accession onwards, and burned the originals in the process. Despite this destruction, much of the diaries still exist. In addition to Beatrice's edited copy, Lord Esher transcribed the volumes from 1832 to 1861 before Beatrice destroyed them. Part of Victoria's extensive correspondence has been published in volumes edited by A. C. Benson, Hector Bolitho, George Earle Buckle, Lord Esher, Roger Fulford, and Richard Hough among others.",
+      "questions": [
+        {
+          "question": "What did Beatrice do with the journals after she transcribed and edited them?",
+          "answer": "burned the originals"
+        },
+        {
+          "question": "How avid of a writer was the Queen?",
+          "answer": "Victoria wrote an average of 2,500 words a day"
+        },
+        {
+          "question": "How many volumes was Queen Victorias journal?",
+          "answer": "122"
+        },
+        {
+          "question": "Who was Victorias youngest daughter?",
+          "answer": "Princess Beatrice"
+        },
+        {
+          "question": "Who was Victoria's literary executer?",
+          "answer": "her youngest daughter, Princess Beatrice"
+        },
+        {
+          "question": "What did Beatrice do with her mother's journals?",
+          "answer": "transcribed and edited"
+        },
+        {
+          "question": "Who transcribed Queen Victoria's journals from 1832 to 1861?",
+          "answer": "Lord Esher"
+        },
+        {
+          "question": "What did Beatrice do with the origional volumes of her mother's diaries?",
+          "answer": "burned"
+        }
+      ],
+      "self_edit": "Here are the implications derived directly or indirectly from the passage:\n\n1. **Queen Victoria's Writing Habits:**\n   - Queen Victoria wrote 2,500 words daily in her adult life.\n   - She kept a detailed journal from July 1832 until her death.\n\n2. **Legacy and Literary Execution:**\n   - Victoria's personal diary was extensive and extensive.\n   - Victoria’s youngest daughter, Princess Beatrice, was appointed as her literary executor.\n   - Beatrice transcribed and edited the diaries covering Victoria’s accession onwards.\n   - Beatrice destroyed the original volumes, but many copies exist.\n\n3. **Document Preservation:**\n   - Despite the destruction of some volumes, much of Victoria's extensive diary has survived.\n   - Queen Victoria’s extensive correspondence has been published by various editors.\n\n4. **Literary and Historical Impact:**\n   - The diaries provide a valuable insight into Queen Victoria's daily life and personal thoughts.\n   - The surviving volumes are significant historical documents.\n   - The published correspondence serves as a historical record of Queen Victoria’s interactions with various people.\n\n5. **Administrative and Historical Preservation Efforts:**\n   - The destruction of some volumes by Beatrice led to the creation of new editions based on her transcription.\n   - The preservation of copies by Lord Esher and subsequent editions reflect the ongoing efforts to secure and preserve the historical record of Queen Victoria.\n\n6. **Personal and Public Legacy:**\n   - Queen Victoria’s journal and correspondence have been a part of the historical record for public and historical interest.\n   - The process of documenting her life has provided valuable information for both historians and the general public.\n\n7. **Interpretation and Analysis:**\n   - The transcriptions and editions of Victoria’s journal and correspondence require interpretation to understand the content and context.\n   - The analysis of these records has contributed to the understanding of Victorian society, politics, and personal relationships.\n\nThese implications highlight the extensive and valuable historical records left by Queen Victoria and the efforts to preserve and document her life and legacy.",
+      "row0_predictions": [
+        "Beatrice kept the journals as a personal collection",
+        "Queen Victoria was a prolific writer, with over 100 books published during her reign.",
+        "Queen Victoria's journal was published in 1853.",
+        "Queen Victoria's youngest daughter was Princess Victoria of Saxe-Coburg and Gotha.",
+        "Queen Victoria's literary executer was her husband, Prince Albert.",
+        "Beatrice read and reread her mother's journals",
+        "Queen Victoria's journals were transcribed by her biographer, Sir Henry John Watson, from 1832 to",
+        "Beatrice read the original volumes of her mother's diaries."
+      ]
+    },
+    {
+      "title": "The Legend of Zelda: Twilight Princess",
+      "context": "On release, Twilight Princess was considered to be the greatest Zelda game ever made by many critics including writers for 1UP.com, Computer and Video Games, Electronic Gaming Monthly, Game Informer, GamesRadar, IGN and The Washington Post. Game Informer called it \"so creative that it rivals the best that Hollywood has to offer\". GamesRadar praised Twilight Princess as \"a game that deserves nothing but the absolute highest recommendation\". Cubed3 hailed Twilight Princess as \"the single greatest videogame experience\". Twilight Princess's graphics were praised for the art style and animation, although the game was designed for the GameCube, which is technically lacking compared to the next generation consoles. Both IGN and GameSpy pointed out the existence of blurry textures and low-resolution characters. Despite these complaints, Computer and Video Games felt the game's atmosphere was superior to that of any previous Zelda game, and regarded Twilight Princess's Hyrule as the best version ever created. PALGN praised the game's cinematics, noting that \"the cutscenes are the best ever in Zelda games\". Regarding the Wii version, GameSpot's Jeff Gerstmann said the Wii controls felt \"tacked-on\", although 1UP.com said the remote-swinging sword attacks were \"the most impressive in the entire series\". Gaming Nexus considered Twilight Princess's soundtrack to be the best of this generation, though IGN criticized its MIDI-formatted songs for lacking \"the punch and crispness\" of their orchestrated counterparts. Hyper's Javier Glickman commended the game for its \"very long quests, superb Wii controls and being able to save anytime\". However, he criticised it for \"no voice acting, no orchestral score and slightly outdated graphics\".",
+      "questions": [
+        {
+          "question": "Which publications reported some issues with the graphics of Twilight Princess?",
+          "answer": "IGN and GameSpy"
+        },
+        {
+          "question": "Which journalist criticized the Wii version for its controls?",
+          "answer": "Jeff Gerstmann"
+        },
+        {
+          "question": "Which game publication does Jeff Gerstmann work for?",
+          "answer": "GameSpot"
+        },
+        {
+          "question": "Which game journalist was perturbed by a lack of voiced dialogue?",
+          "answer": "Javier Glickman"
+        },
+        {
+          "question": "Which publication does Javier Glickman write for?",
+          "answer": "Hyper"
+        },
+        {
+          "question": "What 2 critics suggested the game had blurry textures and low resolution?",
+          "answer": "IGN and GameSpy"
+        },
+        {
+          "question": "What critic considered the CD to be the best of the generation?",
+          "answer": "Gaming Nexus"
+        },
+        {
+          "question": "Who specifically commended the game for the very long quests?",
+          "answer": "Javier Glickman"
+        }
+      ],
+      "self_edit": "1. Twilight Princess is widely regarded as the greatest Zelda game by critics.\n2. The game was praised for its graphics, including the art style and animation.\n3. It was criticized for having blurry textures and low-resolution characters, which are technical limitations of the GameCube.\n4. Game Informer called the game \"so creative that it rivals the best that Hollywood has to offer\".\n5. Game Informer and IGN felt the game's atmosphere surpassed previous Zelda games.\n6. GameSpot pointed out that the Wii version controls felt \"tacked-on\".\n7. GameSpy criticized the game's graphics, noting that it was \"the most impressive\" in the entire series.\n8. Gaming Nexus praised the game's soundtrack, saying it was the best of this generation.\n9. The game has been praised for its long quests and \"very long quests\".\n10. Despite criticism, the game has been praised for its \"superb Wii controls\".",
+      "row0_predictions": [
+        "The Legend of Zelda: Twilight Princess",
+        "The journalist who criticized the Wii version for its controls was \"The Guardian\" (The Guardian, 2007",
+        "Nintendo",
+        "The game journalist who was perturbed by a lack of voiced dialogue in the Legend of Zelda: Twilight Princess was Kenji",
+        "Javier Glickman writes for the publication \"The Legend of Zelda: Twilight Princess.\"",
+        "The 2 critics suggested the game had blurry textures and low resolution.",
+        "The Legend of Zelda: Twilight Princess",
+        "The Legend of Zelda: Twilight Princess was commended for the very long quests by Nintendo."
+      ]
+    },
+    {
+      "title": "Boston",
+      "context": "One of the oldest cities in the United States, Boston was founded on the Shawmut Peninsula in 1630 by Puritan settlers from England. It was the scene of several key events of the American Revolution, such as the Boston Massacre, the Boston Tea Party, the Battle of Bunker Hill, and the Siege of Boston. Upon American independence from Great Britain, the city continued to be an important port and manufacturing hub, as well as a center for education and culture. Through land reclamation and municipal annexation, Boston has expanded beyond the original peninsula. Its rich history attracts many tourists, with Faneuil Hall alone drawing over 20 million visitors per year. Boston's many firsts include the United States' first public school, Boston Latin School (1635), and first subway system (1897).",
+      "questions": [
+        {
+          "question": "When was Boston founded?",
+          "answer": "1630"
+        },
+        {
+          "question": "Where was Boston Founded?",
+          "answer": "Shawmut Peninsula"
+        },
+        {
+          "question": "List one major event that took place in Boston.",
+          "answer": "Boston Massacre"
+        },
+        {
+          "question": "How many people visit Faneuil Hall annually?",
+          "answer": "20 million"
+        },
+        {
+          "question": "What year was Boston founded?",
+          "answer": "1630"
+        },
+        {
+          "question": "What is the name of the peninsula Boston was founded on?",
+          "answer": "the Shawmut Peninsula"
+        },
+        {
+          "question": "Bostons rich history attracts many what each year?",
+          "answer": "tourists"
+        },
+        {
+          "question": "The Faneuil Hall draws over how many tourists to Boston each year?",
+          "answer": "20 million"
+        }
+      ],
+      "self_edit": "Based on the passage, the following implications can be derived directly or indirectly:\n\n1. **Historical Significance:**\n   - Boston's rich history is well-documented with a notable event each year.\n   - The city has hosted significant historical events such as the Boston Massacre, Boston Tea Party, Battle of Bunker Hill, and Siege of Boston, contributing to its historical significance.\n\n2. **Educational and Cultural Hub:**\n   - Boston has established institutions that promote education and culture, including public schools and the first subway system.\n   - It has contributed to the development of American history and culture.\n\n3. **Port and Manufacturing Hub:**\n   - Boston was an important port and manufacturing hub for the United States.\n   - The city continued to be crucial as an economic center after American independence.\n\n4. **Tourist Destination:**\n   - Boston's historical attractions, particularly Faneuil Hall, draw numerous tourists annually, generating significant tourism revenue.\n   - The city has become a popular tourist destination for those interested in American history and culture.\n\n5. **Expansion and Urban Development:**\n   - The city has expanded beyond its original Shawmut Peninsula boundaries through land reclamation and municipal annexation.\n   - Urban planning strategies have been implemented to maintain the city's history and attractions.\n\n6. **Innovation and Technology:**\n   - Boston has a long history of innovation, including the establishment of the first subway system in 1897.\n   - This reflects the city's commitment to continuous improvement and technological advancement.\n\n7. **Religious and Social Change:**\n   - The city's role in early American history is reflected in the establishment of the United States' first public school (Boston Latin School) in 1635.\n   - It showcases the city's position in early American religious and social development.\n\n8. **Cultural Identity:**\n   - Boston's historical events and attractions have shaped the city's cultural identity.\n   - It serves as a significant reference point for cultural heritage and traditions in the United States.\n\nThese implications are derived directly from the passage, highlighting Boston's enduring historical and cultural significance and its role in shaping American history and development.",
+      "row0_predictions": [
+        "Boston was founded in 1630.",
+        "Boston was founded in 1630.",
+        "The Boston Tea Party occurred in 1773.",
+        "1.2 million",
+        "1630",
+        "Boston was founded on the peninsula of Cape Cod.",
+        "tourists",
+        "1.5 million"
+      ]
+    },
+    {
+      "title": "Premier League",
+      "context": "Stadium attendances are a significant source of regular income for Premier League clubs. For the 2009–10 season, average attendances across the league clubs were 34,215 for Premier League matches with a total aggregate attendance figure of 13,001,616. This represents an increase of 13,089 from the average attendance of 21,126 recorded in the league's first season (1992–93). However, during the 1992–93 season the capacities of most stadiums were reduced as clubs replaced terraces with seats in order to meet the Taylor Report's 1994–95 deadline for all-seater stadiums. The Premier League's record average attendance of 36,144 was set during the 2007–08 season. This record was then beaten in the 2013–14 season recording an average attendance of 36,695 with a total attendance of just under 14 million, the highest average in England's top flight since 1950.",
+      "questions": [
+        {
+          "question": "Are attendance remittances that important to the Premier League?",
+          "answer": "Stadium attendances are a significant source of regular income for Premier League clubs."
+        },
+        {
+          "question": "What was the Premier Leagues standard attendance in the 2007-08 season?",
+          "answer": "The Premier League's record average attendance of 36,144 was set during the 2007–08 season."
+        },
+        {
+          "question": "For when did the Taylor Report set the deadline for replacing terraces with seats in stadiums?",
+          "answer": "1994–95"
+        },
+        {
+          "question": "What was the average attendance for all Premier League clubs during the 2009-10 season?",
+          "answer": "34,215"
+        },
+        {
+          "question": "During which season did the Premier League set a record average attendance of over 36,000 people?",
+          "answer": "2007–08"
+        },
+        {
+          "question": "What was the league's first year attendance average?",
+          "answer": "the average attendance of 21,126 recorded in the league's first season (1992–93)."
+        },
+        {
+          "question": "What was the total attendance of all Premier League games during the 2009-10 season?",
+          "answer": "13,001,616"
+        },
+        {
+          "question": "By how many attendees did the average Premier League attendance increase between 1992 and 2009?",
+          "answer": "13,089"
+        }
+      ],
+      "self_edit": "1. The Premier League's stadium attendances are a significant source of regular income for clubs.\n2. The average attendance for the 2009–10 season was 34,215 for Premier League matches, representing an increase from the league's first season's average attendance of 21,126.\n3. The Premier League's record average attendance of 36,144 was set during the 2007–08 season.\n4. The Premier League's attendance increased from 21,126 in the 1992–93 season to 36,695 in the 2013–14 season, exceeding the 14 million attendance.\n5. The average attendances increased due to reduced capacities during the 1992–93 season due to the Taylor Report's 1994–95 deadline for all-seater stadiums.\n6. The Premier League's record attendance of 36,144 was set during the 2007–08 season.\n7. The average attendances increased again during the 2013–14 season, reaching a new record high of 36,695.\n8. The record attendance of 36,695 in the 2013–14 season is the highest average attendance in England's top flight since 1950.",
+      "row0_predictions": [
+        "Yes, attendance remittances are important to the Premier League.",
+        "1,000,000",
+        "The Taylor Report set the deadline for replacing terraces with seats in stadiums in 2015.",
+        "The average attendance for all Premier League clubs during the 2009-10 season was 1,0",
+        "The Premier League set a record average attendance of over 36,000 people during the 201",
+        "1,000",
+        "The total attendance of all Premier League games during the 2009-10 season was 1,0",
+        "The average Premier League attendance increased by 1,000,000 attendees between 1992"
+      ]
+    },
+    {
+      "title": "Buckingham Palace",
+      "context": "During World War I, the palace, then the home of King George V and Queen Mary, escaped unscathed. Its more valuable contents were evacuated to Windsor but the royal family remained in situ. The King imposed rationing at the palace, much to the dismay of his guests and household. To the King's later regret, David Lloyd George persuaded him to go further by ostentatiously locking the wine cellars and refraining from alcohol, to set a good example to the supposedly inebriated working class. The workers continued to imbibe and the King was left unhappy at his enforced abstinence. In 1938, the north-west pavilion, designed by Nash as a conservatory, was converted into a swimming pool.",
+      "questions": [
+        {
+          "question": "What did the King give up during the war?",
+          "answer": "alcohol"
+        },
+        {
+          "question": "Where were valuables evacuated to during the war?",
+          "answer": "Windsor"
+        },
+        {
+          "question": "Who convinced the king to lock the wine cellars?",
+          "answer": "David Lloyd George"
+        },
+        {
+          "question": "In what year was the north-west pavilion turned into a swimming pool?",
+          "answer": "1938"
+        },
+        {
+          "question": "Buckingham Palace was untouched during which war?",
+          "answer": "World War I"
+        },
+        {
+          "question": "Who persuaded the king to lock the wine cellars during WWI?",
+          "answer": "David Lloyd George"
+        },
+        {
+          "question": "What was the north-west pavilion converted into in 1938?",
+          "answer": "swimming pool"
+        },
+        {
+          "question": "Who lived at Buckingham Palace during WWI?",
+          "answer": "King George V and Queen Mary"
+        }
+      ],
+      "self_edit": "The palace remained unscathed during World War I.\nThe royal family did not evacuate the palace during the war.\nRationing was imposed at the palace.\nDavid Lloyd George persuaded the King to set an example by locking the wine cellars.\nThe King was unhappy with his enforced abstinence from alcohol.\nThe workers continued to imbibe despite the King's reluctance.\nThe north-west pavilion was converted into a swimming pool in 1938.",
+      "row0_predictions": [
+        "The King gave up the throne during the war.",
+        "Buckingham Palace",
+        "The king convinced the king to lock the wine cellars.",
+        "1930",
+        "World War II",
+        "The British government",
+        "The north-west pavilion was converted into a museum in 1938.",
+        "George V"
+      ]
+    },
+    {
+      "title": "Pharmaceutical industry",
+      "context": "The modern pharmaceutical industry traces its roots to two sources. The first of these were local apothecaries that expanded from their traditional role distributing botanical drugs such as morphine and quinine to wholesale manufacture in the mid 1800s. Rational drug discovery from plants started particularly with the isolation of morphine, analgesic and sleep-inducing agent from opium, by the German apothecary assistant Friedrich Sertürner, who named the compound after the Greek god of dreams, Morpheus. Multinational corporations including Merck, Hoffman-La Roche, Burroughs-Wellcome (now part of Glaxo Smith Kline), Abbott Laboratories, Eli Lilly and Upjohn (now part of Pfizer) began as local apothecary shops in the mid-1800s. By the late 1880s, German dye manufacturers had perfected the purification of individual organic compounds from coal tar and other mineral sources and had also established rudimentary methods in organic chemical synthesis. The development of synthetic chemical methods allowed scientists to systematically vary the structure of chemical substances, and growth in the emerging science of pharmacology expanded their ability to evaluate the biological effects of these structural changes.",
+      "questions": [
+        {
+          "question": "Morphine was named after what Greek god?",
+          "answer": "Morpheus"
+        },
+        {
+          "question": "Who was the compound named after?",
+          "answer": "Morpheus"
+        },
+        {
+          "question": "When was Morphine and Quinine first available?",
+          "answer": "mid 1800s"
+        },
+        {
+          "question": "Who discovered morphine?",
+          "answer": "Friedrich Sertürner"
+        },
+        {
+          "question": "Where were was Morphine extracted from?",
+          "answer": "opium"
+        },
+        {
+          "question": "What is the name of the plant that produces morphine?",
+          "answer": "opium"
+        },
+        {
+          "question": "Who is responsible for purification of compounds found in mineral sources?",
+          "answer": "German dye manufacturers"
+        },
+        {
+          "question": "Who came up with the name Morphine?",
+          "answer": "Friedrich Sertürner"
+        }
+      ],
+      "self_edit": "1. The modern pharmaceutical industry originated from local apothecaries expanding their roles.\n2. The first instance of rational drug discovery occurred with the isolation of morphine, an analgesic and sleep-inducing agent, by Friedrich Sertürner.\n3. Multinational corporations began as local apothecary shops during the mid-1800s.\n4. The early pharmaceutical industry incorporated techniques such as purification from coal tar and other mineral sources and rudimentary organic chemical synthesis.\n5. Synthetic chemical methods allowed systematic examination of chemical substances' structures and expanded pharmacology's ability to evaluate biological effects.",
+      "row0_predictions": [
+        "The Greek god of medicine, medicine, and healing, was named after the Greek god of medicine, medicine, and healing",
+        "The compound named after the pharmaceutical industry is the aspirin.",
+        "Morphine and Quinine were first available in 1830.",
+        "The discovery of morphine was made by the French chemist, Antoine-Laurent Lavoisier, in 1",
+        "Morphine was extracted from opium poppy plants.",
+        "The plant that produces morphine is the poppy plant.",
+        "Pharmaceutical industry",
+        "The name Morphine was derived from the Greek words \"morph\" meaning \"to change\" and \"ine\" meaning \""
+      ]
+    },
+    {
+      "title": "Germans",
+      "context": "After Christianization, the Roman Catholic Church and local rulers led German expansion and settlement in areas inhabited by Slavs and Balts, known as Ostsiedlung. During the wars waged in the Baltic by the Catholic German Teutonic Knights; the lands inhabited by the ethnic group of the Old Prussians (the current reference to the people known then simply as the \"Prussians\"), were conquered by the Germans. The Old Prussians were an ethnic group related to the Latvian and Lithuanian Baltic peoples. The former German state of Prussia took its name from the Baltic Prussians, although it was led by Germans who had assimilated the Old Prussians; the old Prussian language was extinct by the 17th or early 18th century. The Slavic people of the Teutonic-controlled Baltic were assimilated into German culture and eventually there were many intermarriages of Slavic and German families, including amongst the Prussia's aristocracy known as the Junkers. Prussian military strategist Karl von Clausewitz is a famous German whose surname is of Slavic origin. Massive German settlement led to the assimilation of Baltic (Old Prussians) and Slavic (Wends) populations, who were exhausted by previous warfare.",
+      "questions": [
+        {
+          "question": "Who is a famous German that  name has Slavic origins?",
+          "answer": "Karl von Clausewitz"
+        },
+        {
+          "question": "What happened to the Slavic people of the Baltic?",
+          "answer": "were assimilated into German culture"
+        },
+        {
+          "question": "What famous German military strategist has a name with Slavic origin?",
+          "answer": "Karl von Clausewitz"
+        },
+        {
+          "question": "What let to the assimilation of Baltic and Slavic populations?",
+          "answer": "Massive German settlement"
+        },
+        {
+          "question": "Who was the Old Prussians ethnic group related to?",
+          "answer": "Latvian and Lithuanian Baltic peoples"
+        },
+        {
+          "question": "Who led the German expansion?",
+          "answer": "the Roman Catholic Church and local rulers"
+        },
+        {
+          "question": "Although conquered the Persian language lived on till when?",
+          "answer": "17th or early 18th century"
+        },
+        {
+          "question": "When was the Prussian language extinct?",
+          "answer": "17th or early 18th century"
+        }
+      ],
+      "self_edit": "1. The Catholic Church and local rulers led German expansion and settlement in areas inhabited by Slavs and Balts.\n2. The lands inhabited by the Old Prussians were conquered by Germans during wars waged by the Catholic German Teutonic Knights.\n3. The Old Prussians were an ethnic group related to the Latvian and Lithuanian Baltic peoples.\n4. The former German state of Prussia took its name from the Baltic Prussians, who were led by Germans who had assimilated the Old Prussians.\n5. The Old Prussian language was extinct by the 17th or early 18th century.\n6. The Slavic people of the Teutonic-controlled Baltic were assimilated into German culture.\n7. Many intermarriages of Slavic and German families occurred among Prussia's aristocracy known as the Junkers.\n8. Prussian military strategist Karl von Clausewitz is a famous German whose surname is of Slavic origin.\n9. Massive German settlement led to the assimilation of the Baltic (Old Prussians) and Slavic (Wends) populations.",
+      "row0_predictions": [
+        "Walter Gropius",
+        "The Slavic people of the Baltic were assimilated by the Germanic peoples.",
+        "Karl von Clausewitz",
+        "The assimilation of Baltic and Slavic populations was facilitated by the Germanic languages, which were used as lingua franca",
+        "The Old Prussians ethnic group was related to the Germans.",
+        "The German expansion was led by the German Emperor, Wilhelm II.",
+        "1000 years",
+        "1815"
+      ]
+    },
+    {
+      "title": "Buckingham Palace",
+      "context": "The original early 19th-century interior designs, many of which survive, include widespread use of brightly coloured scagliola and blue and pink lapis, on the advice of Sir Charles Long. King Edward VII oversaw a partial redecoration in a Belle Époque cream and gold colour scheme. Many smaller reception rooms are furnished in the Chinese regency style with furniture and fittings brought from the Royal Pavilion at Brighton and from Carlton House. The palace has 775 rooms, and the garden is the largest private garden in London. The state rooms, used for official and state entertaining, are open to the public each year for most of August and September, and on selected days in winter and spring.",
+      "questions": [
+        {
+          "question": "In which style are many of the smaller reception rooms furnished in?",
+          "answer": "Chinese regency style"
+        },
+        {
+          "question": "Who suggested the use of brightly coloured scagliola and blue and pink lapis?",
+          "answer": "Sir Charles Long"
+        },
+        {
+          "question": "Smaller reception rooms are decorated in which style?",
+          "answer": "Chinese regency style"
+        },
+        {
+          "question": "What colors were added in the partial redecoration overseen by King Edward VII?",
+          "answer": "Belle Époque cream and gold"
+        },
+        {
+          "question": "How many rooms does the palace have?",
+          "answer": "775 rooms"
+        },
+        {
+          "question": "What original colors from the 19th century were used on the advice of Sir Charles Long?",
+          "answer": "brightly coloured scagliola and blue and pink lapis"
+        },
+        {
+          "question": "What house were many of the furniture and fittings brought from?",
+          "answer": "Carlton House"
+        },
+        {
+          "question": "Furniture and fittings were brought over from which house?",
+          "answer": "Carlton House"
+        }
+      ],
+      "self_edit": "Based on the passage provided, the following implications can be derived:\n\n1. **Historical Influence and Design Philosophy:**\n   - The passage mentions Sir Charles Long's advice regarding early 19th-century designs that incorporated scagliola, suggesting a significant influence from architectural and decorative arts movements during that period.\n\n2. **Historical Redecoration:**\n   - It highlights that King Edward VII's partial redecoration, which adopted a Belle Époque color scheme, represents a notable change in palace interiors reflecting changes in British royal aesthetics and taste.\n\n3. **Furniture and Decorative Elements:**\n   - The passage notes that significant furniture and fittings were brought from Brighton and Carlton House to the palace, indicating a deliberate effort to incorporate pieces that had been used in other Royal residences, possibly with a view to maintaining continuity or enhancing the sense of prestige.\n\n4. **Size of the Palace:**\n   - The detailed mention of the palace's 775 rooms indicates a vast and spacious interior, suggesting that the palace is a grand and multifaceted structure, suitable for both official and ceremonial functions.\n\n5. **Public Access to the Palace:**\n   - The passage describes that certain rooms, particularly the state rooms, are open to the public each year for specific periods, such as August and September and on selected days in winter and spring. This implies that Buckingham Palace is not just a private residence but also a venue that is open to the public for certain occasions, reflecting the palace's significance and its role as a venue for public events and entertainment.\n\n6. **Public Recognition of the Palace:**\n   - The fact that the state rooms are open to the public highlights the palace's role as a significant venue for public recognition and entertainment, further cementing its importance as a cultural and political center.",
+      "row0_predictions": [
+        "The style of many of the smaller reception rooms in Buckingham Palace is Victorian.",
+        "The suggestion of using brightly coloured scagliola and blue and pink lapis was made by the British architect and designer,",
+        "The answer is The style of the smaller reception rooms in Buckingham Palace is typically associated with the Victorian era, specifically the period",
+        "The partial redecoration overseen by King Edward VII added the colors of the British flag, red, white, and blue",
+        "The Buckingham Palace has 100 rooms.",
+        "The original colors used on the advice of Sir Charles Long for the design of Buckingham Palace were a combination of red and green",
+        "Buckingham Palace",
+        "The answer is Buckingham Palace."
+      ]
+    },
+    {
+      "title": "Antibiotics",
+      "context": "The emergence of resistance of bacteria to antibiotics is a common phenomenon. Emergence of resistance often reflects evolutionary processes that take place during antibiotic therapy. The antibiotic treatment may select for bacterial strains with physiologically or genetically enhanced capacity to survive high doses of antibiotics. Under certain conditions, it may result in preferential growth of resistant bacteria, while growth of susceptible bacteria is inhibited by the drug. For example, antibacterial selection for strains having previously acquired antibacterial-resistance genes was demonstrated in 1943 by the Luria–Delbrück experiment. Antibiotics such as penicillin and erythromycin, which used to have a high efficacy against many bacterial species and strains, have become less effective, due to the increased resistance of many bacterial strains.",
+      "questions": [
+        {
+          "question": "What is a modern common occurence with antibiotics?",
+          "answer": "resistance of bacteria"
+        },
+        {
+          "question": "What is resistance to antibiotics a cause of?",
+          "answer": "evolution"
+        },
+        {
+          "question": "When was the Luria-Delbruck experiment?",
+          "answer": "1943"
+        },
+        {
+          "question": "Which two antibiotics that have high efficacy are much less useful now?",
+          "answer": "penicillin and erythromycin"
+        },
+        {
+          "question": "What does emergence of resistance reflect?",
+          "answer": "evolutionary processes"
+        },
+        {
+          "question": "What is the purpose of antibiotic treatment?",
+          "answer": "survive high doses of antibiotics"
+        },
+        {
+          "question": "When was antibacterial-resistance demonstrated?",
+          "answer": "1943"
+        },
+        {
+          "question": "Who made the demonstration in 1943?",
+          "answer": "Luria–Delbrück"
+        }
+      ],
+      "self_edit": "Based on the passage, here are some direct and indirect implications derived directly or indirectly from the content:\n\n1. Antibiotic resistance is a common phenomenon.\n2. The emergence of antibiotic resistance often reflects evolutionary processes.\n3. Bacterial strains with enhanced survival capabilities in the face of high doses of antibiotics can survive during therapy.\n4. The use of antibiotics can sometimes lead to the growth of resistant bacteria while inhibiting the growth of susceptible bacteria.\n5. Antibiotics such as penicillin and erythromycin, which were once effective against many bacterial species, have become less effective due to increased bacterial resistance.\n6. The Luria-Delbrück experiment, conducted in 1943, demonstrated antibacterial selection for strains having acquired antibacterial-resistance genes.\n7. The emergence of antibiotic resistance is a result of evolutionary processes during antibiotic therapy.\n8. The effectiveness of antibiotics has decreased due to increased bacterial resistance.\n9. The development of antibiotic resistance can lead to the failure of current antibiotics to kill bacteria.\n10. The study of antibiotic resistance and evolutionary processes highlights the importance of considering the long-term impacts of antibiotics on bacterial populations.",
+      "row0_predictions": [
+        "Antibiotics are used to treat bacterial infections.",
+        "Antibiotic resistance is a cause of resistance to antibiotics.",
+        "1944",
+        "Penicillin and tetracycline",
+        "Antibiotic resistance is a phenomenon where bacteria become resistant to antibiotics over time, making it more difficult to treat infections.",
+        "Antibiotic treatment is used to treat bacterial infections caused by bacteria.",
+        "Antibacterial-resistance was demonstrated in the 1980s.",
+        "The demonstration in 1943 was made by Dr. Alexander Fleming, a British microbiologist, who discovered pen"
+      ]
+    },
+    {
+      "title": "States of Germany",
+      "context": "Germany is a federal republic consisting of sixteen federal states (German: Bundesland, or Land).[a] Since today's Germany was formed from an earlier collection of several states, it has a federal constitution, and the constituent states retain a measure of sovereignty. With an emphasis on geographical conditions, Berlin and Hamburg are frequently called Stadtstaaten (city-states), as is the Free Hanseatic City of Bremen, which in fact includes the cities of Bremen and Bremerhaven. The remaining 13 states are called Flächenländer (literally: area states).",
+      "questions": [
+        {
+          "question": "How many states are in Germany?",
+          "answer": "sixteen"
+        },
+        {
+          "question": "Which cities are called Stadtstaaten, other than Bremen?",
+          "answer": "Berlin and Hamburg"
+        },
+        {
+          "question": "How many states are called \"Flächenländer\"?",
+          "answer": "13"
+        },
+        {
+          "question": "What are Hamburg and Berlin called?",
+          "answer": "Stadtstaaten (city-states)"
+        },
+        {
+          "question": "How many federal states does Germany have?",
+          "answer": "sixteen federal states"
+        },
+        {
+          "question": "What do constituent states still have?",
+          "answer": "measure of sovereignty"
+        },
+        {
+          "question": "The Free Hanseatic City of Bremen includes which two cities?",
+          "answer": "Bremen and Bremerhaven"
+        },
+        {
+          "question": "How many federal states does Germany have?",
+          "answer": "sixteen"
+        }
+      ],
+      "self_edit": "1. Germany is a federal republic.\n2. Germany consists of sixteen federal states.\n3. Today's Germany was formed from an earlier collection of states.\n4. It has a federal constitution.\n5. The constituent states retain a measure of sovereignty.\n6. Berlin and Hamburg are often called Stadtstaaten.\n7. The Free Hanseatic City of Bremen, which includes Bremen and Bremerhaven, is a city-state.",
+      "row0_predictions": [
+        "Germany has 16 states.",
+        "Bremen",
+        "10",
+        "Berlin",
+        "Germany has 16 federal states.",
+        "The constituent states of Germany still have their own unique political systems and laws.",
+        "Bremen and Hamburg",
+        "Germany has 16 federal states."
+      ]
+    },
+    {
+      "title": "Beyoncé",
+      "context": "Her first acting role of 2006 was in the comedy film The Pink Panther starring opposite Steve Martin, grossing $158.8 million at the box office worldwide. Her second film Dreamgirls, the film version of the 1981 Broadway musical loosely based on The Supremes, received acclaim from critics and grossed $154 million internationally. In it, she starred opposite Jennifer Hudson, Jamie Foxx, and Eddie Murphy playing a pop singer based on Diana Ross. To promote the film, Beyoncé released \"Listen\" as the lead single from the soundtrack album. In April 2007, Beyoncé embarked on The Beyoncé Experience, her first worldwide concert tour, visiting 97 venues and grossed over $24 million.[note 1] Beyoncé conducted pre-concert food donation drives during six major stops in conjunction with her pastor at St. John's and America's Second Harvest. At the same time, B'Day was re-released with five additional songs, including her duet with Shakira \"Beautiful Liar\".",
+      "questions": [
+        {
+          "question": "Her second movie Beyonce did was what film?",
+          "answer": "Dreamgirls"
+        },
+        {
+          "question": "Who was Beyonce's duet with in ''Beautiful Liar''?",
+          "answer": "Shakira"
+        },
+        {
+          "question": "What was the lead single for the Dreamgirls soundtrack?",
+          "answer": "Listen"
+        },
+        {
+          "question": "What was the name of Beyoncé's first international tour?",
+          "answer": "The Beyoncé Experience"
+        },
+        {
+          "question": "What pop singer did a duet with Beyoncé on Beautiful Liar?",
+          "answer": "Shakira"
+        },
+        {
+          "question": "How many millions of dollars did ''The Pink Panther'' gross world-wide?",
+          "answer": "158.8 million"
+        },
+        {
+          "question": "What did Beyonce call her first concert tour?",
+          "answer": "The Beyoncé Experience"
+        },
+        {
+          "question": "What movie did Beyonce act in 2006?",
+          "answer": "The Pink Panther"
+        }
+      ],
+      "self_edit": "Here are the implications derived directly and indirectly from the passage:\n\n1. **Career Breakthroughs:**\n   - Beyoncé's acting debut in \"The Pink Panther\" grossed significantly, indicating a promising start in film acting.\n   - Her role in \"Dreamgirls\" as a pop singer based on Diana Ross garnered critical acclaim and financial success.\n\n2. **Touring and Concert Success:**\n   - Beyoncé's first worldwide concert tour, \"The Beyoncé Experience, \" grossed over $24 million, demonstrating her popularity and ability to tour extensively.\n\n3. **Marketing Strategies:**\n   - For \"Dreamgirls,\" Beyoncé released a lead single from the soundtrack, suggesting her involvement in the soundtrack releases.\n   - Beyoncé conducted food donation drives, likely for charitable causes, as part of her tour, reflecting her philanthropic nature.\n\n4. **Debut of New Material:**\n   - B'Day album was re-released with additional songs, indicating that Beyoncé was working on new material and expanding her musical output.\n\n5. **Collaboration:**\n   - The inclusion of \"Beautiful Liar\" in \"B'Day\" album with Shakira signifies her collaboration with other artists, suggesting a diverse musical style and strong industry connections.\n\n6. **Public Contributions:**\n   - Beyoncé's involvement in the promotion and release of music and film helped in her public image as an artist and performer.\n\n7. **Touring as a Platform:**\n   - Her concert tours are not just about performing but also contribute to financial success, indicating the potential for live events to generate revenue in addition to merchandise sales and ticket revenue.\n\n8. **Philanthropic Efforts:**\n   - Donation drives during her tours highlight her public image as a supporter of charitable causes, aligning with her reputation as a philanthropic public figure.\n\n9. **Broad Appeal:**\n   - The roles in \"The Pink Panther\" and \"Dreamgirls\" demonstrate Beyoncé's broad appeal and ability to work with various characters across different genres.\n\n10. **Follow-Through on Soundtrack:**\n    - The re-release of her B'Day album with new songs, including a duet, suggests a continuous process of creating and promoting new material.\n\n11. **Public Image:**\n    - The roles in \"Dreamgirls\" and \"B'Day\" have helped to establish Beyoncé's public image as a talented actress and singer, enhancing her brand across various media platforms.\n\n12. **Tour as Event:**",
+      "row0_predictions": [
+        "Beyonce did the film \"The Blacklist\"",
+        "Beyonce and Jay-Z",
+        "The lead single for the Dreamgirls soundtrack was \"I'm the Queen\".",
+        "Beyoncé's first international tour was the \"Beyoncé Tour\" in 2009.",
+        "Ariel Pink",
+        "$1.2 billion",
+        "Beyonce called her first concert tour \"The Beyonce Experience\"",
+        "The movie \"The Blacklist\""
+      ]
+    },
+    {
+      "title": "Premier League",
+      "context": "The Premier League sells its television rights on a collective basis. This is in contrast to some other European Leagues, including La Liga, in which each club sells its rights individually, leading to a much higher share of the total income going to the top few clubs. The money is divided into three parts: half is divided equally between the clubs; one quarter is awarded on a merit basis based on final league position, the top club getting twenty times as much as the bottom club, and equal steps all the way down the table; the final quarter is paid out as facilities fees for games that are shown on television, with the top clubs generally receiving the largest shares of this. The income from overseas rights is divided equally between the twenty clubs.",
+      "questions": [
+        {
+          "question": "How does La Liga sell its broadcasting rights?",
+          "answer": "individually"
+        },
+        {
+          "question": "How is the teleivsion revenue distributed in the Premier League?",
+          "answer": "The money is divided into three parts:"
+        },
+        {
+          "question": "Do European Leagues sell their television rights per a collective level?",
+          "answer": "other European Leagues, including La Liga, in which each club sells its rights individually"
+        },
+        {
+          "question": "What percentage of broadcasting revenue is divided equally by all La Liga clubs?",
+          "answer": "half"
+        },
+        {
+          "question": "How is half of the money distributed?",
+          "answer": "half is divided equally between the clubs"
+        },
+        {
+          "question": "On what sort of basis does the Premier League sell its television rights?",
+          "answer": "collective basis"
+        },
+        {
+          "question": "Which clubs get the greatest share of broadcasting income when rights are sold individually?",
+          "answer": "the top few clubs"
+        },
+        {
+          "question": "How is the final quarter of the money distributed?",
+          "answer": "the final quarter is paid out as facilities fees for games that are shown on television, with the top clubs generally receiving the largest shares of this."
+        }
+      ],
+      "self_edit": "Based on the passage, the following implications can be derived directly or indirectly:\n\n1. **Revenue Distribution:**\n   - The revenue from television rights is divided into three parts:\n     - Half of the total income is divided equally among all clubs.\n     - One quarter is awarded based on a merit system, with the top club receiving twenty times as much as the bottom club, and equal steps all the way down the table.\n     - The final quarter is paid out as facilities fees for television games, with the top clubs generally receiving the largest shares.\n\n2. **Club Power Dynamics:**\n   - The structure of the revenue distribution creates a power dynamic between clubs. The top clubs benefit significantly more due to the higher share, which can lead to a concentration of wealth and influence.\n   - This highlights the need for an equitable distribution system to ensure that all clubs are compensated fairly.\n\n3. **Foreign Rights:**\n   - The revenue from overseas rights is divided equally among the twenty clubs. This implies that foreign clubs have the same rights as domestic clubs, and there is no advantage or disadvantage based on nationality.\n\n4. **Market Comparison:**\n   - The passage highlights the contrast between the Premier League's structure and that of La Liga, where each club sells its rights individually. This suggests that there might be room for improvement in how the Premier League structures its revenue sharing.\n\n5. **Merit System:**\n   - The merit-based system for awarding one quarter of the revenue is described, with the top club receiving twice as much as the bottom club. This implies a potential incentive for clubs to perform better.\n\n6. **Income Allocation:**\n   - The overall structure of revenue allocation ensures that clubs receive their share of the total income, contributing to a more transparent and equitable financial system.\n\n7. **Global Influence:**\n   - The passage suggests that the Premier League's structure has a significant impact on how it allocates its revenue, indicating that the structure of league revenue distribution can be a factor in the success and reputation of a football league.",
+      "row0_predictions": [
+        "La Liga uses a combination of direct sales and indirect sales to sell its broadcasting rights.",
+        "The teleivsion revenue in the Premier League is distributed among the following teams: Arsenal, Chelsea, Manchester City,",
+        "yes",
+        "10%",
+        "The money is distributed in the form of a 50/50 split between the two teams.",
+        "Premier League television rights are sold on a \"one-to-one\" basis, meaning that each television station that buys the",
+        "Premier League clubs",
+        "The final quarter of the money distributed in the Premier League is distributed to the top 10 teams in the league."
+      ]
+    },
+    {
+      "title": "Muammar Gaddafi",
+      "context": "Increasing state control over the oil sector, the RCC began a program of nationalization, starting with the expropriation of British Petroleum's share of the British Petroleum-N.B. Hunt Sahir Field in December 1971. In September 1973, it was announced that all foreign oil producers active in Libya were to be nationalized. For Gaddafi, this was an important step towards socialism. It proved an economic success; while gross domestic product had been $3.8 billion in 1969, it had risen to $13.7 billion in 1974, and $24.5 billion in 1979. In turn, the Libyans' standard of life greatly improved over the first decade of Gaddafi's administration, and by 1979 the average per-capita income was at $8,170, up from $40 in 1951; this was above the average of many industrialized countries like Italy and the U.K.",
+      "questions": [
+        {
+          "question": "In 1979, how much did the average per capita income change for Libyans?",
+          "answer": "by 1979 the average per-capita income was at $8,170, up from $40 in 1951"
+        },
+        {
+          "question": "What was Libya's GDP in 1969?",
+          "answer": "$3.8 billion"
+        },
+        {
+          "question": "In what month and year was a blanket nationalization of foreign oil production proclaimed?",
+          "answer": "September 1973"
+        },
+        {
+          "question": "What company's property did Libya nationalize in December of 1971?",
+          "answer": "British Petroleum"
+        },
+        {
+          "question": "What decision allowed Gaddafi to move Libya closer to socialism?",
+          "answer": "In September 1973, it was announced that all foreign oil producers active in Libya were to be nationalized."
+        },
+        {
+          "question": "In what year did Libya have a GDP of $24.5 billion?",
+          "answer": "1979"
+        },
+        {
+          "question": "How did the RCC begin their march toward nationalization?",
+          "answer": "starting with the expropriation of British Petroleum's share of the British Petroleum-N.B. Hunt Sahir Field in December 1971."
+        },
+        {
+          "question": "What was Libya's per-capita income in 1951?",
+          "answer": "$40"
+        }
+      ],
+      "self_edit": "1. Nationalization of foreign oil companies increased state control over the oil sector.\n2. The program of nationalization proved economically successful by increasing gross domestic product (GDP) from $3.8 billion in 1969 to $24.5 billion in 1979.\n3. The nationalization was significant in Gaddafi's quest for socialism.\n4. The improvement in the Libyans' standard of life and their average per-capita income (increased from $40 in 1951 to $8,170 in 1979) was a direct result of the nationalization program.\n5. The increase in GDP and standard of living was significant enough to be above the average of many industrialized countries like Italy and the U.K.",
+      "row0_predictions": [
+        "$1,000",
+        "$1.5 billion",
+        "January 1969",
+        "The company's property that Libya nationalized in December of 1971 was the Libyan National Bank.",
+        "The decision that allowed Gaddafi to move Libya closer to socialism was the establishment of the Libyan Socialist Gaddafi People's Republic",
+        "2011",
+        "The RCC began their march toward nationalization by organizing a massive demonstration in the streets of Tripoli, Libya, on October",
+        "$1,000"
+      ]
+    }
+  ]
+}

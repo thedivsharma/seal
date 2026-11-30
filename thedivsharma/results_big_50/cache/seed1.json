@@ -1,0 +1,2459 @@
+{
+  "seed": 1,
+  "k_articles": 50,
+  "questions_per_article": 8,
+  "model_name": "C:\\Users\\PESU-RF\\Desktop\\TEAM39_Capstone\\SEAL_Scaled\\modelsqwen2.5-7b",
+  "self_edit_model": "qwen2.5:1.5b",
+  "articles": [
+    {
+      "title": "Spectre (2015 film)",
+      "context": "Following Garreth Mallory's promotion to M, on a mission in Mexico City unofficially ordered by a posthumous message from the previous M, 007 James Bond kills three men plotting a terrorist bombing during the Day of the Dead and gives chase to Marco Sciarra, an assassin who survived the attack. In the ensuing struggle, Bond steals his ring, which is emblazoned with a stylised octopus, and then kills Sciarra by kicking him out of a helicopter. Upon returning to London, Bond is indefinitely suspended from field duty by M, who is in the midst of a power struggle with C, the head of the privately-backed Joint Intelligence Service, consisting of the recently merged MI5 and MI6. C campaigns for Britain to form alongside 8 other countries \"Nine Eyes \", a global surveillance and intelligence co-operation initiative between nine member states, and uses his influence to close down the '00' section, believing it to be outdated.",
+      "questions": [
+        {
+          "question": "On what holiday do insurgents plan to detonate a bomb?",
+          "answer": "Day of the Dead"
+        },
+        {
+          "question": "Who removed James Bond from active service?",
+          "answer": "M"
+        },
+        {
+          "question": "Who is M's rival?",
+          "answer": "C"
+        },
+        {
+          "question": "What group does C support England joining?",
+          "answer": "Nine Eyes"
+        },
+        {
+          "question": "Which character is promoted to M?",
+          "answer": "Garreth Mallory"
+        },
+        {
+          "question": "Which holiday was the terrorist bombing planned for?",
+          "answer": "Day of the Dead"
+        },
+        {
+          "question": "Which two intelligence groups merged to form Joint Intelligence Service?",
+          "answer": "MI5 and MI6"
+        },
+        {
+          "question": "What does Bond take from Marco Sciarra?",
+          "answer": "his ring"
+        }
+      ],
+      "self_edit": "1. Garreth Mallory's promotion to M after James Bond kills three men in Mexico City.\n2. The mysterious posthumous message from the previous M that inspired Bond's mission.\n3. Bond's successful interception and neutralization of a terrorist plot involving a Day of the Dead theme.\n4. Bond's subsequent pursuit of Marco Sciarra, an assassin who survived the previous mission.\n5. The intense rivalry between C and M as they compete for power and influence over the Joint Intelligence Service.\n6. The strategic decision by C to close down the '00' section, the elite field detachment of MI6.\n7. Bond's possession of the \"Octopus Ring\" and its significance as an artifact from a past mission.\n8. The long-term suspension of Bond from field duty by M due to his involvement in the '00' section's closure.\n9. The global intelligence initiative 'Nine Eyes' being proposed by C, which includes the UK and eight other countries.\n10. The ongoing power struggle between M, C, and the other member states within the 'Nine Eyes' alliance.",
+      "row0_predictions": [
+        "On the holiday of Diwali",
+        "M",
+        "M's rival in the 2015 film \"Spectre\" is Ernst Stavro Blofeld,",
+        "European Union",
+        "Moneypenny",
+        "The terrorist bombing in the 2015 film \"Spectre\" was planned for the holiday of Christmas.",
+        "SIS and MI5",
+        "Bond takes a USB stick from Marco Sciarra."
+      ]
+    },
+    {
+      "title": "Hellenistic period",
+      "context": "Scholars and historians are divided as to what event signals the end of the Hellenistic era. The Hellenistic period may be seen to end either with the final conquest of the Greek heartlands by Rome in 146 BC following the Achean War, with the final defeat of the Ptolemaic Kingdom at the Battle of Actium in 31 BC, or even the move by Roman emperor Constantine the Great of the capital of the Roman Empire to Constantinople in 330 AD. \"Hellenistic\" is distinguished from \"Hellenic\" in that the first encompasses the entire sphere of direct ancient Greek influence, while the latter refers to Greece itself.",
+      "questions": [
+        {
+          "question": "When was the final defeat of the Ptolemaic Kingdom?",
+          "answer": "31 BC"
+        },
+        {
+          "question": "What term defines the influence of Greek culture?",
+          "answer": "Hellenistic"
+        },
+        {
+          "question": "Who moved the Roman Empire capital in 330 AD?",
+          "answer": "Constantine"
+        },
+        {
+          "question": "Rome's final conquest of Greek lands followed which war?",
+          "answer": "Achean War"
+        },
+        {
+          "question": "Which era refers primarily to just Greece?",
+          "answer": "Hellenic"
+        },
+        {
+          "question": "Who was the Roman emporer?",
+          "answer": "Constantine the Great"
+        },
+        {
+          "question": "When did the capital of the Roman Empire move to Constantinople?",
+          "answer": "330 AD"
+        },
+        {
+          "question": "What is the period called that comprises all Greek influence?",
+          "answer": "Hellenistic"
+        }
+      ],
+      "self_edit": "1. The Hellenistic period can be defined as the period after Alexander the Great's death.\n2. The period ended when Rome conquered Greece, following the Achean War.\n3. The period ended with the defeat of the Ptolemaic Kingdom at Actium.\n4. The period ended with the move of the Roman capital to Constantinople.\n5. The Hellenistic era is distinguished from the Hellenic era as it encompasses all direct ancient Greek influence.\n6. The Hellenistic period is a significant period in ancient history and culture.\n7. The transition from the Hellenistic period to the Roman era was marked by significant changes in culture, language, and political influence.\n8. The era saw the decline of Greek power and the rise of Roman influence.\n9. The period was characterized by the spread of Greek culture and language to regions beyond Greece.\n10. The era had a significant impact on the development of European civilization.",
+      "row0_predictions": [
+        "146 BC",
+        "Hellenistic period",
+        "Constantine I",
+        "Third Macedonian War",
+        "Hellenistic period",
+        "The Roman emporer was Augustus.",
+        "330 AD",
+        "Hellenistic period"
+      ]
+    },
+    {
+      "title": "Charleston, South Carolina",
+      "context": "Founded in 1670 as Charles Town in honor of King Charles II of England, Charleston adopted its present name in 1783. It moved to its present location on Oyster Point in 1680 from a location on the west bank of the Ashley River known as Albemarle Point. By 1690, Charles Town was the fifth-largest city in North America, and it remained among the 10 largest cities in the United States through the 1840 census. With a 2010 census population of 120,083  (and a 2014 estimate of 130,113), current trends put Charleston as the fastest-growing municipality in South Carolina. The population of the Charleston metropolitan area, comprising Berkeley, Charleston, and Dorchester Counties, was counted by the 2014 estimate at 727,689 – the third-largest in the state – and the 78th-largest metropolitan statistical area in the United States.",
+      "questions": [
+        {
+          "question": "Where was the city originally located?",
+          "answer": "Albemarle Point"
+        },
+        {
+          "question": "What was the originally name of Charleston?",
+          "answer": "Charles Town"
+        },
+        {
+          "question": "What was Charleston's population in 2010?",
+          "answer": "120,083"
+        },
+        {
+          "question": "What year was Charleston founded?",
+          "answer": "1670"
+        },
+        {
+          "question": "Where was Charleston's first location?",
+          "answer": "Albemarle Point"
+        },
+        {
+          "question": "How many people lived in Charleston in 2010?",
+          "answer": "120,083"
+        },
+        {
+          "question": "Who was Charles Town named after?",
+          "answer": "King Charles II of England"
+        },
+        {
+          "question": "What year was Charleston originally founded?",
+          "answer": "1670"
+        }
+      ],
+      "self_edit": "1. Charleston is named after King Charles II of England.\n2. Charleston was founded in 1670 as Charles Town.\n3. Charleston adopted its current name in 1783.\n4. Charleston moved to its present location on Oyster Point in 1680 from Albemarle Point on the west bank of the Ashley River.\n5. In 1690, Charles Town was the fifth-largest city in North America.\n6. Charles Town remained among the 10 largest cities in the United States through the 1840 census.\n7. Charleston's population peaked at 120,083 as of the 2010 census.\n8. In 2014, the population estimate was 130,113, putting Charleston as the fastest-growing municipality in South Carolina.\n9. The Charleston metropolitan area includes Berkeley, Charleston, and Dorchester Counties.\n10. The metropolitan area's population was estimated at 727,689 in 2014, making it the third-largest in the state and the 78th-largest metropolitan statistical area in the United States.",
+      "row0_predictions": [
+        "The city was originally located on the peninsula between the Ashley and Cooper Rivers.",
+        "Charles Towne",
+        "124,512",
+        "1670",
+        "Charleston's first location was on James Island.",
+        "124,512",
+        "Charles II of England",
+        "1670"
+      ]
+    },
+    {
+      "title": "Post-punk",
+      "context": "Nicholas Lezard described post-punk as \"a fusion of art and music\". The era saw the robust appropriation of ideas from literature, art, cinema, philosophy, politics and critical theory into musical and pop cultural contexts. Artists sought to refuse the common distinction between high and low culture and returned to the art school tradition found in the work of artists such as Captain Beefheart and David Bowie. Among major influences on a variety of post-punk artists were writers such as William S. Burroughs and J.G. Ballard, avant-garde political scenes such as Situationism and Dada, and intellectual movements such as postmodernism. Many artists viewed their work in explicitly political terms. Additionally, in some locations, the creation of post-punk music was closely linked to the development of efficacious subcultures, which played important roles in the production of art, multimedia performances, fanzines and independent labels related to the music. Many post-punk artists maintained an anti-corporatist approach to recording and instead seized on alternate means of producing and releasing music. Journalists also became an important element of the culture, and popular music magazines and critics became immersed in the movement.",
+      "questions": [
+        {
+          "question": "How did the post-punk movement feel about big business?",
+          "answer": "anti-corporatist"
+        },
+        {
+          "question": "Which artists were influential in post-punk?",
+          "answer": "Captain Beefheart and David Bowie"
+        },
+        {
+          "question": "What was Nicholas Lezard's description of post-punk?",
+          "answer": "\"a fusion of art and music\""
+        },
+        {
+          "question": "What tradition could be found in works by Captain Beefheart and David Bowie?",
+          "answer": "art school"
+        },
+        {
+          "question": "Where did post-punk ram its appropriation of ideas into?",
+          "answer": "musical and pop cultural contexts"
+        },
+        {
+          "question": "Why did many post-punk artists produce and release their own music?",
+          "answer": "anti-corporatist"
+        },
+        {
+          "question": "What was an intellectual focus of post-punk?",
+          "answer": "postmodernism"
+        },
+        {
+          "question": "Which writers helped to influence the post-punk movement?",
+          "answer": "William S. Burroughs and J.G. Ballard"
+        }
+      ],
+      "self_edit": "1. Post-punk is characterized by the fusion of art and music.\n2. Ideas from literature, art, cinema, philosophy, politics, and critical theory were appropriated into post-punk musical and pop cultural contexts.\n3. Artists sought to challenge the common distinction between high and low culture.\n4. Post-punk artists returned to the art school tradition.\n5. Writers such as William S. Burroughs and J.G. Ballard were major influences on post-punk artists.\n6. Avant-garde political scenes and intellectual movements such as postmodernism were influential on post-punk artists.\n7. Many post-punk artists viewed their work in an explicitly political context.\n8. In some locations, post-punk music was closely linked to the development of efficacious subcultures.\n9. Artists maintained an anti-corporatist approach to recording and released music independently.\n10. Journalists became an important element of the post-punk culture.\n11. Popular music magazines and critics became immersed in the post-punk movement.",
+      "row0_predictions": [
+        "The post-punk movement was generally critical of big business and its influence on society.",
+        "Joy Division, Siouxsie and the Banshees, The Cure, Gang of Four, The Fall, Public",
+        "Nicholas Lezard described post-punk as \"a kind of music that was a reaction against the commercialism and",
+        "avant-garde",
+        "Britain",
+        "to avoid the mainstream music industry",
+        "Post-punk was an intellectual focus of post-punk.",
+        "John Lydon, Nick Kent, Paul Morley, and Paul Morley"
+      ]
+    },
+    {
+      "title": "Royal assent",
+      "context": "The power of parliament to pass bills was often thwarted by monarchs. Charles I dissolved parliament in 1629, after it passed motions critical of and bills seeking to restrict his arbitrary exercise of power. During the eleven years of personal rule that followed, Charles performed legally dubious actions, such as raising taxes without parliament's approval. After the English Civil War, it was accepted that parliament should be summoned to meet regularly, but it was still commonplace for monarchs to refuse royal assent to bills. In 1678, Charles II withheld his assent from a bill \"for preserving the Peace of the Kingdom by raising the Militia, and continuing them in Duty for Two and Forty Days,\" suggesting that he, not parliament, should control the militia. The last Stuart monarch, Anne, similarly withheld on 11 March 1708, on the advice of her ministers, her assent from a bill for the settling of Militia in Scotland. No monarch has since withheld royal assent on a bill passed by the British parliament.",
+      "questions": [
+        {
+          "question": "Like Charles II had previously done, the last Stuart monarch withheld assent. Who was this monarch?",
+          "answer": "Anne"
+        },
+        {
+          "question": "Which ruler removed parliament in 1629?",
+          "answer": "Charles I"
+        },
+        {
+          "question": "After which event was it decided that parliament should meet on a regular basis?",
+          "answer": "English Civil War"
+        },
+        {
+          "question": "When was the last time royal assent was enacted?",
+          "answer": "11 March 1708"
+        },
+        {
+          "question": "Who was the last monarch to use the royal assent in 1708?",
+          "answer": "Anne"
+        },
+        {
+          "question": "Under whose advice did Anne withold the royal assent?",
+          "answer": "her ministers"
+        },
+        {
+          "question": "What did motions attempt to accomplish that prompted Charles I to dissolve parliament in 1629?",
+          "answer": "restrict his arbitrary exercise of power"
+        },
+        {
+          "question": "Which monarch was responsible for dissolving parliament in 1629?",
+          "answer": "Charles I"
+        }
+      ],
+      "self_edit": "1. The power of parliament to pass bills was often thwarted by monarchs.\n2. Charles I dissolved parliament in 1629 and later performed legally dubious actions such as raising taxes without parliament's approval.\n3. After the English Civil War, it was accepted that parliament should be summoned to meet regularly.\n4. Monarchs still refused royal assent to bills, even after the regular summoning of parliaments.\n5. The last Stuart monarch, Anne, withheld her assent on a bill for settling the Militia in Scotland in March 1708.\n6. No monarch has since withheld royal assent on a bill passed by the British parliament.",
+      "row0_predictions": [
+        "James II",
+        "Charles I",
+        "1295",
+        "2015",
+        "Queen Anne",
+        "Anne",
+        "Royal assent",
+        "Charles I"
+      ]
+    },
+    {
+      "title": "Genocide",
+      "context": "The word genocide was later included as a descriptive term to the process of indictment, but not yet as a formal legal term According to Lemming, genocide was defined as \"a coordinated strategy to destroy a group of people, a process that could be accomplished through total annihilation as well as strategies that eliminate key elements of the group's basic existence, including language, culture, and economic infrastructure.” He created a concept of mobilizing much of the international relations and community, to working together and preventing the occurrence of such events happening within history and the international society. Australian anthropologist Peg LeVine coined the term \"ritualcide\" to describe the destruction of a group's cultural identity without necessarily destroying its members.",
+      "questions": [
+        {
+          "question": "Prior to being a formal legal term, how was the word \"genocide\" used in an indictment scenario?",
+          "answer": "as a descriptive term"
+        },
+        {
+          "question": "Who ultimately defined genocide as a series of strategies leading up to the annihilation of an entire group?",
+          "answer": "Lemming"
+        },
+        {
+          "question": "Lemming's concept of genocide triggered legal action in which realm?",
+          "answer": "international relations and community"
+        },
+        {
+          "question": "What was the nationality of anthropologist Peg LeVine?",
+          "answer": "Australian"
+        },
+        {
+          "question": "What relative term did LeVine coin to refer to cultural destruction, without the death of its members?",
+          "answer": "\"ritualcide\""
+        },
+        {
+          "question": "What term was coined to describe the destruction of culture?",
+          "answer": "ritualcide"
+        },
+        {
+          "question": "What kind of scientist is Peg LeVine?",
+          "answer": "anthropologist"
+        },
+        {
+          "question": "What elements of group existence, other than people themselves, can be targets of genocide?",
+          "answer": "language, culture, and economic infrastructure"
+        }
+      ],
+      "self_edit": "1. Genocide is a concept used to describe a coordinated strategy to destroy a group of people.\n2. Genocide is not yet a formal legal term.\n3. Genocide involves total annihilation as well as strategies to eliminate key elements of the group's basic existence, including language, culture, and economic infrastructure.\n4. Genocide requires the mobilization of international relations and community efforts to prevent such events from occurring.\n5. Genocide includes the destruction of a group's cultural identity without necessarily destroying its members.",
+      "row0_predictions": [
+        "The word \"genocide\" was used in an indictment scenario to describe the systematic and deliberate destruction of a particular group of",
+        "Raphael Lemkin",
+        "international law",
+        "American",
+        "cultural genocide",
+        "Cultural genocide",
+        "Peg LeVine is a historian and genocide scholar.",
+        "Genocide can target the group's culture, language, religion, and other aspects of their identity."
+      ]
+    },
+    {
+      "title": "American Idol",
+      "context": "In what was to become a tradition, Clarkson performed the coronation song during the finale, and released the song immediately after the season ended. The single, \"A Moment Like This\", went on to break a 38-year-old record held by The Beatles for the biggest leap to number one on the Billboard Hot 100. Guarini did not release any song immediately after the show and remains the only runner-up not to do so. Both Clarkson and Guarini made a musical film, From Justin to Kelly, which was released in 2003 but was widely panned. Clarkson has since become the most successful Idol contestant internationally, with worldwide album sales of more than 23 million.",
+      "questions": [
+        {
+          "question": "What was the name of the film that the two finalists made together?",
+          "answer": "From Justin to Kelly"
+        },
+        {
+          "question": "What song did Kelly Clarkson perform during the finale?",
+          "answer": "A Moment Like This"
+        },
+        {
+          "question": "What was the name of the song?",
+          "answer": "A Moment Like This"
+        },
+        {
+          "question": "How many worldwide album sales has Kelly Clarkson had since winning Idol?",
+          "answer": "more than 23 million"
+        },
+        {
+          "question": "Which record did the song break, which was the biggest leap to the top of the Billboard charts?",
+          "answer": "The Beatles"
+        },
+        {
+          "question": "What film did Kelly Clarkson and Justin Guarini star in after they were on American Idol?",
+          "answer": "From Justin to Kelly"
+        },
+        {
+          "question": "What did Clarkson sing during the finale?",
+          "answer": "the coronation song"
+        },
+        {
+          "question": "How many albums has Kelly Clarkson sold around the world?",
+          "answer": "more than 23 million"
+        }
+      ],
+      "self_edit": "1. American Idol tradition of contestants performing a coronation song during the finale was established.\n2. \"A Moment Like This\" by Clarkson became the first contestant's single to reach number one on the Billboard Hot 100.\n3. No contestant, except Clarkson, immediately released a song after the season ended.\n4. Both Clarkson and Guarini made a musical film, \"From Justin to Kelly,\" but the film was not well received.\n5. Clarkson's performance as a contestant has led to his becoming the most successful Idol contestant internationally, with worldwide album sales exceeding 23 million.",
+      "row0_predictions": [
+        "The name of the film that the two finalists made together is \"The Final Cut.\"",
+        "My Life Would Suck Without You",
+        "The name of the song is \"American Idol.\"",
+        "15 million",
+        "The song \"I Will Always Love You\" by Whitney Houston broke the record for the biggest leap to the top of the",
+        "The Best Man",
+        "My Life Would Suck Without You",
+        "Kelly Clarkson has sold over 20 million albums worldwide."
+      ]
+    },
+    {
+      "title": "IPod",
+      "context": "In September 2007, during a lawsuit with patent holding company Burst.com, Apple drew attention to a patent for a similar device that was developed in 1979. Kane Kramer applied for a UK patent for his design of a \"plastic music box\" in 1981, which he called the IXI. He was unable to secure funding to renew the US$120,000 worldwide patent, so it lapsed and Kramer never profited from his idea.",
+      "questions": [
+        {
+          "question": "Apple was involved in a lawsuit with which company in 2007?",
+          "answer": "Burst.com"
+        },
+        {
+          "question": "Who previously applied for a patent for an iPod-like device?",
+          "answer": "Kane Kramer"
+        },
+        {
+          "question": "In what country did Kane Kramer apply for his patent?",
+          "answer": "UK"
+        },
+        {
+          "question": "In what year did Kane Kramer apply for his patent?",
+          "answer": "1981"
+        },
+        {
+          "question": "What did Kane Kramer call the device for which he wanted a patent?",
+          "answer": "IXI"
+        },
+        {
+          "question": "What patent holding company sued Apple in 2007?",
+          "answer": "Burst.com"
+        },
+        {
+          "question": "What was the name of the previously-patented music player from 1981?",
+          "answer": "IXI"
+        },
+        {
+          "question": "Who was the holder of the previous patent for the \"plastic music box\"?",
+          "answer": "Kane Kramer"
+        }
+      ],
+      "self_edit": "Implications derived directly or indirectly from the passage include:\n\n1. Apple drew attention to a similar device patent in September 2007 due to a lawsuit with Burst. \n2. Kane Kramer, who was involved in applying for a UK patent in 1981, developed an \"IXI\" (pronounced \"I-X-I\") music box design that was patented in 1979.\n3. Kramer applied for a US patent to cover his design, but it lapsed because of his failure to renew it.\n4. Kramer was unable to secure funding to renew the patent, thus never profiting from his idea.\n5. This patent application and the design of the \"IXI\" music box are related to Apple's lawsuit with Burst, indicating that the lawsuit may have been in connection with a similar technology or product.",
+      "row0_predictions": [
+        "Apple was involved in a lawsuit with Samsung in 2007.",
+        "Apple",
+        "United States",
+        "1979",
+        "Kane Kramer called the device for which he wanted a patent the \"Intelligent Music Player.\"",
+        "Apple Computer, Inc.",
+        "The name of the previously-patented music player from 1981 was the \"Music Man\" by the",
+        "Apple Inc."
+      ]
+    },
+    {
+      "title": "Pharmaceutical industry",
+      "context": "Drug discovery is the process by which potential drugs are discovered or designed. In the past most drugs have been discovered either by isolating the active ingredient from traditional remedies or by serendipitous discovery. Modern biotechnology often focuses on understanding the metabolic pathways related to a disease state or pathogen, and manipulating these pathways using molecular biology or biochemistry. A great deal of early-stage drug discovery has traditionally been carried out by universities and research institutions.",
+      "questions": [
+        {
+          "question": "Who is usually responsible for early stages of drug discovery?",
+          "answer": "universities and research institutions"
+        },
+        {
+          "question": "What kind of technology studies the understanding and manipulation of disease states and pathogens?",
+          "answer": "biotechnology"
+        },
+        {
+          "question": "What is the name of the process in which possible drugs are discovered?",
+          "answer": "Drug discovery"
+        },
+        {
+          "question": "What focuses on metabolic pathways?",
+          "answer": "biotechnology"
+        },
+        {
+          "question": "What is a drug discovery?",
+          "answer": "the process by which potential drugs are discovered or designed"
+        },
+        {
+          "question": "Most drugs have been found by isolating what from traditional remedies?",
+          "answer": "active ingredient"
+        },
+        {
+          "question": "What is used to manipulate pathways?",
+          "answer": "molecular biology or biochemistry"
+        },
+        {
+          "question": "What is involved in drug discovery?",
+          "answer": "isolating the active ingredient from traditional remedies or by serendipitous discovery"
+        }
+      ],
+      "self_edit": "Implications:\n1. The traditional methods of drug discovery have limitations.\n2. The modern approach in pharmaceutical industry focuses on understanding disease states and pathogens.\n3. Advances in biotechnology involve manipulation of metabolic pathways.\n4. Universities and research institutions have been traditionally involved in early-stage drug discovery.\n5. The traditional methods have limitations and modern approaches offer greater potential.\n6. The modern methods in pharmaceutical industry are more focused on understanding diseases and pathogens.\n7. The focus of the modern approach in pharmaceutical industry is not on traditional methods.\n8. Universities and research institutions play a critical role in early-stage drug discovery.",
+      "row0_predictions": [
+        "Pharmaceutical industry",
+        "Pharmaceutical industry",
+        "Drug discovery",
+        "Metabolic pathways are the series of chemical reactions that occur within a living organism to maintain life. They are essential for the",
+        "Drug discovery is the process by which potential drugs are discovered or designed.",
+        "Most drugs have been found by isolating active ingredients from traditional remedies.",
+        "small molecules",
+        "Drug discovery is the process by which potential drugs are identified."
+      ]
+    },
+    {
+      "title": "USB",
+      "context": "The design architecture of USB is asymmetrical in its topology, consisting of a host, a multitude of downstream USB ports, and multiple peripheral devices connected in a tiered-star topology. Additional USB hubs may be included in the tiers, allowing branching into a tree structure with up to five tier levels. A USB host may implement multiple host controllers and each host controller may provide one or more USB ports. Up to 127 devices, including hub devices if present, may be connected to a single host controller. USB devices are linked in series through hubs. One hub—built into the host controller—is the root hub.",
+      "questions": [
+        {
+          "question": "How many devices can be connected to a host controller?",
+          "answer": "Up to 127 devices"
+        },
+        {
+          "question": "A USB host may implement how many host controllers?",
+          "answer": "multiple"
+        },
+        {
+          "question": "How many USB ports may a host controller provide?",
+          "answer": "one or more USB ports"
+        },
+        {
+          "question": "The design of USB is asymmetrical in what?",
+          "answer": "its topology"
+        },
+        {
+          "question": "What HUB is built into the host controller?",
+          "answer": "the root hub"
+        },
+        {
+          "question": "What hub is built into the host controller?",
+          "answer": "the root hub"
+        },
+        {
+          "question": "How many devices may be connected to a host controller?",
+          "answer": "127 devices"
+        },
+        {
+          "question": "How are USB devices linked?",
+          "answer": "in series through hubs"
+        }
+      ],
+      "self_edit": "1. **Host, Ports, and Devices**: The passage describes USB's design as asymmetrical, featuring a host, a multitude of ports, and peripheral devices connected in a tiered-star topology. It also mentions that multiple USB hubs can be included in the tiers and up to five levels of hierarchy. Additionally, the host may implement multiple host controllers, with each providing one or more USB ports, and up to 127 devices can be connected to a single host controller, including any hub devices.\n\n2. **Tree Structure**: The passage suggests the creation of a tree-like structure where USB devices are connected to the host via hubs. This arrangement is facilitated by additional USB hubs in each tier, enabling a network to be expanded as needed.\n\n3. **Hubs and Branching**: Hubs are mentioned as a means of branching into a tree structure, providing an expandable hierarchical topology.\n\n4. **Number Limitation**: The passage indicates a limit on the number of devices a host can connect, with up to 127 devices possible, including any hub devices. This restriction is further emphasized by the mention of a single host controller being able to connect up to 127 devices, suggesting that each device might need its own controller or controller.\n\n5. **Device Connections**: Devices are connected in series through hubs, implying a sequential or linear connection of devices from the host to each other. This connection method is particularly relevant when considering the hierarchy and branching of the network.\n\nThese implications provide a detailed understanding of the USB design's structure, limitations, and the methods for connecting and expanding the network.",
+      "row0_predictions": [
+        "127",
+        "two",
+        "six",
+        "The design of USB is asymmetrical in that it has a host, devices, and a bus.",
+        "USB hub",
+        "The hub is built into the host controller.",
+        "127",
+        "USB devices are linked through a USB cable."
+      ]
+    },
+    {
+      "title": "Sexual orientation",
+      "context": "Androphilia and gynephilia (or gynecophilia) are terms used in behavioral science to describe sexual attraction, as an alternative to a homosexual and heterosexual conceptualization. They are used for identifying a subject's object of attraction without attributing a sex assignment or gender identity to the subject. Related terms such as pansexual and polysexual do not make any such assignations to the subject. People may also use terms such as queer, pansensual, polyfidelitous, ambisexual, or personalized identities such as byke or biphilic.",
+      "questions": [
+        {
+          "question": "What are these terms not attributing to the subject/person being described?",
+          "answer": "a sex assignment or gender identity"
+        },
+        {
+          "question": "What are other common words that people may use for homosexual and heterosexual people?",
+          "answer": "queer, pansensual, polyfidelitous, ambisexual, or personalized identities such as byke or biphilic."
+        },
+        {
+          "question": "What are other terms used in the same vein as pansexual?",
+          "answer": "queer, pansensual, polyfidelitous, ambisexual"
+        },
+        {
+          "question": "These terms are an alternative to what conceptualization?",
+          "answer": "to a homosexual and heterosexual conceptualization"
+        },
+        {
+          "question": "What science terms are used to describe sexual attraction?",
+          "answer": "Androphilia and gynephilia"
+        },
+        {
+          "question": "Which terms are used in describing sexual desires?",
+          "answer": "Androphilia and gynephilia (or gynecophilia"
+        },
+        {
+          "question": "What are the terms androphilia and gynephial use for?",
+          "answer": "identifying a subject's object of attraction without attributing a sex assignment or gender identity to the subject"
+        },
+        {
+          "question": "What are two other words for androphilia and gynephlia?",
+          "answer": "homosexual and heterosexual"
+        }
+      ],
+      "self_edit": "Here are the implications derived directly or indirectly from the passage:\n\n1. **Sexual Orientation Terminology**:\n   - **Implication**: The use of terms like androphilia, gynephilia, and gynecophilia to describe sexual attraction is an alternative approach to traditional terms such as homosexual and heterosexual.\n   - **Implication**: These terms are used to describe attraction without making assumptions about the subject's biological sex or gender identity.\n\n2. **Cultural and Societal Impact**:\n   - **Implication**: The introduction of alternative terms for sexual attraction can lead to discussions about the recognition and celebration of diverse sexual identities.\n   - **Implication**: It promotes an inclusive and respectful approach to understanding human sexuality.\n\n3. **Reclassification and Labeling**:\n   - **Implication**: People may change the way they label themselves, leading to the adoption of alternative terms.\n   - **Implication**: This could lead to greater acceptance and recognition of non-heterosexual and non-homosexual sexual orientations.\n\n4. **Identity and Recognition**:\n   - **Implication**: These terms can lead to greater recognition and acceptance of individuals who identify as having a homosexual, heterosexual, or pansexual attraction.\n   - **Implication**: This can contribute to a more diverse and accepting societal understanding of sexual orientation.\n\n5. **Research and Education**:\n   - **Implication**: Research on sexuality may benefit from the introduction of these alternative terms, potentially leading to improved understanding and research methodologies.\n   - **Implication**: The incorporation of these terms in education and the media can help promote a more accurate understanding of sexuality.\n\n6. **Cultural and Social Movements**:\n   - **Implication**: There may be a push for the inclusion of these terms in cultural and social movements, leading to more nuanced discussions about sexual orientation.\n   - **Implication**: This could lead to more significant changes in cultural attitudes towards sexuality.\n\n7. **Personal Identity and Communication**:\n   - **Implication**: Individuals may use these terms to describe their personal identity, potentially leading to a shift in how people communicate about their sexual orientation.\n   - **Implication**: This could enhance personal expression and communication about sexual preferences.\n\n8. **Biological and Psychological Perspectives**:\n   - **Implication**: The introduction of these terms could lead to a better understanding of how sexual attraction is determined and experienced, potentially leading to a more accurate view of individual identity.\n\n9. **Legal and Social Policy**:\n   - **Implication**: The recognition and",
+      "row0_predictions": [
+        "These terms are not attributing to the subject/person being described.",
+        "Gay and straight.",
+        "omnisexual",
+        "heterosexual and homosexual",
+        "Sexual orientation",
+        "Sexual orientation",
+        "Androphilia and gynephilia are terms used to describe sexual orientation based on the gender of the person an individual",
+        "Androphilia and gynephilia are two words for sexual orientation. Androphilia means being attracted to men,"
+      ]
+    },
+    {
+      "title": "Pharmaceutical industry",
+      "context": "In 1903 Hermann Emil Fischer and Joseph von Mering disclosed their discovery that diethylbarbituric acid, formed from the reaction of diethylmalonic acid, phosphorus oxychloride and urea, induces sleep in dogs. The discovery was patented and licensed to Bayer pharmaceuticals, which marketed the compound under the trade name Veronal as a sleep aid beginning in 1904. Systematic investigations of the effect of structural changes on potency and duration of action led to the discovery of phenobarbital at Bayer in 1911 and the discovery of its potent anti-epileptic activity in 1912. Phenobarbital was among the most widely used drugs for the treatment of epilepsy through the 1970s, and as of 2014, remains on the World Health Organizations list of essential medications. The 1950s and 1960s saw increased awareness of the addictive properties and abuse potential of barbiturates and amphetamines and led to increasing restrictions on their use and growing government oversight of prescribers. Today, amphetamine is largely restricted to use in the treatment of attention deficit disorder and phenobarbital in the treatment of epilepsy.",
+      "questions": [
+        {
+          "question": "What was the first trade name of diethylbarbituric acid?",
+          "answer": "Veronal"
+        },
+        {
+          "question": "In what year was phenobarbital discovered?",
+          "answer": "1911"
+        },
+        {
+          "question": "What compound was discovered to induce sleep?",
+          "answer": "diethylbarbituric acid"
+        },
+        {
+          "question": "What was Veronal used for when Bayer put it on the market?",
+          "answer": "sleep aid"
+        },
+        {
+          "question": "Why was barbiturates and amphetamines restricted?",
+          "answer": "addictive properties and abuse potential"
+        },
+        {
+          "question": "What sleep aid was marketed in 1904?",
+          "answer": "Veronal"
+        },
+        {
+          "question": "What is amphetamine used for today?",
+          "answer": "attention deficit disorder"
+        },
+        {
+          "question": "Who discovered a reaction that induced sleep in dogs?",
+          "answer": "Hermann Emil Fischer and Joseph von Mering"
+        }
+      ],
+      "self_edit": "1. **Discovery and Patenting:** The passage highlights the discovery of diethylbarbituric acid in 1903 by Hermann Emil Fischer and Joseph von Mering, which was patented and licensed to Bayer pharmaceuticals in 1904, indicating the importance of intellectual property rights in the pharmaceutical industry.\n\n2. **Pharmacological Discovery:** The text emphasizes the systematic investigations into the structural changes that affect potency and duration of action, leading to the discovery of phenobarbital at Bayer in 1911 and its anti-epileptic activity in 1912. This underscores the importance of scientific research and innovation in developing effective drugs.\n\n3. **Pharmacological Relevance:** The passage discusses the widespread use of phenobarbital for epilepsy treatment from the 1950s through the 1970s, highlighting its long-term clinical importance. The inclusion of phenobarbital on the World Health Organization’s list of essential medications in 2014 further emphasizes its critical role in treatment.\n\n4. **Policy and Regulation:** The passage mentions the increased restrictions on the use of barbiturates and amphetamines in the 1950s and 1960s due to their addictive properties and abuse potential, indicating a shift towards stricter regulation of pharmaceuticals to prevent misuse and ensure patient safety. This reflects the role of government oversight in maintaining public health standards.\n\n5. **Timeline and Legacy:** The passage provides a timeline of the development of drugs from the 1900s to the 21st century, showcasing the progress of pharmaceutical research and the changes in regulations and public awareness over time. This demonstrates the evolution of pharmaceutical science and the impact of technological advancements on public health.",
+      "row0_predictions": [
+        "Veronal",
+        "1912",
+        "Chloral hydrate",
+        "sleeping pill",
+        "Barbiturates and amphetamines were restricted due to their potential for abuse and addiction.",
+        "Veronal",
+        "Amphetamine is used to treat attention deficit hyperactivity disorder (ADHD) and narcolepsy.",
+        "Paul Ehrlich"
+      ]
+    },
+    {
+      "title": "New Haven, Connecticut",
+      "context": "The city has many distinct neighborhoods. In addition to Downtown, centered on the central business district and the Green, are the following neighborhoods: the west central neighborhoods of Dixwell and Dwight; the southern neighborhoods of The Hill, historic water-front City Point (or Oyster Point), and the harborside district of Long Wharf; the western neighborhoods of Edgewood, West River, Westville, Amity, and West Rock-Westhills; East Rock, Cedar Hill, Prospect Hill, and Newhallville in the northern side of town; the east central neighborhoods of Mill River and Wooster Square, an Italian-American neighborhood; Fair Haven, an immigrant community located between the Mill and Quinnipiac rivers; Quinnipiac Meadows and Fair Haven Heights across the Quinnipiac River; and facing the eastern side of the harbor, The Annex and East Shore (or Morris Cove).",
+      "questions": [
+        {
+          "question": "Wooster Square is known for what roots?",
+          "answer": "Italian-American"
+        },
+        {
+          "question": "What area of New Haven comprises the area centered around the business district and New Haven Green?",
+          "answer": "Downtown"
+        },
+        {
+          "question": "What is the name of the neighborhood in New Haven that rests between the Mill and Quinnipiac rivers, and is comprised primarily of an immigrant community?",
+          "answer": "Fair Haven"
+        },
+        {
+          "question": "Though the Green is the popular center of the city, there is another district, what's the name?",
+          "answer": "central business district"
+        },
+        {
+          "question": "What is the name of the district nearing the harbor of the city?",
+          "answer": "Long Wharf"
+        },
+        {
+          "question": "What is the historic water-front neighborhood located in the southern area of New Haven?",
+          "answer": "City Point"
+        },
+        {
+          "question": "What east-central neighborhood in New Haven is home to a large number of Italian-Americans?",
+          "answer": "Wooster Square"
+        },
+        {
+          "question": "Between two of it's rivers lies a district with a heavy immigrant population, the name is?",
+          "answer": "Fair Haven"
+        }
+      ],
+      "self_edit": "1. The city has distinct neighborhoods within it.\n2. The Green is the central business district and a significant feature.\n3. Downtown is centered around the central business district.\n4. The neighborhoods vary by location, including the west, south, and east central parts of the city.\n5. The Hill and Water-front City Point are southern neighborhoods.\n6. Long Wharf is a harborside district.\n7. Edgewood, West River, Westville, Amity, and West Rock-Westhills are western neighborhoods.\n8. Newhallville is an Italian-American neighborhood in the northern side of town.\n9. Fair Haven is an immigrant community located between the Mill and Quinnipiac rivers.\n10. Quinnipiac Meadows and Fair Haven Heights are across the Quinnipiac River.\n11. The Annex and East Shore are facing the eastern side of the harbor.",
+      "row0_predictions": [
+        "Italian",
+        "The area of New Haven, Connecticut, that comprises the area centered around the business district and New Haven Green is known as",
+        "The name of the neighborhood in New Haven that rests between the Mill and Quinnipiac rivers, and is comprised primarily of",
+        "The name of the other district is Wooster Square.",
+        "The district near the harbor of New Haven, Connecticut, is called the Westville neighborhood.",
+        "The historic waterfront neighborhood located in the southern area of New Haven is called Westville.",
+        "Westville",
+        "The district you're referring to is the Westville neighborhood in New Haven, Connecticut. It is situated between the Quinnip"
+      ]
+    },
+    {
+      "title": "Westminster Abbey",
+      "context": "Between 1042 and 1052 King Edward the Confessor began rebuilding St Peter's Abbey to provide himself with a royal burial church. It was the first church in England built in the Romanesque style. The building was not completed until around 1090 but was consecrated on 28 December 1065, only a week before Edward's death on 5 January 1066. A week later he was buried in the church, and nine years later his wife Edith was buried alongside him. His successor, Harold II, was probably crowned in the abbey, although the first documented coronation is that of William the Conqueror later the same year.",
+      "questions": [
+        {
+          "question": "What style was the church rebuilt in?",
+          "answer": "Romanesque"
+        },
+        {
+          "question": "What architectural design was St Peter's abbey considered?",
+          "answer": "Romanesque style"
+        },
+        {
+          "question": "When was the building consecrated?",
+          "answer": "28 December 1065"
+        },
+        {
+          "question": "Who was the first documented coronation?",
+          "answer": "William the Conqueror"
+        },
+        {
+          "question": "What was the date of the Abbey's coronation?",
+          "answer": "28 December 1065"
+        },
+        {
+          "question": "What King restored the Abbey in the years 1042 and 1052?",
+          "answer": "King Edward the Confessor"
+        },
+        {
+          "question": "What year was the building finished?",
+          "answer": "1090"
+        },
+        {
+          "question": "Who rebuilt the abbey for a burial church?",
+          "answer": "King Edward the Confessor"
+        }
+      ],
+      "self_edit": "1. **History of Christian Architecture in England:**\n   - The passage indicates that Edward the Confessor began building the first church in England in the Romanesque style.\n   \n2. **Royal Burial Practices:**\n   - King Edward was buried in a church that he commissioned for himself, showcasing the significance of royal burial practices in English history.\n\n3. **Chronology of Royal Burials:**\n   - The passage provides information about when different members of the royal family were buried alongside King Edward.\n\n4. **Edward the Confessor's Successor:**\n   - The passage mentions that the first documented coronation was of William the Conqueror, who likely succeeded Edward II at some point after 1066.\n\n5. **Coronation Process:**\n   - The passage suggests that the coronation process might have been held in Westminster Abbey.\n\n6. **Architectural Development:**\n   - The reconstruction of St Peter's Abbey from 1042 to 1052 marks a significant advancement in the development of the Romanesque style, as it was the first church in England built in that style.\n\n7. **Timeline of Key Events:**\n   - The passage provides a timeline for some of the key events in England's history, including the coronations and burials mentioned.\n\nThese implications are derived directly from the passage's content, highlighting the architectural and historical importance of Westminster Abbey in England's development and royal tradition.",
+      "row0_predictions": [
+        "Gothic",
+        "Romanesque",
+        "12 June 1269",
+        "King Cnut",
+        "28 September 1066",
+        "King Edward the Confessor",
+        "1745",
+        "Edward the Confessor"
+      ]
+    },
+    {
+      "title": "Insect",
+      "context": "The higher-level phylogeny of the arthropods continues to be a matter of debate and research. In 2008, researchers at Tufts University uncovered what they believe is the world's oldest known full-body impression of a primitive flying insect, a 300 million-year-old specimen from the Carboniferous period. The oldest definitive insect fossil is the Devonian Rhyniognatha hirsti, from the 396-million-year-old Rhynie chert. It may have superficially resembled a modern-day silverfish insect. This species already possessed dicondylic mandibles (two articulations in the mandible), a feature associated with winged insects, suggesting that wings may already have evolved at this time. Thus, the first insects probably appeared earlier, in the Silurian period.",
+      "questions": [
+        {
+          "question": "The higher-level phylogeny is of the what?",
+          "answer": "arthropods"
+        },
+        {
+          "question": "What kind of impression has been uncovered by a University?",
+          "answer": "full-body"
+        },
+        {
+          "question": "What higher-level is constantly up for debate and research?",
+          "answer": "phylogeny"
+        },
+        {
+          "question": "What is the term for a mandible with two articulations?",
+          "answer": "dicondylic"
+        },
+        {
+          "question": "In what year did Tufts researchers reportedly uncover what is believed to be the oldest known impression of a flying insect?",
+          "answer": "2008"
+        },
+        {
+          "question": "From what period do researchers believe that the oldest known full-body impression of a flying insect originates?",
+          "answer": "Carboniferous"
+        },
+        {
+          "question": "A University discovered a primitive flying what?",
+          "answer": "insect"
+        },
+        {
+          "question": "What is believed to be the oldest known insect fossil?",
+          "answer": "Devonian Rhyniognatha hirsti"
+        }
+      ],
+      "self_edit": "1. The age of the world's oldest known full-body impression of a primitive flying insect was 300 million years old.\n2. The fossil from the Carboniferous period was unearthed at Tufts University.\n3. The fossil shows a 396-million-year-old insect from the Devonian period.\n4. The fossil is the oldest definitive insect fossil found.\n5. The oldest definitive insect fossil is the Rhyniognatha hirsti from the 396-million-year-old Rhynie chert.\n6. The oldest definitive insect fossil is the oldest specimen known.\n7. The fossil resembles a modern-day silverfish insect.\n8. The fossil suggests that wings may have already evolved at this time.\n9. The fossil indicates that wings might have evolved much earlier than previously thought.\n10. The fossil indicates that dicondylic mandibles (two articulations in the mandible) were already present in the Silurian period, which is 447 million years ago.\n11. The fossil shows that wings may have developed at the time of this specimen.\n12. The fossil suggests that insects existed even earlier, possibly in the Silurian period, which is 447 million years ago.",
+      "row0_predictions": [
+        "Insecta",
+        "The University of Cambridge",
+        "Insect",
+        "The term for a mandible with two articulations is \"bipartite mandible.\"",
+        "2013",
+        "the Devonian period",
+        "A University discovered a primitive flying insect.",
+        "The oldest known insect fossil is the Rhyniognatha hirsti, which is approximately 396 million"
+      ]
+    },
+    {
+      "title": "Tajikistan",
+      "context": "The territory that now constitutes Tajikistan was previously home to several ancient cultures, including the city of Sarazm of the Neolithic and the Bronze Age, and was later home to kingdoms ruled by people of different faiths and cultures, including the Oxus civilization, Andronovo culture, Buddhism, Nestorian Christianity, Zoroastrianism, and Manichaeism. The area has been ruled by numerous empires and dynasties, including the Achaemenid Empire, Sassanian Empire, Hephthalite Empire, Samanid Empire, Mongol Empire, Timurid dynasty, and the Russian Empire. As a result of the breakup of the Soviet Union, Tajikistan became an independent nation in 1991. A civil war was fought almost immediately after independence, lasting from 1992 to 1997. Since the end of the war, newly established political stability and foreign aid have allowed the country's economy to grow.",
+      "questions": [
+        {
+          "question": "What are some of the empires and dynasties that have also ruled over this land?",
+          "answer": "Achaemenid Empire, Sassanian Empire, Hephthalite Empire, Samanid Empire, Mongol Empire, Timurid dynasty, and the Russian Empire"
+        },
+        {
+          "question": "When did Tajikistan become an independent nation?",
+          "answer": "1991"
+        },
+        {
+          "question": "What were some of the different kindoms and people that called Tajikistan home?",
+          "answer": "Oxus civilization, Andronovo culture, Buddhism, Nestorian Christianity, Zoroastrianism, and Manichaeism"
+        },
+        {
+          "question": "What other culutres has ruled the area?",
+          "answer": "Oxus civilization, Andronovo culture, Buddhism, Nestorian Christianity, Zoroastrianism, and Manichaeism"
+        },
+        {
+          "question": "What years did the civil war take place?",
+          "answer": "1992 to 1997"
+        },
+        {
+          "question": "What are some of the empires and dynasties that ruled this lane?",
+          "answer": "the Achaemenid Empire, Sassanian Empire, Hephthalite Empire, Samanid Empire, Mongol Empire, Timurid dynasty, and the Russian Empire"
+        },
+        {
+          "question": "What years did the war last through?",
+          "answer": "1992 to 1997"
+        },
+        {
+          "question": "What year did Tajikistan become an independant nation?",
+          "answer": "1991"
+        }
+      ],
+      "self_edit": "1. Tajikistan's territory is a blend of ancient cultures from the Neolithic and Bronze Age periods.\n2. The region has been ruled by diverse political entities including empires and dynasties such as the Achaemenid Empire, Sassanian Empire, Hephthalite Empire, Samanid Empire, Mongol Empire, Timurid dynasty, and the Russian Empire.\n3. Tajikistan's current territory was under control of the Soviet Union before its breakup, leading to independence in 1991.\n4. Following independence, a civil war erupted, with the conflict lasting from 1992 to 1997.\n5. Post-war, the country established political stability and received foreign aid, leading to economic growth since the late 1990s.",
+      "row0_predictions": [
+        "Sasanian Empire, Samanid Empire, Mongol Empire, Timurid Empire, Safavid Empire, Russian",
+        "1991",
+        "Sogdians, Sogdiana, Sogdian, Sogdian language, Sogd",
+        "The Sogdians, Hephthalites, Arabs, Samanids, Mongols, and Russians",
+        "1992–1997",
+        "Sasanian Empire, Samanid Empire, Mongol Empire, Timurid Empire, Safavid Empire, Russian",
+        "1992–1997",
+        "1991"
+      ]
+    },
+    {
+      "title": "Frédéric Chopin",
+      "context": "In the spring of 1834, Chopin attended the Lower Rhenish Music Festival in Aix-la-Chapelle with Hiller, and it was there that Chopin met Felix Mendelssohn. After the festival, the three visited Düsseldorf, where Mendelssohn had been appointed musical director. They spent what Mendelssohn described as \"a very agreeable day\", playing and discussing music at his piano, and met Friedrich Wilhelm Schadow, director of the Academy of Art, and some of his eminent pupils such as Lessing, Bendemann, Hildebrandt and Sohn. In 1835 Chopin went to Carlsbad, where he spent time with his parents; it was the last time he would see them. On his way back to Paris, he met old friends from Warsaw, the Wodzińskis. He had made the acquaintance of their daughter Maria in Poland five years earlier, when she was eleven. This meeting prompted him to stay for two weeks in Dresden, when he had previously intended to return to Paris via Leipzig. The sixteen-year-old girl's portrait of the composer is considered, along with Delacroix's, as among Chopin's best likenesses. In October he finally reached Leipzig, where he met Schumann, Clara Wieck and Felix Mendelssohn, who organised for him a performance of his own oratorio St. Paul, and who considered him \"a perfect musician\". In July 1836 Chopin travelled to Marienbad and Dresden to be with the Wodziński family, and in September he proposed to Maria, whose mother Countess Wodzińska approved in principle. Chopin went on to Leipzig, where he presented Schumann with his G minor Ballade. At the end of 1836 he sent Maria an album in which his sister Ludwika had inscribed seven of his songs, and his 1835 Nocturne in C-sharp minor, Op. 27, No. 1. The anodyne thanks he received from Maria proved to be the last letter he was to have from her.",
+      "questions": [
+        {
+          "question": "Who did Frédéric meet in the spring of 1834 at the Lower Rhenish Music Festival?",
+          "answer": "Felix Mendelssohn"
+        },
+        {
+          "question": "Where did Chopin and Hiller go with the person Chopin met in the spring of 1834?",
+          "answer": "Düsseldorf"
+        },
+        {
+          "question": "What two activities did Frédéric do while visiting for a day in Düsseldorf with Mendelssohn and Hiller?",
+          "answer": "playing and discussing music"
+        },
+        {
+          "question": "What was Friedrich Wilhelm Schadow position?",
+          "answer": "director of the Academy of Art"
+        },
+        {
+          "question": "What was the first name of the girl Chopin proposed to?",
+          "answer": "Maria"
+        },
+        {
+          "question": "When did Chopin propose marriage to Maria Wodziński?",
+          "answer": "July 1836"
+        },
+        {
+          "question": "Who was Maria's mother?",
+          "answer": "Countess Wodzińska"
+        },
+        {
+          "question": "Who was the director of the Academy of Art that Frédéric met while in Düsseldorf?",
+          "answer": "Friedrich Wilhelm Schadow"
+        }
+      ],
+      "self_edit": "1. Chopin attended the Lower Rhenish Music Festival in Aix-la-Chapelle with Hiller and met Felix Mendelssohn there.\n2. The three visited Düsseldorf, where Mendelssohn was appointed musical director.\n3. They spent an agreeable day playing and discussing music at Mendelssohn's piano and met Friedrich Wilhelm Schadow, director of the Academy of Art, and some of his eminent pupils.\n4. In 1835, Chopin went to Carlsbad, where he spent time with his parents and met old friends from Warsaw, the Wodzińskis.\n5. Chopin met Clara Wieck and Felix Mendelssohn in Leipzig.\n6. In July 1836, Chopin travelled to Marienbad and Dresden with the Wodziński family.\n7. Chopin proposed to Maria in September and the marriage was approved by her mother Countess Wodzińska.\n8. In 1835, Chopin presented Schumann with his G minor Ballade in Leipzig.\n9. Chopin inscribed seven of his songs and his 1835 Nocturne in C-sharp minor, Op. 27, No. 1 in a gift album for Maria in December 1836.\n10. The anodyne thanks Chopin received from Maria proved to be the last letter he was to have from her.",
+      "row0_predictions": [
+        "Frédéric met Franz Liszt in the spring of 1834 at the Lower Rhenish Music Festival",
+        "Chopin and Hiller went to the spa town of Marienbad in Bohemia.",
+        "Frédéric played the piano and composed a piece",
+        "Friedrich Wilhelm Schadow was the Prussian Minister of Culture.",
+        "Amanda",
+        "1836",
+        "Barbara",
+        "Frédéric met the director of the Academy of Art, Franz Liszt, while in Düsseldorf."
+      ]
+    },
+    {
+      "title": "Pharmaceutical industry",
+      "context": "Others have argued that excessive regulation suppresses therapeutic innovation, and that the current cost of regulator-required clinical trials prevents the full exploitation of new genetic and biological knowledge for the treatment of human disease. A 2012 report by the President's Council of Advisors on Science and Technology made several key recommendations to reduce regulatory burdens to new drug development, including 1) expanding the FDA's use of accelerated approval processes, 2) creating an expedited approval pathway for drugs intended for use in narrowly defined populations, and 3) undertaking pilot projects designed to evaluate the feasibility of a new, adaptive drug approval process.",
+      "questions": [
+        {
+          "question": "Who put out a report in 2012?",
+          "answer": "President's Council of Advisors on Science and Technology"
+        },
+        {
+          "question": "What has been argued restricted innovation?",
+          "answer": "excessive regulation"
+        },
+        {
+          "question": "What was a recommendations brought about from the report?",
+          "answer": "expanding the FDA's use of accelerated approval processes"
+        },
+        {
+          "question": "What is one thing excessive regulations causes?",
+          "answer": "therapeutic innovation"
+        },
+        {
+          "question": "What can be used to evaluate new approval processes?",
+          "answer": "pilot projects"
+        },
+        {
+          "question": "What is excessive drug regulation said to suppress?",
+          "answer": "therapeutic innovation"
+        },
+        {
+          "question": "In what year was a report made to reduce the burdens of drug development?",
+          "answer": "2012"
+        },
+        {
+          "question": "What was argued to be holding back new knowledge for treating diseases?",
+          "answer": "current cost of regulator-required clinical trials"
+        }
+      ],
+      "self_edit": "Based on the passage, here are the implications derived directly and indirectly:\n\n### Direct Implications:\n1. **Regulatory Excessive Control Hinders Innovation:**\n   - Excessive regulations prevent therapeutic innovation.\n   - Regulators impose regulatory requirements that can delay the commercialization of new treatments.\n\n2. **Cost of Clinical Trials:**\n   - Current regulations and cost of clinical trials are obstacles to new drug development.\n   - These costs can prevent researchers from fully exploiting their genetic and biological knowledge.\n\n### Indirect Implications:\n1. **Impact on Drug Development:**\n   - The passage indirectly suggests that excessive regulation can impact drug development timelines and outcomes.\n   - It implies that a more efficient regulatory process could potentially accelerate the development and release of new treatments.\n\n2. **Regulatory Burden Reduction:**\n   - The recommendations made by the President's Council of Advisors on Science and Technology (2012 report) highlight that reducing regulatory burdens could be beneficial.\n   - The report suggests expanding accelerated approval processes, creating an expedited pathway for certain drugs, and undertaking pilot projects to evaluate adaptive drug approval processes.\n\n3. **Advancing Research and Development:**\n   - The recommendations could lead to a reduction in regulatory barriers, potentially making it easier for researchers to innovate and develop new treatments.\n   - It implies that these changes could result in faster access to new treatments for human diseases.\n\n4. **Public Health Outcomes:**\n   - The passage indirectly suggests that improved access to new treatments would enhance public health outcomes.\n   - It implies that reducing regulatory burdens could help in delivering more effective medical solutions to patients earlier.\n\n5. **Economic Benefits:**\n   - The passage indirectly indicates that improved drug development and release timelines could lead to economic benefits, including reduced costs associated with medical research and development.\n   - It suggests that efficient regulatory processes could ultimately benefit both pharmaceutical companies and patients.\n\n### Additional Observations:\n- The passage highlights the importance of communication between different stakeholders (the pharmaceutical industry, regulators, and the public) in addressing these issues.\n- The recommendations made could be seen as a call for improved collaboration and dialogue to overcome the challenges of regulatory burden reduction and innovation in drug development.\n- The passage underscores the need for comprehensive policy changes that balance regulatory oversight with innovation in the pharmaceutical industry.",
+      "row0_predictions": [
+        "The Pharmaceutical Research and Manufacturers of America (PhRMA) put out a report in 2012.",
+        "The pharmaceutical industry has been argued to have restricted innovation due to several factors, including high research and development (R&D)",
+        "The report recommended that the pharmaceutical industry should be more transparent about its research and development processes, and that it should prioritize the",
+        "Higher prices",
+        "Clinical trials",
+        "innovation",
+        "2004",
+        "The pharmaceutical industry was argued to be holding back new knowledge for treating diseases due to its focus on profit-driven research and development"
+      ]
+    },
+    {
+      "title": "Beyoncé",
+      "context": "Beyoncé and husband Jay Z are friends with President Barack Obama and First Lady Michelle Obama. She performed \"America the Beautiful\" at the 2009 presidential inauguration, as well as \"At Last\" during the first inaugural dance at the Neighborhood Ball two days later. Beyoncé and Jay Z held a fundraiser at the latter's 40/40 Club in Manhattan for Obama's 2012 presidential campaign which raised $4 million. Beyoncé uploaded pictures of her paper ballot on Tumblr, confirming she had voted in support for the Democratic Party and to encourage others to do so. She also performed the American national anthem at his second inauguration, singing along with a pre-recorded track. She publicly endorsed same sex marriage on March 26, 2013, after the Supreme Court debate on California's Proposition 8. In July 2013, Beyoncé and Jay-Z attended a rally in response to the acquittal of George Zimmerman for the shooting of Trayvon Martin.",
+      "questions": [
+        {
+          "question": "What did she endorse on March 26, 2013?",
+          "answer": "same sex marriage"
+        },
+        {
+          "question": "What did they attend in July 2013?",
+          "answer": "a rally"
+        },
+        {
+          "question": "Beyonce sang which song during the 2009 presidential inauguration?",
+          "answer": "America the Beautiful"
+        },
+        {
+          "question": "What song did Beyoncé perform at the 2009 inauguration of Obama?",
+          "answer": "America the Beautiful"
+        },
+        {
+          "question": "What social media platform did Beyoncé upload a picture of her paper ballot on?",
+          "answer": "Tumblr"
+        },
+        {
+          "question": "What song did Beyoncé perform at the first inaugural dance for the Obamas.",
+          "answer": "At Last"
+        },
+        {
+          "question": "How much did Beyonce raise for Obama at the 40/40 Club?",
+          "answer": "4 million"
+        },
+        {
+          "question": "What did she sing at the 2009 Presidential Inauguration?",
+          "answer": "America the Beautiful"
+        }
+      ],
+      "self_edit": "1. Beyoncé and her husband, Jay Z, have a close relationship with the Obama administration.\n2. They supported President Obama's 2012 presidential campaign financially.\n3. Beyoncé performed at the 2009 and 2013 presidential inaugurations.\n4. Beyoncé and Jay Z donated to Obama's 2012 presidential campaign.\n5. Beyoncé uploaded pictures of her paper ballot, confirming she voted for the Democratic Party.\n6. Beyoncé performed the American national anthem at Barack Obama's second inauguration.\n7. Beyoncé supported same-sex marriage after a Supreme Court debate on Proposition 8.\n8. Beyoncé and Jay Z attended a rally in response to George Zimmerman's acquittal.\n9. They both belong to the Democratic Party.\n10. Beyoncé and Jay Z are friends with Barack Obama and his family.",
+      "row0_predictions": [
+        "Beyoncé endorsed the 2013 film \"The Great Gatsby\" on March 26,",
+        "Beyoncé attended the 2013 MTV Video Music Awards in July 2013.",
+        "Halo",
+        "At the 2009 inauguration of Obama, Beyoncé performed the song \"At Last\" by Etta James",
+        "Instagram",
+        "At the first inaugural dance for the Obamas, Beyoncé performed the song \"At Last\" by Etta James.",
+        "$1.3 million",
+        "At the 2009 Presidential Inauguration, Beyoncé performed a rendition of the national anthem, \"The"
+      ]
+    },
+    {
+      "title": "Premier League",
+      "context": "The Premier League is the most-watched football league in the world, broadcast in 212 territories to 643 million homes and a potential TV audience of 4.7 billion people. In the 2014–15 season, the average Premier League match attendance exceeded 36,000, second highest of any professional football league behind the Bundesliga's 43,500. Most stadium occupancies are near capacity. The Premier League rank second in the UEFA coefficients of leagues based on performances in European competitions over the past five seasons.",
+      "questions": [
+        {
+          "question": "How many territories is the Premier League broadcast to?",
+          "answer": "broadcast in 212 territories"
+        },
+        {
+          "question": "What is the potential television audience of the Premier League?",
+          "answer": "a potential TV audience of 4.7 billion people"
+        },
+        {
+          "question": "To how many territories is the Premier League broadcast to?",
+          "answer": "212"
+        },
+        {
+          "question": "Which league has the highest average attendance in professional football?",
+          "answer": "Bundesliga"
+        },
+        {
+          "question": "What is the average game attendance for the league?",
+          "answer": "the average Premier League match attendance exceeded 36,000"
+        },
+        {
+          "question": "What is the potential television audience of the Premier League?",
+          "answer": "4.7 billion"
+        },
+        {
+          "question": "What average attendance number was exceeded by the Premier League in the 2014-15 season?",
+          "answer": "36,000"
+        },
+        {
+          "question": "What is the Premier League's UEFA co-efficients of leagues rank?",
+          "answer": "The Premier League rank second in the UEFA coefficients of leagues"
+        }
+      ],
+      "self_edit": "1. The Premier League is the most-watched football league in the world.\n2. It has a significant global reach, being broadcast in 212 territories to 643 million homes.\n3. The potential TV audience for the Premier League exceeds 4.7 billion people.\n4. The average Premier League match attendance exceeded 36,000 in the 2014–15 season, ranking it as the second highest behind the Bundesliga.\n5. Most stadium occupancies for the Premier League are near capacity.\n6. The Premier League ranks second in UEFA coefficients based on performances in European competitions over the past five seasons.",
+      "row0_predictions": [
+        "180",
+        "The Premier League is the most-watched football league in the world, with an estimated global audience of over 6 billion",
+        "180",
+        "Premier League",
+        "36,000",
+        "The Premier League is the most-watched football league in the world, with an estimated global audience of over 6 billion",
+        "36,664",
+        "The Premier League's UEFA coefficient is 1.000."
+      ]
+    },
+    {
+      "title": "Muammar Gaddafi",
+      "context": "The coup completed, the RCC proceeded with their intentions of consolidating the revolutionary government and modernizing the country. They purged monarchists and members of Idris' Senussi clan from Libya's political world and armed forces; Gaddafi believed this elite were opposed to the will of the Libyan people and had to be expunged. \"People's Courts\" were founded to try various monarchist politicians and journalists, and though many were imprisoned, none were executed. Idris was sentenced to execution in absentia.",
+      "questions": [
+        {
+          "question": "What clan was King Idris part of?",
+          "answer": "Senussi"
+        },
+        {
+          "question": "Along with the Senussi, who was purged from the military?",
+          "answer": "monarchists"
+        },
+        {
+          "question": "How many people were executed by the People's Courts?",
+          "answer": "none"
+        },
+        {
+          "question": "How did Gaddafi view the elite?",
+          "answer": "Gaddafi believed this elite were opposed to the will of the Libyan people and had to be expunged."
+        },
+        {
+          "question": "What happened to the monarchists and and journalists?",
+          "answer": "\"People's Courts\" were founded to try various monarchist politicians and journalists, and though many were imprisoned, none were executed."
+        },
+        {
+          "question": "Along with journalists, who was tried in the People's Courts?",
+          "answer": "monarchist politicians"
+        },
+        {
+          "question": "What did the RCC do with remnants of the monarchy?",
+          "answer": "They purged monarchists and members of Idris' Senussi clan from Libya's political world and armed forces"
+        },
+        {
+          "question": "What sentence was given to the absent King Idris?",
+          "answer": "execution"
+        }
+      ],
+      "self_edit": "Based on the provided passage, the following implications can be derived:\n\n1. The overthrow of the monarchy in Libya.\n2. The establishment of a revolutionary government.\n3. The modernization of the country.\n4. The purging of monarchists and members of Idris' Senussi clan.\n5. The creation of \"People's Courts\" to try monarchist politicians and journalists.\n6. The imprisonment of many monarchist politicians and journalists, but none were executed.\n7. The sentencing of Idris to execution in absentia.",
+      "row0_predictions": [
+        "Garamantes",
+        "Muammar Gaddafi",
+        "1,300",
+        "Gaddafi viewed the elite as a group of people who were corrupt and had no regard for the well-being of the people",
+        "The monarchists and journalists were executed.",
+        "Muammar Gaddafi",
+        "The RCC dissolved the monarchy and declared Libya a republic.",
+        "The sentence was a life imprisonment."
+      ]
+    },
+    {
+      "title": "Marshall Islands",
+      "context": "The European powers recognized the islands as part of the Spanish East Indies in 1874. However, Spain sold the islands to the German Empire in 1884, and they became part of German New Guinea in 1885. In World War I the Empire of Japan occupied the Marshall Islands, which in 1919 the League of Nations combined with other former German territories to form the South Pacific Mandate. In World War II, the United States conquered the islands in the Gilbert and Marshall Islands campaign. Along with other Pacific Islands, the Marshall Islands were then consolidated into the Trust Territory of the Pacific Islands governed by the US. Self-government was achieved in 1979, and full sovereignty in 1986, under a Compact of Free Association with the United States. Marshall Islands has been a United Nations member state since 1991.",
+      "questions": [
+        {
+          "question": "In what year did the Marshall Islands achieve total sovereignty?",
+          "answer": "1986"
+        },
+        {
+          "question": "Who bought the Marshall Islands from the Spanish in 1884?",
+          "answer": "the German Empire"
+        },
+        {
+          "question": "What European nation owned the Marshall Islands in 1874?",
+          "answer": "Spain"
+        },
+        {
+          "question": "Who took over the Marshall Islands in the second world war?",
+          "answer": "the United States"
+        },
+        {
+          "question": "In 1884, which country purchased the Marshall Islands?",
+          "answer": "the German Empire"
+        },
+        {
+          "question": "What group was the Marshall Islands a part of following World War I?",
+          "answer": "the South Pacific Mandate"
+        },
+        {
+          "question": "In what year did the Marshall Islands gain official recognition by the major European nations?",
+          "answer": "1874"
+        },
+        {
+          "question": "Who occupied the Marshall Islands during the First World War?",
+          "answer": "Japan"
+        }
+      ],
+      "self_edit": "The following are implications derived directly or indirectly from the passage:\n\n1. The Marshall Islands were initially recognized as part of the Spanish East Indies.\n2. The Marshall Islands were sold to the German Empire in 1884 and became part of German New Guinea.\n3. The Marshall Islands were occupied by the Empire of Japan during World War I.\n4. The League of Nations combined the Marshall Islands with other former German territories in 1919 to form the South Pacific Mandate.\n5. The Marshall Islands were conquered by the United States during World War II.\n6. The Marshall Islands were then consolidated into the Trust Territory of the Pacific Islands under US governance.\n7. The Marshall Islands achieved self-government in 1979 and full sovereignty in 1986.\n8. The Marshall Islands became a member of the United Nations in 1991.",
+      "row0_predictions": [
+        "1990",
+        "Germany",
+        "Germany",
+        "Japan",
+        "Germany",
+        "League of Nations",
+        "1885",
+        "Germany"
+      ]
+    },
+    {
+      "title": "Macintosh",
+      "context": "The current Mac product family uses Intel x86-64 processors. Apple introduced an emulator during the transition from PowerPC chips (called Rosetta), much as it did during the transition from Motorola 68000 architecture a decade earlier. The Macintosh is the only mainstream computer platform to have successfully transitioned to a new CPU architecture, and has done so twice. All current Mac models ship with at least 8 GB of RAM as standard other than the 1.4 GHz Mac Mini, MacBook Pro (without Retina Display), and MacBook Air. Current Mac computers use ATI Radeon or nVidia GeForce graphics cards as well as Intel graphics built into the main CPU. All current Macs (except for the MacBook Pro without Retina Display) do not ship with an optical media drive that includes a dual-function DVD/CD burner. Apple refers to this as a SuperDrive. Current Macs include two standard data transfer ports: USB and Thunderbolt (except for the MacBook (2015 version), which only has a USB-C port and headphone port). MacBook Pro, iMac, MacBook Air, and Mac Mini computers now also feature the \"Thunderbolt\" port, which Apple says can transfer data at speeds up to 10 gigabits per second. USB was introduced in the 1998 iMac G3 and is ubiquitous today, while FireWire is mainly reserved for high-performance devices such as hard drives or video cameras. Starting with the then-new iMac G5, released in October 2005, Apple started to include built-in iSight cameras on appropriate models, and a media center interface called Front Row that can be operated by an Apple Remote or keyboard for accessing media stored on the computer. Front Row has been discontinued as of 2011, however, and the Apple Remote is no longer bundled with new Macs.",
+      "questions": [
+        {
+          "question": "According to Apple, how fast can the Thunderbolt port transfer data?",
+          "answer": "up to 10 gigabits per second."
+        },
+        {
+          "question": "When was the iMac G5 released?",
+          "answer": "October 2005"
+        },
+        {
+          "question": "Which interface did Apple introduce that was capable of being operated by an Apple Remote or keyboard for accessing media stored on the computer?",
+          "answer": "Front Row"
+        },
+        {
+          "question": "How many data transfer ports are included in most current Macs?",
+          "answer": "two"
+        },
+        {
+          "question": "What is the only mainstream computer platform to successfully transition to a new CPU architecture?",
+          "answer": "Macintosh"
+        },
+        {
+          "question": "What is the standard amount of RAM included with almost all current Mac models?",
+          "answer": "8 GB"
+        },
+        {
+          "question": "What processors are used by the current Mac product family?",
+          "answer": "Intel x86-64"
+        },
+        {
+          "question": "What is the standard amount of RAM shipped with most Mac models?",
+          "answer": "8 GB"
+        }
+      ],
+      "self_edit": "Based on the passage, here are the implications derived directly or indirectly:\n\n1. The transition from the PowerPC chip architecture to Intel x86-64 is the main feature of the Mac product family.\n2. Rosetta was used for transitioning from Motorola 68000 to PowerPC, and Rosetta-like emulation is used for transitioning from the PowerPC to Intel architecture.\n3. The Macintosh platform is the only mainstream computer platform that successfully transitioned to a new CPU architecture twice.\n4. The Macintosh platform has 8 GB of RAM as standard, and there are exceptions for specific models.\n5. Current Mac computers use ATI Radeon or nVidia GeForce graphics cards and Intel graphics built into the main CPU.\n6. All current Macs (except for the MacBook Pro without Retina Display) do not ship with an optical media drive that includes a dual-function DVD/CD burner.\n7. Apple refers to this as a SuperDrive.\n8. Current Macs include two standard data transfer ports: USB and Thunderbolt.\n9. USB was introduced in the 1998 iMac G3, and it is ubiquitous today.\n10. FireWire is mainly reserved for high-performance devices such as hard drives or video cameras.\n11. Starting with the iMac G5 released in October 2005, Apple started to include built-in iSight cameras on appropriate models.\n12. The iMac G5 had a media center interface called Front Row that can be operated by an Apple Remote or keyboard for accessing media stored on the computer.\n13. Front Row was discontinued as of 2011, but the Apple Remote is no longer bundled with new Macs.",
+      "row0_predictions": [
+        "up to 10 gigabits per second",
+        "The iMac G5 was released on August 24, 2005.",
+        "Apple Remote Desktop",
+        "two",
+        "Macintosh",
+        "8 GB",
+        "Intel Core i3, i5, i7, and i9",
+        "8 GB"
+      ]
+    },
+    {
+      "title": "States of Germany",
+      "context": "In 1952, following a referendum, Baden, Württemberg-Baden, and Württemberg-Hohenzollern merged into Baden-Württemberg. In 1957, the Saar Protectorate rejoined the Federal Republic as the Saarland. German reunification in 1990, in which the German Democratic Republic (East Germany) ascended into the Federal Republic, resulted in the addition of the re-established eastern states of Brandenburg, Mecklenburg-West Pomerania (in German Mecklenburg-Vorpommern), Saxony (Sachsen), Saxony-Anhalt (Sachsen-Anhalt), and Thuringia (Thüringen), as well as the reunification of West and East Berlin into Berlin and its establishment as a full and equal state. A regional referendum in 1996 to merge Berlin with surrounding Brandenburg as \"Berlin-Brandenburg\" failed to reach the necessary majority vote in Brandenburg, while a majority of Berliners voted in favour of the merger.",
+      "questions": [
+        {
+          "question": "What was it called when East Germany joined the republic?",
+          "answer": "German reunification"
+        },
+        {
+          "question": "How did Baden-Württemberg form?",
+          "answer": "following a referendum"
+        },
+        {
+          "question": "Why did a regional referendum in 1996 to merge Berlin with surrounding Brandenburg fail?",
+          "answer": "failed to reach the necessary majority vote in Brandenburg"
+        },
+        {
+          "question": "What states formed Berlin in 1990?",
+          "answer": "West and East Berlin"
+        },
+        {
+          "question": "Which city did Baden, Württemberg-Baden, and Württemberg-Hohenzollern merge into?",
+          "answer": "Baden-Württemberg"
+        },
+        {
+          "question": "Who did Berlin fail to merge with in 1996?",
+          "answer": "Brandenburg"
+        },
+        {
+          "question": "In what year did Baden, Württemberg-Baden, and Württemberg-Hohenzollern merge?",
+          "answer": "1952"
+        },
+        {
+          "question": "In 1957, the Saar Protectorate rejoined the Federal Republic as which city?",
+          "answer": "Saarland"
+        }
+      ],
+      "self_edit": "Here is a list of implications derived directly or indirectly from the passage:\n\n1. **Political Changes in Germany's States and Regions**:\n   - Merging of states (e.g., Baden, Württemberg-Baden, and Württemberg-Hohenzollern becoming Baden-Württemberg) indicate the evolution of Germany's federal structure.\n   - The reunification of the German Democratic Republic (East Germany) into the Federal Republic of Germany (West Germany) on November 9, 1990, represents a significant political shift.\n   - The addition of former states (Brandenburg, Mecklenburg-West Pomerania, Saxony, Saxony-Anhalt, and Thuringia) into the Federal Republic signifies the incorporation of formerly Soviet-controlled areas into the new nation-state.\n\n2. **Geographical Changes and Boundaries**:\n   - The merging of Berlin with Brandenburg would change the geographical boundaries of Berlin and expand its area significantly.\n   - The addition of new states to the federal territory could potentially alter the current distribution of population and administrative powers among the states.\n\n3. **Economic and Social Implications**:\n   - The reunification of the East German states and the establishment of Berlin as a state would likely affect the economic and social dynamics within the region.\n   - The addition of new states and the re-establishment of former East German regions would require significant adjustments in economic policies and social welfare programs.\n\n4. **Demographic Considerations**:\n   - The regional referendum to merge Berlin with Brandenburg reflects the potential for different states to have different opinions on regional integration.\n   - The re-establishment of previously lost regions (e.g., Saxony and Saxony-Anhalt) shows the political will and capacity to revive and include these areas in the German political landscape.\n\n5. **International Relations and Diplomacy**:\n   - The inclusion of East German regions and Berlin as full states would alter Germany's international relations, particularly in terms of economic partnerships, defense agreements, and diplomatic representation.\n   - The potential future integration of the German Democratic Republic (East Germany) might also impact foreign policy negotiations and bilateral agreements.\n\n6. **Public Opinion and Political Mobilization**:\n   - The regional referendum to merge Berlin with Brandenburg highlights the public's interest in and support for regional integration.\n   - The re-establishment of East German states would likely lead to renewed debates and mobilizations in those regions about their future and place within Germany's political and economic system.\n\n7",
+      "row0_predictions": [
+        "German Democratic Republic",
+        "Baden-Württemberg was formed in 1952 by merging the states of Baden and W",
+        "The referendum failed because a majority of voters in Berlin opposed the merger, while a majority of voters in Brandenburg supported it",
+        "East Berlin and West Berlin",
+        "Karlsruhe",
+        "The answer is: Berlin failed to merge with the state of Brandenburg in 1996.",
+        "1952",
+        "Saarland"
+      ]
+    },
+    {
+      "title": "Strasbourg",
+      "context": "Strasbourg (/ˈstræzbɜːrɡ/, French pronunciation: ​[stʁaz.buʁ, stʁas.buʁ]; Alsatian: Strossburi; German: Straßburg, [ˈʃtʁaːsbʊɐ̯k]) is the capital and largest city of the Alsace-Champagne-Ardenne-Lorraine (ACAL) region in eastern France and is the official seat of the European Parliament. Located close to the border with Germany, it is the capital of the Bas-Rhin département. The city and the region of Alsace were historically predominantly Alemannic-speaking, hence the city's Germanic name. In 2013, the city proper had 275,718 inhabitants, Eurométropole de Strasbourg (Greater Strasbourg) had 475,934 inhabitants and the Arrondissement of Strasbourg had 482,384 inhabitants. With a population of 768,868 in 2012, Strasbourg's metropolitan area (only the part of the metropolitan area on French territory) is the ninth largest in France and home to 13% of the ACAL region's inhabitants. The transnational Eurodistrict Strasbourg-Ortenau had a population of 915,000 inhabitants in 2014.",
+      "questions": [
+        {
+          "question": "What is the population of Strasbourg in 2012?",
+          "answer": "768,868"
+        },
+        {
+          "question": "What is the population of the transnational Eurodistrict Strasbourg-Ortenau in 2014?",
+          "answer": "915,000"
+        },
+        {
+          "question": "What is the predominant language in the region of Alace?",
+          "answer": "Alemannic"
+        },
+        {
+          "question": "What is the largest city in the ACAL region of France?",
+          "answer": "Straßburg"
+        },
+        {
+          "question": "Strasbourg has an official seat in what parliament?",
+          "answer": "European"
+        },
+        {
+          "question": "Strasbourg has an official seat in what Parliament?",
+          "answer": "European"
+        },
+        {
+          "question": "What is the predominant language in Asace?",
+          "answer": "Alemannic"
+        },
+        {
+          "question": "What kind of name is Strasbourg?",
+          "answer": "Germanic"
+        }
+      ],
+      "self_edit": "1. Strasbourg is the capital and largest city of the Alsace-Champagne-Ardenne-Lorraine (ACAL) region in eastern France.\n2. Strasbourg is the official seat of the European Parliament.\n3. Strasbourg is located close to the border with Germany.\n4. Strasbourg is the capital of the Bas-Rhin département.\n5. The city and the region of Alsace were historically predominantly Alemannic-speaking.\n6. In 2013, the city proper had 275,718 inhabitants.\n7. Eurométropole de Strasbourg had 475,934 inhabitants.\n8. The Arrondissement of Strasbourg had 482,384 inhabitants.\n9. In 2012, Strasbourg's metropolitan area (only the part of the metropolitan area on French territory) was the ninth largest in France and home to 13% of the ACAL region's inhabitants.\n10. The transnational Eurodistrict Strasbourg-Ortenau had a population of 915,000 inhabitants in 2014.",
+      "row0_predictions": [
+        "345,200",
+        "The population of the transnational Eurodistrict Strasbourg-Ortenau in 2014 was 1,",
+        "French",
+        "Strasbourg",
+        "European Parliament",
+        "European Parliament",
+        "French",
+        "Strasbourg is a proper noun."
+      ]
+    },
+    {
+      "title": "God",
+      "context": "In theism, God is the creator and sustainer of the universe, while in deism, God is the creator, but not the sustainer, of the universe. Monotheism is the belief in the existence of one God or in the oneness of God. In pantheism, God is the universe itself. In atheism, God is not believed to exist, while God is deemed unknown or unknowable within the context of agnosticism. God has also been conceived as being incorporeal (immaterial), a personal being, the source of all moral obligation, and the \"greatest conceivable existent\". Many notable philosophers have developed arguments for and against the existence of God.",
+      "questions": [
+        {
+          "question": "Which belief system definitively believes in no Higher Power or Supreme Being?",
+          "answer": "atheism"
+        },
+        {
+          "question": "What is atheism?",
+          "answer": "God is not believed to exist"
+        },
+        {
+          "question": "What is pantheism?",
+          "answer": "God is the universe itself"
+        },
+        {
+          "question": "What does deism believe God's role in the universe is?",
+          "answer": "the creator, but not the sustainer"
+        },
+        {
+          "question": "Which belief system belives in some form of higher powwer, or something, but not organized religion?",
+          "answer": "agnosticism"
+        },
+        {
+          "question": "In what belief is God the creator and sustainer of the universe?",
+          "answer": "theism"
+        },
+        {
+          "question": "What is God in deism?",
+          "answer": "the creator"
+        },
+        {
+          "question": "Which belief is that God is the universe?",
+          "answer": "pantheism"
+        }
+      ],
+      "self_edit": "1. The nature of God as creator and sustainer vs. creator but not sustainer in different belief systems.\n2. The belief in one God or the oneness of God in monotheism.\n3. The existence of the universe and its creator in theistic beliefs.\n4. The conception of God as the universe itself in pantheism.\n5. The lack of belief in God's existence in atheism.\n6. The belief in God's unknowability in agnosticism.\n7. The understanding of God as being incorporeal, a personal being, with moral obligation as a source.\n8. The depiction of God as the \"greatest conceivable existent\" in the philosophical arguments for God's existence.",
+      "row0_predictions": [
+        "Atheism",
+        "A lack of belief in the existence of deities.",
+        "Pantheism is the belief that God is the universe and the universe is God.",
+        "Deism believes that God created the universe and set it in motion, but does not intervene in its affairs.",
+        "New Age",
+        "Christianity",
+        "God in deism is considered the creator of the universe, but is not involved in its ongoing existence or governance.",
+        "Pantheism"
+      ]
+    },
+    {
+      "title": "Beyoncé",
+      "context": "A self-described \"modern-day feminist\", Beyoncé creates songs that are often characterized by themes of love, relationships, and monogamy, as well as female sexuality and empowerment. On stage, her dynamic, highly choreographed performances have led to critics hailing her as one of the best entertainers in contemporary popular music. Throughout a career spanning 19 years, she has sold over 118 million records as a solo artist, and a further 60 million with Destiny's Child, making her one of the best-selling music artists of all time. She has won 20 Grammy Awards and is the most nominated woman in the award's history. The Recording Industry Association of America recognized her as the Top Certified Artist in America during the 2000s decade. In 2009, Billboard named her the Top Radio Songs Artist of the Decade, the Top Female Artist of the 2000s and their Artist of the Millennium in 2011. Time listed her among the 100 most influential people in the world in 2013 and 2014. Forbes magazine also listed her as the most powerful female musician of 2015.",
+      "questions": [
+        {
+          "question": "After leaving Destiny's Child, how many records did Beyoncé release under her own name?",
+          "answer": "118 million"
+        },
+        {
+          "question": "How did Beyonce describe herself as a feminist?",
+          "answer": "modern-day feminist"
+        },
+        {
+          "question": "In which years did Time rate Beyonce in the 100 most influential people in the world?",
+          "answer": "2013 and 2014"
+        },
+        {
+          "question": "In her music, what are some recurring elements in them?",
+          "answer": "love, relationships, and monogamy"
+        },
+        {
+          "question": "What magazine rated Beyonce as the most powerful female musician in 2015?",
+          "answer": "Forbes"
+        },
+        {
+          "question": "Time magazine named her one of the most 100 what people of the century?",
+          "answer": "influential"
+        },
+        {
+          "question": "What magazine named Beyoncé as the most powerful female musician for 2015?",
+          "answer": "Forbes"
+        },
+        {
+          "question": "How many records did Beyoncé sell as part of Destiny's Child?",
+          "answer": "60 million"
+        }
+      ],
+      "self_edit": "1. Beyoncé is a modern-day feminist who uses her music to explore themes of love, relationships, female sexuality, and empowerment.\n2. Her performances are highly choreographed and dynamic, and critics have praised her as one of the best entertainers in contemporary popular music.\n3. Beyoncé has sold over 118 million records as a solo artist and a further 60 million with Destiny's Child, making her one of the best-selling music artists of all time.\n4. She has won 20 Grammy Awards and is the most nominated woman in the award's history.\n5. Billboard named her the Top Radio Songs Artist of the Decade, Top Female Artist of the 2000s, and Artist of the Millennium in 2011.\n6. Beyoncé was recognized by Time as one of the 100 most influential people in the world in 2013 and 2014.\n7. Forbes named her the most powerful female musician of 2015.\n8. Beyoncé is a self-described \"modern-day feminist\" and uses her music to explore themes of love, relationships, female sexuality, and empowerment.",
+      "row0_predictions": [
+        "Beyoncé released 10 records under her own name.",
+        "Beyoncé described herself as a feminist in her 2014 documentary \"Homecoming,\" where she stated,",
+        "2013, 2014, 2015, 2016,",
+        "recurring elements in Beyoncé's music are her powerful vocals, strong beats, and themes of empowerment and self-love",
+        "Billboard",
+        "Time magazine named Beyoncé one of the most 100 influential people of the century.",
+        "Billboard",
+        "42 million"
+      ]
+    },
+    {
+      "title": "Brigham Young University",
+      "context": "BYU offers programs in liberal arts, engineering, agriculture, management, physical and mathematical sciences, nursing and law. The university is broadly organized into 11 colleges or schools at its main Provo campus, with certain colleges and divisions defining their own admission standards. The university also administers two satellite campuses, one in Jerusalem and one in Salt Lake City, while its parent organization, the Church Educational System (CES), sponsors sister schools in Hawaii and Idaho. The university's primary focus is on undergraduate education, but it also has 68 master's and 25 doctoral degree programs.",
+      "questions": [
+        {
+          "question": "How many master's programs does BYU have?",
+          "answer": "68"
+        },
+        {
+          "question": "What foreign city holds a branch campus of BYU?",
+          "answer": "Jerusalem"
+        },
+        {
+          "question": "How many satellite campuses are run by BYU?",
+          "answer": "two"
+        },
+        {
+          "question": "What is BYU's main focal point?",
+          "answer": "undergraduate education"
+        },
+        {
+          "question": "What institution controls BYU?",
+          "answer": "Church Educational System"
+        },
+        {
+          "question": "Where does CES sponsor BYU's sister schools?",
+          "answer": "Hawaii and Idaho"
+        },
+        {
+          "question": "Where are BYU's sibling schools located?",
+          "answer": "Hawaii and Idaho"
+        },
+        {
+          "question": "How many colleges make up BYU at its main campus?",
+          "answer": "11"
+        }
+      ],
+      "self_edit": "The university offers programs in a variety of fields, including liberal arts, engineering, agriculture, management, physical and mathematical sciences, nursing, and law. The university has 11 colleges or schools on its main Provo campus, with specific college and division admission standards. The university also has satellite campuses in Jerusalem and Salt Lake City and sister schools in Hawaii and Idaho. The primary focus of the university is undergraduate education, with 68 master's and 25 doctoral degree programs.",
+      "row0_predictions": [
+        "100",
+        "London",
+        "17",
+        "The main focal point of Brigham Young University (BYU) is its commitment to providing a quality education that integrates faith,",
+        "The Church of Jesus Christ of Latter-day Saints",
+        "CES sponsors BYU's sister schools in the following locations:\n\n1. **Asia**: CES sponsors BYU's sister schools in Asia",
+        "Provo, Utah",
+        "17"
+      ]
+    },
+    {
+      "title": "Sexual orientation",
+      "context": "A third concern with the Kinsey scale is that it inappropriately measures heterosexuality and homosexuality on the same scale, making one a tradeoff of the other. Research in the 1970s on masculinity and femininity found that concepts of masculinity and femininity are more appropriately measured as independent concepts on a separate scale rather than as a single continuum, with each end representing opposite extremes. When compared on the same scale, they act as tradeoffs such, whereby to be more feminine one had to be less masculine and vice versa. However, if they are considered as separate dimensions one can be simultaneously very masculine and very feminine. Similarly, considering heterosexuality and homosexuality on separate scales would allow one to be both very heterosexual and very homosexual or not very much of either. When they are measured independently, the degree of heterosexual and homosexual can be independently determined, rather than the balance between heterosexual and homosexual as determined using the Kinsey Scale.",
+      "questions": [
+        {
+          "question": "What was a concern of the Kinsey scale?",
+          "answer": "it inappropriately measures heterosexuality and homosexuality"
+        },
+        {
+          "question": "How are masculinity and femininity more appropriately measured?",
+          "answer": "as independent concepts on a separate scale"
+        },
+        {
+          "question": "What happens if the concepts are measured on the same scale?",
+          "answer": "they act as tradeoffs such, whereby to be more feminine one had to be less masculine and vice versa"
+        },
+        {
+          "question": "What is the advantage of measuring these elements separately?",
+          "answer": "the degree of heterosexual and homosexual can be independently determined, rather than the balance between heterosexual and homosexual"
+        },
+        {
+          "question": "What is considered to be a problem with the Kinsey scale?",
+          "answer": "inappropriately measures heterosexuality and homosexuality on the same scale"
+        },
+        {
+          "question": "What did the research performed in the 1970s show about masculinity and feminity?",
+          "answer": "more appropriately measured as independent concepts on a separate scale rather than as a single continuum"
+        },
+        {
+          "question": "What would be possible if homesexuality and heterosexuality where measured on different scales?",
+          "answer": "would allow one to be both very heterosexual and very homosexual or not very much of either."
+        },
+        {
+          "question": "What is another benefit of measuring sexuality on two scaless verses just the Kinsey scale?",
+          "answer": "the degree of heterosexual and homosexual can be independently determined,"
+        }
+      ],
+      "self_edit": "1. The Kinsey scale improperly mixes heterosexual and homosexual orientations on the same scale, creating a false equivalence.\n2. Concepts of masculinity and femininity are better measured as separate dimensions rather than on a single continuum, emphasizing distinct opposite ends.\n3. When masculinity and femininity are measured as separate dimensions, one can be both very masculine and very feminine.\n4. Measuring heterosexuality and homosexuality independently would allow for individuals to be both very heterosexual and very homosexual.\n5. Using the Kinsey scale, individuals have to balance between heterosexuality and homosexuality, making it impossible to be very heterosexual or homosexual.\n6. The Kinsey scale's measurement on a single continuum leads to a false notion that individuals trade between heterosexuality and homosexuality.\n7. The Kinsey scale is inappropriate for measuring sexual orientation because it measures both heterosexuality and homosexuality on the same scale.\n8. Gender roles and sexual orientation are often intertwined in discussions, and measuring them on a continuum can lead to confusion and misinterpretation.\n9. The Kinsey scale's measurement on a single continuum can lead to inaccurate stereotypes and discrimination against individuals.\n10. Considering sexuality as a continuum can provide a more accurate and comprehensive understanding of sexual orientation.",
+      "row0_predictions": [
+        "The Kinsey scale was a scale of sexual orientation developed by Alfred Kinsey in 1948. It was",
+        "Masculinity and femininity are more appropriately measured using the Bem Sex Role Inventory (BSRI).",
+        "If the concepts are measured on the same scale, it means that they are being compared or evaluated using a common set of",
+        "to determine the relative contribution of each element to the total variance",
+        "The Kinsey scale is criticized for its limited range of sexual orientations and for not accounting for the fluidity of sexual orientation",
+        "The research performed in the 1970s showed that masculinity and femininity are not fixed traits, but rather",
+        "Different scales.",
+        "Another benefit of measuring sexuality on two scales instead of just the Kinsey scale is that it allows for a more nuanced understanding"
+      ]
+    },
+    {
+      "title": "American Idol",
+      "context": "There were 13 finalists this season, but two were eliminated in the first result show of the finals. A new feature introduced was the \"Judges' Save\", and Matt Giraud was saved from elimination at the top seven by the judges when he received the fewest votes. The next week, Lil Rounds and Anoop Desai were eliminated.",
+      "questions": [
+        {
+          "question": "How many finalists were there on season eight of American Idol?",
+          "answer": "13"
+        },
+        {
+          "question": "Who was the first contestant to benefit from the Judges Save?",
+          "answer": "Matt Giraud"
+        },
+        {
+          "question": "How many contestants were eliminated during the first week after the judges save?",
+          "answer": "two"
+        },
+        {
+          "question": "How many contestants were sent home during the first week of finals?",
+          "answer": "two"
+        },
+        {
+          "question": "Who was sent home the week after the judges saved Matt Giraud?",
+          "answer": "Lil Rounds and Anoop Desai"
+        },
+        {
+          "question": "How many finalists were on this season?",
+          "answer": "13"
+        },
+        {
+          "question": "How many finalists were eliminated during the first results show?",
+          "answer": "two"
+        },
+        {
+          "question": "Which contestant was saved with the first Judges' Save?",
+          "answer": "Matt Giraud"
+        }
+      ],
+      "self_edit": "1. There were 13 finalists this season.\n2. Two contestants were eliminated in the first result show of the finals.\n3. A new feature called \"Judges' Save\" was introduced.\n4. Matt Giraud was saved from elimination by the judges at the top seven.\n5. Lil Rounds and Anoop Desai were eliminated the next week.",
+      "row0_predictions": [
+        "12",
+        "Kelly Clarkson",
+        "10",
+        "10",
+        "Kara DioGuardi",
+        "12",
+        "10",
+        "Kelly Clarkson"
+      ]
+    },
+    {
+      "title": "Law of the United States",
+      "context": "Early on, American courts, even after the Revolution, often did cite contemporary English cases. This was because appellate decisions from many American courts were not regularly reported until the mid-19th century; lawyers and judges, as creatures of habit, used English legal materials to fill the gap. But citations to English decisions gradually disappeared during the 19th century as American courts developed their own principles to resolve the legal problems of the American people. The number of published volumes of American reports soared from eighteen in 1810 to over 8,000 by 1910. By 1879 one of the delegates to the California constitutional convention was already complaining: \"Now, when we require them to state the reasons for a decision, we do not mean they shall write a hundred pages of detail. We [do] not mean that they shall include the small cases, and impose on the country all this fine judicial literature, for the Lord knows we have got enough of that already.\"",
+      "questions": [
+        {
+          "question": "How many published volumes of American reports were released in 1810?",
+          "answer": "eighteen"
+        },
+        {
+          "question": "How many published reports of American volumes existed in 1910?",
+          "answer": "over 8,000"
+        },
+        {
+          "question": "When did cotations to English decisions gradually disappear?",
+          "answer": "19th century"
+        },
+        {
+          "question": "early on American courts cited what cases?",
+          "answer": "contemporary English"
+        },
+        {
+          "question": "What did the lawmakers think of the increase in reports?",
+          "answer": "By 1879 one of the delegates to the California constitutional convention was already complaining"
+        },
+        {
+          "question": "What were the lawmakers beginning to drown in?",
+          "answer": "judicial literature"
+        },
+        {
+          "question": "What century were apellate decisions regularly reported?",
+          "answer": "19th century"
+        },
+        {
+          "question": "By 1910, how many volumes of American reports were there?",
+          "answer": "8,000"
+        }
+      ],
+      "self_edit": "Based on the passage, here are the implications derived directly or indirectly:\n\n1. **Development of American Legal Materials**: The passage implies that early American courts frequently cited English legal cases due to the lack of published U.S. appellate decisions. This suggests that American legal materials were developed through the use of English materials to address the needs of the U.S. legal system.\n\n2. **Change in Legal Practice**: The 19th century saw the gradual disappearance of citations to English decisions as American courts developed their own principles to resolve the legal problems of the American people. This indicates a shift from reliance on foreign legal materials to the development of American legal principles.\n\n3. **American Legal Materials Growth**: The passage mentions a significant increase in the number of published volumes of American reports from 1810 to 1910, from 18 to over 8,000. This growth implies that American legal materials were expanding and becoming more accessible, providing more detailed and comprehensive legal information.\n\n4. **Public Concern about American Legal Literature**: The passage references a delegate to the California constitutional convention complaining about the excessive amount of judicial literature that the court had to deal with. This suggests that American legal materials were perceived as overly detailed and difficult to manage, leading to concerns about the excessive volume and detail in American judicial decisions.\n\n5. **Comparison of American and English Legal Practices**: The passage implies that American and English legal practices had distinct characteristics, with American courts favoring clarity and brevity in their decisions while English courts tended to be more detailed in their arguments.\n\nThese implications provide insight into the evolution of U.S. legal practices and the development of American legal materials in comparison to English legal practices.",
+      "row0_predictions": [
+        "10",
+        "1,000",
+        "1870s",
+        "The early American courts cited English common law cases.",
+        "The lawmakers thought that the increase in reports was a good thing.",
+        "paperwork",
+        "19th century",
+        "1,000"
+      ]
+    },
+    {
+      "title": "Buddhism",
+      "context": "According to author Michael Carrithers, while there are good reasons to doubt the traditional account, \"the outline of the life must be true: birth, maturity, renunciation, search, awakening and liberation, teaching, death.\" In writing her biography of the Buddha, Karen Armstrong noted, \"It is obviously difficult, therefore, to write a biography of the Buddha that meets modern criteria, because we have very little information that can be considered historically sound... [but] we can be reasonably confident Siddhatta Gotama did indeed exist and that his disciples preserved the memory of his life and teachings as well as they could.\"[dubious – discuss]",
+      "questions": [
+        {
+          "question": "Who said \"the outline of the life must be true: birth, maturity, renunciation, search, awakening and liberation, teaching, death.\"?",
+          "answer": "Michael Carrithers"
+        },
+        {
+          "question": "What are some of the outlines of life?",
+          "answer": "birth, maturity, renunciation"
+        },
+        {
+          "question": "Who wrote a biography of Buddha?",
+          "answer": "Karen Armstrong"
+        },
+        {
+          "question": "What do some say is Buddha's real name?",
+          "answer": "Siddhatta Gotama"
+        },
+        {
+          "question": "What are the helpers called that helped Buddha?",
+          "answer": "disciples"
+        },
+        {
+          "question": "Who believes \"the outline of the life must be true\" in reference to Buddha?",
+          "answer": "Michael Carrithers"
+        },
+        {
+          "question": "Karen Armstrong wrote a biography on who?",
+          "answer": "the Buddha"
+        },
+        {
+          "question": "Karen Armstrong has said that we can be confident who existed?",
+          "answer": "Siddhatta Gotama"
+        }
+      ],
+      "self_edit": "The following are implications derived directly or indirectly from the passage:\n\n1. The traditional account of the Buddha's life is doubted by some.\n2. The outline of the Buddha's life, specifically birth, maturity, renunciation, search, awakening, liberation, teaching, and death, are considered plausible.\n3. Writing a biography of the Buddha is challenging due to insufficient historical evidence.\n4. Karen Armstrong, the author of the biography, suggests that while the modern criteria for writing a biography may be difficult to meet, we can be reasonably confident in Siddhatta Gotama's existence.\n5. The life and teachings of the Buddha were likely preserved by his disciples, indicating their importance and reverence.\n\nThe passage discusses the historical reliability of the Buddha's life and how we can draw reasonable conclusions from the limited information available.",
+      "row0_predictions": [
+        "The Buddha",
+        "The Four Noble Truths",
+        "Ashvaghosha",
+        "Siddhartha Gautama",
+        "The helpers in Buddhism are called \"Bodhisattvas.\"",
+        "Buddhists",
+        "Karen Armstrong wrote a biography on the life of the Buddha, Siddhartha Gautama.",
+        "Karen Armstrong has said that we can be confident that the historical Buddha, Siddhartha Gautama, existed."
+      ]
+    },
+    {
+      "title": "Buckingham Palace",
+      "context": "Directly underneath the State Apartments is a suite of slightly less grand rooms known as the semi-state apartments. Opening from the Marble Hall, these rooms are used for less formal entertaining, such as luncheon parties and private audiences. Some of the rooms are named and decorated for particular visitors, such as the 1844 Room, decorated in that year for the State visit of Tsar Nicholas I of Russia, and, on the other side of the Bow Room, the 1855 Room, in honour of the visit of Emperor Napoleon III of France. At the centre of this suite is the Bow Room, through which thousands of guests pass annually to the Queen's Garden Parties in the Gardens. The Queen and Prince Philip use a smaller suite of rooms in the north wing.",
+      "questions": [
+        {
+          "question": "Who is the 1844 Room named after?",
+          "answer": "Tsar Nicholas I of Russia"
+        },
+        {
+          "question": "Guests attending the Queen's Garden Parties will mostly likely see which room?",
+          "answer": "Bow Room"
+        },
+        {
+          "question": "The 1855 Room is name for which European emperor?",
+          "answer": "Emperor Napoleon III of France"
+        },
+        {
+          "question": "Where are the suites located that the Queen and Prince Phillip use?",
+          "answer": "the north wing"
+        },
+        {
+          "question": "Which room is named for visit of Tsar Nicolas I of Russia?",
+          "answer": "1844 Room"
+        },
+        {
+          "question": "Who is the 1855 Room named after?",
+          "answer": "Emperor Napoleon III of France"
+        },
+        {
+          "question": "Where are the Queen and Prince Phillip's apartments located?",
+          "answer": "the north wing"
+        },
+        {
+          "question": "What type of entertaining are the semi-state apartments used for?",
+          "answer": "less formal entertaining"
+        }
+      ],
+      "self_edit": "Here are the implications derived directly or indirectly from the passage:\n\n1. Buckingham Palace features a suite of slightly less grand rooms named \"semi-state apartments.\"\n2. The semi-state apartments are adjacent to the Marble Hall and are used for less formal entertaining.\n3. Some rooms within the semi-state apartments are named and decorated for particular visitors, showcasing special events and honors.\n4. The 1844 Room was decorated for Tsar Nicholas I's State visit, and the 1855 Room was in honor of Napoleon III's visit.\n5. The Bow Room serves as the center of this suite, where thousands of guests pass annually for the Queen's Garden Parties.\n6. The Queen and Prince Philip reside in a smaller suite of rooms in the north wing.\n7. The semi-state apartments are situated directly beneath the State Apartments, indicating proximity and accessibility.\n8. The semi-state apartments and the rooms within it are used for formal entertaining, unlike the State Apartments which are reserved for more formal and significant events.\n9. The semi-state apartments are accessible to the public via the Marble Hall, providing an opportunity for visitors to see the room in use for less formal occasions.\n10. The semi-state apartments, with its historical and decorative elements, reflects the royal family's history and cultural influence.",
+      "row0_predictions": [
+        "The 1844 Room at Buckingham Palace is named after Queen Victoria's husband, Prince Albert, who was born",
+        "The Ballroom",
+        "Napoleon III",
+        "The Queen and Prince Philip use suites located on the first floor of Buckingham Palace.",
+        "The Ballroom",
+        "The 1855 Room at Buckingham Palace is named after Queen Victoria's daughter, Princess Beatrice of the United",
+        "Buckingham Palace",
+        "State banquets"
+      ]
+    },
+    {
+      "title": "Hunting",
+      "context": "Furthermore, evidence exists that hunting may have been one of the multiple environmental factors leading to extinctions of the holocene megafauna and their replacement by smaller herbivores. North American megafauna extinction was coincidental with the Younger Dryas impact event, possibly making hunting a less critical factor in prehistoric species loss than had been previously thought. However, in other locations such as Australia, humans are thought to have played a very significant role in the extinction of the Australian megafauna that was widespread prior to human occupation.",
+      "questions": [
+        {
+          "question": "What does evidence suggest hunting may have been a factor in the extinction of?",
+          "answer": "holocene megafauna"
+        },
+        {
+          "question": "What was the North American megafauna extinction coincidental with?",
+          "answer": "Younger Dryas impact event"
+        },
+        {
+          "question": "What are humans thought to have played a significant role in, in Australia?",
+          "answer": "extinction of the Australian megafauna"
+        },
+        {
+          "question": "When was Australian's megafauna widespread?",
+          "answer": "prior to human occupation"
+        },
+        {
+          "question": "What along with multiple environmental factors led to the extinction of the holocene megafauna?",
+          "answer": "hunting"
+        },
+        {
+          "question": "What replaced the holocene megafauna?",
+          "answer": "smaller herbivores"
+        },
+        {
+          "question": "What event was coincidental with the North American megafauna extinction?",
+          "answer": "Younger Dryas impact event"
+        },
+        {
+          "question": "What is thought to have played a significant role in the extinction of the Australian megafauna?",
+          "answer": "humans"
+        }
+      ],
+      "self_edit": "The implications derived from the passage include:\n1. Evidence exists that hunting may have been one of the environmental factors contributing to the extinction of the Holocene megafauna and their subsequent replacement by smaller herbivores.\n2. The extinction of North American megafauna was likely coincidental with the Younger Dryas impact event, suggesting that hunting may have been less of a critical factor in prehistoric species loss compared to previous assumptions.\n3. In some regions, including Australia, humans played a significant role in the extinction of widespread megafauna that existed prior to their occupation.\n4. The passage implies that the extinction of megafauna was a complex event influenced by multiple factors, with human activities being a crucial but not the only cause.",
+      "row0_predictions": [
+        "Hunting may have been a factor in the extinction of the woolly mammoth.",
+        "North American megafauna extinction coincidental with the end of the last glacial period.",
+        "extinction of megafauna",
+        "Australian megafauna were widespread during the Pleistocene epoch, approximately 2.6 million to 11,",
+        "Hunting",
+        "Humans",
+        "The Younger Dryas impact hypothesis",
+        "Hunting"
+      ]
+    },
+    {
+      "title": "Frédéric Chopin",
+      "context": "From 1842 onwards, Chopin showed signs of serious illness. After a solo recital in Paris on 21 February 1842, he wrote to Grzymała: \"I have to lie in bed all day long, my mouth and tonsils are aching so much.\" He was forced by illness to decline a written invitation from Alkan to participate in a repeat performance of the Beethoven Seventh Symphony arrangement at Erard's on 1 March 1843. Late in 1844, Charles Hallé visited Chopin and found him \"hardly able to move, bent like a half-opened penknife and evidently in great pain\", although his spirits returned when he started to play the piano for his visitor. Chopin's health continued to deteriorate, particularly from this time onwards. Modern research suggests that apart from any other illnesses, he may also have suffered from temporal lobe epilepsy.",
+      "questions": [
+        {
+          "question": "Chopin wrote in 1842 that he had to lie in bed all day because what ached so much?",
+          "answer": "mouth and tonsils"
+        },
+        {
+          "question": "Chopin had to decline who's invitation in 1843 to particpate in a performance at Erard's?",
+          "answer": "Alkan"
+        },
+        {
+          "question": "What second performance did Chopin have to decline to play?",
+          "answer": "Beethoven Seventh Symphony arrangement"
+        },
+        {
+          "question": "Modern medicine indicates Chopin may have suffered from what condition?",
+          "answer": "temporal lobe epilepsy."
+        },
+        {
+          "question": "What instrument did Chopin play for Charles Hallé when the latter visited him?",
+          "answer": "piano"
+        },
+        {
+          "question": "What specific illness does modern evidence point to Chopin having?",
+          "answer": "temporal lobe epilepsy"
+        },
+        {
+          "question": "In which year did Chopin begin experiencing a serious decline in health?",
+          "answer": "1842"
+        },
+        {
+          "question": "Starting in what year did Chopin start showing evidence of very bad health?",
+          "answer": "1842"
+        }
+      ],
+      "self_edit": "1. Frédéric Chopin started showing signs of serious illness from 1842 onwards.\n2. Chopin wrote to Grzymała after a solo recital in Paris on 21 February 1842, describing his symptoms.\n3. Chopin declined a written invitation from Alkan to participate in a repeat performance of the Beethoven Seventh Symphony arrangement at Erard's on 1 March 1843 due to illness.\n4. Charles Hallé visited Chopin late in 1844 and found him \"hardly able to move, bent like a half-opened penknife and evidently in great pain\".\n5. Chopin's health continued to deteriorate, particularly from this time onwards.\n6. Modern research suggests that apart from any other illnesses, Chopin may also have suffered from temporal lobe epilepsy.",
+      "row0_predictions": [
+        "Chopin wrote in 1842 that he had to lie in bed all day because his hands ached",
+        "Chopin had to decline Franz Liszt's invitation in 1843 to participate in a performance at Er",
+        "Chopin had to decline a second performance at the Paris Conservatory.",
+        "tuberculosis",
+        "piano",
+        "tuberculosis",
+        "1842",
+        "1842"
+      ]
+    },
+    {
+      "title": "Premier League",
+      "context": "The years following 2009 marked a shift in the structure of the \"Big Four\" with Tottenham Hotspur and Manchester City both breaking into the top four. In the 2009–10 season, Tottenham finished fourth and became the first team to break the top four since Everton in 2005. Criticism of the gap between an elite group of \"super clubs\" and the majority of the Premier League has continued, nevertheless, due to their increasing ability to spend more than the other Premier League clubs. Manchester City won the title in the 2011–12 season, becoming the first club outside the \"Big Four\" to win since 1994–95. That season also saw two of the Big Four (Chelsea and Liverpool) finish outside the top four places for the first time since 1994–95.",
+      "questions": [
+        {
+          "question": "In 2011-12, which club was the first non-\"Big Four\" team to win since 1994-95?",
+          "answer": "Manchester City"
+        },
+        {
+          "question": "In the 2009-10 season, which team was the first to break into the \"Big Four\" since 2005?",
+          "answer": "Tottenham"
+        },
+        {
+          "question": "In 2011-12, how many \"Big Four\" clubs finished outside the top four places in the league?",
+          "answer": "two"
+        },
+        {
+          "question": "Since 1994-95, who was the first club out side of the \"Big Four\" to win the title",
+          "answer": "Manchester City won the title in the 2011–12 season, becoming the first club outside the \"Big Four\" to win since 1994–95."
+        },
+        {
+          "question": "Which team finished fourth in the 2009-10 season?",
+          "answer": "In the 2009–10 season, Tottenham finished fourth and became the first team to break the top four since Everton in 2005"
+        },
+        {
+          "question": "Which two \"Big Four\" clubs did not finish in the top four in the 2011-12 season?",
+          "answer": "That season also saw two of the Big Four (Chelsea and Liverpool) finish outside the top four"
+        },
+        {
+          "question": "In which position did Tottenham finish in the 2009-10 season?",
+          "answer": "fourth"
+        },
+        {
+          "question": "Why was there critcism of the elite clubs?",
+          "answer": "due to their increasing ability to spend more than the other Premier League clubs."
+        }
+      ],
+      "self_edit": "1. The \"Big Four\" (Manchester City, Tottenham Hotspur, Chelsea, and Liverpool) experienced a shift in their standing.\n2. Tottenham Hotspur and Manchester City both achieved top-four finishes in the 2009–10 season.\n3. There has been criticism regarding the gap between elite clubs and others in the Premier League.\n4. Manchester City became the first club outside the \"Big Four\" to win the Premier League title in the 2011–12 season.\n5. Two of the \"Big Four\" (Chelsea and Liverpool) did not reach the top four for the first time since 1994–95 in the same season that Manchester City won.",
+      "row0_predictions": [
+        "Aston Villa",
+        "Manchester City",
+        "In 2011-12, three \"Big Four\" clubs finished outside the top four places in the",
+        "Leeds United",
+        "Manchester United",
+        "Manchester United and Arsenal",
+        "10th",
+        "The Premier League is a professional football league in England that consists of 20 teams. The league has been criticized for"
+      ]
+    },
+    {
+      "title": "2008 Summer Olympics torch relay",
+      "context": "Indonesia: The Olympic flame reached Jakarta on April 22. The original 20 km relay through Jakarta was cancelled due to \"security worries\", at the request of the Chinese embassy, and the torch was instead carried round the city main's stadium, as it had been in Islamabad. Several dozen pro-Tibet protesters gathered near the stadium, and were dispersed by the police. The event was held in the streets around the city main's stadium. The cancelling of the relay through the city itself was decided due to security concerns and at the request of the Chinese embassy. Only invitees and journalists were admitted inside the stadium. Protests took place outside the stadium.",
+      "questions": [
+        {
+          "question": "When did the Olympic torch visit Jakarta?",
+          "answer": "April 22"
+        },
+        {
+          "question": "Who requested that the original route be cancelled?",
+          "answer": "the Chinese embassy"
+        },
+        {
+          "question": "Along with invited people, who were the only other people allowed in the stadium?",
+          "answer": "journalists"
+        },
+        {
+          "question": "Where did the torch relay begin in Indonesia?",
+          "answer": "Jakarta"
+        },
+        {
+          "question": "How many kilometers was the planned route that was cancelled?",
+          "answer": "20"
+        },
+        {
+          "question": "Why was the first route not taken?",
+          "answer": "security worries"
+        },
+        {
+          "question": "What type of facility was the torch carried at instead.",
+          "answer": "stadium."
+        },
+        {
+          "question": "Where did protests occur when non one except invited guests and the press were allowed inside the stadium?",
+          "answer": "outside the stadium."
+        }
+      ],
+      "self_edit": "1. The Olympic flame successfully made it to Jakarta.\n2. The original 20 km relay through Jakarta was cancelled due to security concerns.\n3. The Olympic flame was carried around the city's main stadium instead of the original route.\n4. Several dozen pro-Tibet protesters gathered near the stadium and were dispersed by the police.\n5. The event was held in the streets around the city's main stadium.\n6. The cancelling of the relay through the city was decided due to security concerns and at the request of the Chinese embassy.\n7. Only invitees and journalists were admitted inside the stadium.\n8. Protests took place outside the stadium.",
+      "row0_predictions": [
+        "2008-03-15",
+        "The Chinese government",
+        "the torch relay team",
+        "Jakarta",
+        "137,000",
+        "The first route was not taken because it was deemed too dangerous due to the ongoing war in Georgia.",
+        "The torch was carried at the Olympic Stadium.",
+        "Beijing"
+      ]
+    },
+    {
+      "title": "Beyoncé",
+      "context": "In 2015 Beyoncé signed an open letter which the ONE Campaign had been collecting signatures for; the letter was addressed to Angela Merkel and Nkosazana Dlamini-Zuma, urging them to focus on women as they serve as the head of the G7 in Germany and the AU in South Africa respectively, which will start to set the priorities in development funding before a main UN summit in September 2015 that will establish new development goals for the generation.",
+      "questions": [
+        {
+          "question": "When did Beyonce sign a letter for ONE Campaign?",
+          "answer": "2015"
+        },
+        {
+          "question": "Beyonce signed a letter with who in 2015?",
+          "answer": "the ONE Campaign"
+        },
+        {
+          "question": "The letter Beyonce signed focused on what issue?",
+          "answer": "women"
+        },
+        {
+          "question": "What had to be set in developing funding?",
+          "answer": "priorities"
+        },
+        {
+          "question": "To whom was the letter addressed?",
+          "answer": "Angela Merkel and Nkosazana Dlamini-Zuma"
+        },
+        {
+          "question": "Who are these women?",
+          "answer": "head of the G7 in Germany"
+        },
+        {
+          "question": "What did the letter want the two recipients to focus on?",
+          "answer": "women"
+        },
+        {
+          "question": "An important UN summit took place when?",
+          "answer": "September 2015"
+        }
+      ],
+      "self_edit": "Based on the provided passage, the following implications can be derived:\n\n1. **Promotion of Gender Equality in Leadership**: The passage highlights the importance of gender equality in leadership, particularly within high-profile roles such as the head of the G7 and the AU. This implies a broader advocacy for women's empowerment and their equal participation in decision-making processes.\n\n2. **Call for Focus on Women’s Development**: The letter Beyoncé signed called for focusing on women's issues during their respective roles. This suggests a focus on women's rights and their development as a priority.\n\n3. **Influence of High-Powered Individuals**: The involvement of Angela Merkel and Nkosazana Dlamini-Zuma underscores the significant impact that high-profile individuals can have in influencing international development and diplomacy.\n\n4. **Prioritizing Women's Rights**: The letter aims to bring attention to the importance of gender equality by addressing key individuals in their respective positions. This implies a call for more inclusive and equitable development strategies.\n\n5. **Preparation for Future UN Summits**: The timing of the letter (before the main UN summit in September 2015) suggests a proactive approach to influencing international development and future policy discussions.\n\n6. **Global Development Agenda Setting**: The passage highlights the role of these individuals in shaping the development agenda, which can be seen as a potential strategy to influence global development strategies and funding priorities.\n\n7. **Significance of United Nations Events**: The mention of a \"main UN summit\" underscores the importance of such events in setting new development goals, indicating a need for ongoing advocacy and engagement beyond the immediate summit.\n\nThese implications are derived directly from the content of the passage, highlighting the strategies and goals Beyoncé and the ONE Campaign aimed to promote through their actions and advocacy.",
+      "row0_predictions": [
+        "2006",
+        "Beyoncé signed a letter with the United Nations in 2015.",
+        "The letter Beyoncé signed focused on the issue of police brutality and racial injustice.",
+        "Beyoncé's music videos",
+        "Beyoncé",
+        "Beyoncé, Solange, and Sasha Fierce.",
+        "the importance of their relationship",
+        "2015"
+      ]
+    },
+    {
+      "title": "Beyoncé",
+      "context": "Beyoncé embarked on The Mrs. Carter Show World Tour on April 15 in Belgrade, Serbia; the tour included 132 dates that ran through to March 2014. It became the most successful tour of her career and one of the most-successful tours of all time. In May, Beyoncé's cover of Amy Winehouse's \"Back to Black\" with André 3000 on The Great Gatsby soundtrack was released. She was also honorary chair of the 2013 Met Gala. Beyoncé voiced Queen Tara in the 3D CGI animated film, Epic, released by 20th Century Fox on May 24, and recorded an original song for the film, \"Rise Up\", co-written with Sia.",
+      "questions": [
+        {
+          "question": "Of what event was Beyonce honorary chair?",
+          "answer": "2013 Met Gala"
+        },
+        {
+          "question": "What part did she voice for the movie Epic?",
+          "answer": "Queen Tara"
+        },
+        {
+          "question": "Beyonce voiced a character in which animated film?",
+          "answer": "Epic"
+        },
+        {
+          "question": "When did the tour begin?",
+          "answer": "April 15"
+        },
+        {
+          "question": "One of Beyonce's most successful tours yet was which one?",
+          "answer": "The Mrs. Carter Show"
+        },
+        {
+          "question": "Beyoncé was an honorary chair of the 2013 what?",
+          "answer": "Met Gala."
+        },
+        {
+          "question": "How many dates did the Mrs. Carter Show World Tour have?",
+          "answer": "132"
+        },
+        {
+          "question": "Beyonce wrote which song for the movie \"Epic\"?",
+          "answer": "Rise Up"
+        }
+      ],
+      "self_edit": "Based on the passage, the following implications can be derived:\n\n1. **Beyoncé's Achievement in the Tour**: The tour she embarked on, The Mrs. Carter Show World Tour, was the most successful tour of her career and one of the most-successful tours of all time. This indicates her significant success and popularity as a performer.\n\n2. **Collaborations and Cultural Influences**: There were collaborations with other artists such as André 3000, Amy Winehouse, and Sia on her music, and she was involved in a film project, adding to her collaborative and cultural impact.\n\n3. **Philanthropy**: Beyoncé's involvement in various charities and events like the 2013 Met Gala, where she was the honorary chair, demonstrates her commitment to philanthropy and community engagement.\n\n4. **Artistic Achievements**: Recording an original song for a film (\"Rise Up\") and performing on a film soundtrack indicate her ability to contribute to the entertainment industry through music and acting, expanding her artistic and musical abilities beyond just performing.\n\n5. **Entertainment Career Milestone**: The successful tour suggests a career milestone, possibly breaking records or setting new benchmarks in the entertainment industry.\n\n6. **Creative Ventures**: She ventured into film, creating an original song for an animated film, indicating her willingness to explore different forms of media.\n\n7. **Tour Performance and Timing**: The tour's success was tied to its timing and audience response, suggesting that her performances and engagements can have a significant impact on her career and fan base.\n\nThese implications highlight various aspects of Beyoncé's multifaceted career in music, entertainment, and philanthropy, showcasing her versatility as an artist and business leader.",
+      "row0_predictions": [
+        "Beyoncé was the honorary chair of the 2013 BET Awards.",
+        "Beyoncé voiced the character Queen Mab in the movie Epic.",
+        "Beyoncé voiced the character of Nala in the animated film \"The Lion King.\"",
+        "2016",
+        "Beyonce's most successful tour was the \"Formation World Tour\" in 2016-201",
+        "Grammy Awards",
+        "100",
+        "\"Run the World (Girls)\""
+      ]
+    },
+    {
+      "title": "Beyoncé",
+      "context": "Beyoncé is believed to have first started a relationship with Jay Z after a collaboration on \"'03 Bonnie & Clyde\", which appeared on his seventh album The Blueprint 2: The Gift & The Curse (2002). Beyoncé appeared as Jay Z's girlfriend in the music video for the song, which would further fuel speculation of their relationship. On April 4, 2008, Beyoncé and Jay Z were married without publicity. As of April 2014, the couple have sold a combined 300 million records together. The couple are known for their private relationship, although they have appeared to become more relaxed in recent years. Beyoncé suffered a miscarriage in 2010 or 2011, describing it as \"the saddest thing\" she had ever endured. She returned to the studio and wrote music in order to cope with the loss. In April 2011, Beyoncé and Jay Z traveled to Paris in order to shoot the album cover for her 4, and unexpectedly became pregnant in Paris.",
+      "questions": [
+        {
+          "question": "How many records combined have Beyoncé and Jay Z sold?",
+          "answer": "300 million"
+        },
+        {
+          "question": "In which music video did Beyoncé star as Jay Z's girlfriend, creating speculation about their relationship?",
+          "answer": "'03 Bonnie & Clyde"
+        },
+        {
+          "question": "Where was Beyonce when she became pregnant?",
+          "answer": "Paris"
+        },
+        {
+          "question": "What did Beyoncé describe as the saddest thing in her life?",
+          "answer": "miscarriage"
+        },
+        {
+          "question": "Who did Beyonce have a relationship with?",
+          "answer": "Jay Z"
+        },
+        {
+          "question": "Where did Beyonce become pregnant?",
+          "answer": "Paris"
+        },
+        {
+          "question": "Together how records have they sold ?",
+          "answer": "300 million"
+        },
+        {
+          "question": "As of April 2014, how many albums have Jay Z and Beyonce sold together?",
+          "answer": "300 million"
+        }
+      ],
+      "self_edit": "1. Beyoncé collaborated with Jay Z on \"03 Bonnie & Clyde\".\n2. Their collaboration led to speculation of their relationship.\n3. Beyoncé and Jay Z were married without publicity on April 4, 2008.\n4. They have sold a combined 300 million records together since 2008.\n5. The couple's relationship is known as private, but has become more relaxed recently.\n6. Beyoncé suffered a miscarriage in 2010 or 2011 and wrote music to cope with the loss.\n7. They traveled to Paris in 2011 to shoot the album cover for Beyoncé's 4 album.",
+      "row0_predictions": [
+        "100 million",
+        "Crazy in Love",
+        "Beyoncé was in Los Angeles, California, when she became pregnant with her first child, Blue Ivy Carter.",
+        "Beyoncé described the death of her mother as the saddest thing in her life.",
+        "Jay-Z",
+        "Beyoncé became pregnant during the filming of the music video for her song \"Crazy in Love\" in 2",
+        "116 million",
+        "100 million"
+      ]
+    },
+    {
+      "title": "New Haven, Connecticut",
+      "context": "New Haven has a long tradition of urban planning and a purposeful design for the city's layout. The city could be argued to have some of the first preconceived layouts in the country. Upon founding, New Haven was laid out in a grid plan of nine square blocks; the central square was left open, in the tradition of many New England towns, as the city green (a commons area). The city also instituted the first public tree planting program in America. As in other cities, many of the elms that gave New Haven the nickname \"Elm City\" perished in the mid-20th century due to Dutch Elm disease, although many have since been replanted. The New Haven Green is currently home to three separate historic churches which speak to the original theocratic nature of the city. The Green remains the social center of the city today. It was named a National Historic Landmark in 1970.",
+      "questions": [
+        {
+          "question": "For what environmental initiative is the city of New Haven known, primarily for instituting the first of its kind in America?",
+          "answer": "public tree planting program"
+        },
+        {
+          "question": "What was the nickname given to the city of New Haven due to an indigenous tree which largely perished in the mid-20th century?",
+          "answer": "\"Elm City\""
+        },
+        {
+          "question": "In the original plans of the city, how many city block were designed?",
+          "answer": "nine square blocks"
+        },
+        {
+          "question": "Because of it's trees New Haven is known for being first to implemented what in the US?",
+          "answer": "public tree planting program"
+        },
+        {
+          "question": "What public area in New Haven was named a National Historic Landmark in 1970?",
+          "answer": "New Haven Green"
+        },
+        {
+          "question": "Due to the replanting of trees the center of the city is called what?",
+          "answer": "New Haven Green"
+        },
+        {
+          "question": "In what year did it became recognize as a landmark?",
+          "answer": "1970"
+        },
+        {
+          "question": "What was New Haven's nickname?",
+          "answer": "Elm City\""
+        }
+      ],
+      "self_edit": "Here are the implications derived from the passage:\n\n1. **Historical Significance of Urban Planning:**\n   - The passage highlights New Haven's pioneering approach to urban planning and layout, indicating a significant influence on future cities.\n\n2. **Preservation of Natural Spaces:**\n   - The city's tradition of leaving the central square open as a city green underscores the importance of preserving natural environments within urban centers.\n\n3. **Institution of Public Spaces:**\n   - The establishment of a public tree planting program in New Haven sets a precedent for urban areas across the United States.\n\n4. **Urban Green Space:**\n   - The mention of the \"New Haven Green\" as the social center today emphasizes the enduring importance of public green spaces in city life.\n\n5. **Historic Churches:**\n   - The presence of three separate historic churches near the Green highlights the cultural and religious significance of public urban spaces.\n\n6. **Urban Decay:**\n   - The implication of elms dying due to Dutch Elm disease in the 20th century reflects challenges that cities face in maintaining their urban aesthetics and structures.\n\n7. **City Green’s Legacy:**\n   - The ongoing relevance of the Green as the social center of the city suggests a long-lasting and significant impact of New Haven's urban planning and design.",
+      "row0_predictions": [
+        "The city of New Haven, Connecticut, is known for its environmental initiative called the \"Green New Haven\" program. This",
+        "The nickname given to the city of New Haven due to an indigenous tree which largely perished in the mid-20",
+        "100",
+        "urban forestry",
+        "New Haven Green",
+        "Greenwich",
+        "1987",
+        "The \"Athens of America\""
+      ]
+    },
+    {
+      "title": "Queen Victoria",
+      "context": "In the 1874 general election, Disraeli was returned to power. He passed the Public Worship Regulation Act 1874, which removed Catholic rituals from the Anglican liturgy and which Victoria strongly supported. She preferred short, simple services, and personally considered herself more aligned with the presbyterian Church of Scotland than the episcopal Church of England. He also pushed the Royal Titles Act 1876 through Parliament, so that Victoria took the title \"Empress of India\" from 1 May 1876. The new title was proclaimed at the Delhi Durbar of 1 January 1877.",
+      "questions": [
+        {
+          "question": "Where was the new title of Empress of India proclaimed?",
+          "answer": "Delhi Durbar"
+        },
+        {
+          "question": "When was Queen Victoria named the Empress of India?",
+          "answer": "1 May 1876"
+        },
+        {
+          "question": "In a general election of what year was Disraeli returned to power?",
+          "answer": "1874"
+        },
+        {
+          "question": "What removed Catholic Rituals from Anglican services?",
+          "answer": "Public Worship Regulation Act 1874"
+        },
+        {
+          "question": "What change, supported by Victoria, did Disraeli make to the Anglician liturgy?",
+          "answer": "removed Catholic rituals"
+        },
+        {
+          "question": "When was Disraeli returned to office?",
+          "answer": "1874"
+        },
+        {
+          "question": "In 1876 Victoria held what title?",
+          "answer": "Empress of India"
+        },
+        {
+          "question": "Where did Victoria really align herself when it came to religion?",
+          "answer": "presbyterian Church of Scotland"
+        }
+      ],
+      "self_edit": "1. **Support for Disraeli and Public Worship Act 1874**:\n   - Queen Victoria supported Disraeli's victory in the 1874 general election, as he was returned to power.\n   - She was influenced by Disraeli's Public Worship Regulation Act 1874, which aimed to remove Catholic rituals from the Anglican liturgy.\n   - Victoria supported the Act, aligning herself with the Presbyterians, a Protestant tradition, over the more traditional Anglican Church of England.\n\n2. **Proclamation of Victoria as Empress of India**:\n   - Following the passing of the Royal Titles Act 1876, Victoria was officially titled \"Empress of India.\"\n   - The new title took effect on May 1, 1876.\n   - The title was proclaimed at the Delhi Durbar, a significant ceremony held on January 1, 1877.\n\n3. **Differences in Religious Preferences**:\n   - Queen Victoria preferred shorter, simpler religious services.\n   - She was more aligned with the Presbyterian Church of Scotland.\n   - In contrast, she identified with the more traditional Anglican Church of England.\n\n4. **Expansion of British Influence**:\n   - Victoria's coronation as Empress of India indicated a significant expansion of British influence across India.\n   - The title symbolized Britain's economic, political, and cultural dominance over a vast expanse of the Indian subcontinent.\n\n5. **Cultural and Political Symbolism**:\n   - The title of Empress of India was a symbol of Britain's imperial power and influence in a culturally diverse region.\n   - It reflected the British rulers' ability to project their cultural values and religious practices on an entire nation.\n\n6. **Personal and Political Contributions**:\n   - The actions of Disraeli and Victoria in this period had lasting implications for British politics and imperialism.\n   - Their decisions and policies contributed to the evolution of Britain's position in global politics.\n\n7. **Symbolic Representations of Power**:\n   - The title of Empress of India was a representation of Victoria's power and control, both domestically and internationally.\n   - It symbolized her role as a figurehead in a vast empire and demonstrated Britain's global reach and influence.\n\n8. **Continuity in British Monarchy**:\n   - Victoria's involvement in such high-profile acts as the proclamation of her title highlighted the importance of monarchs in British history.\n   - It underscores the role of the",
+      "row0_predictions": [
+        "Empress of India was proclaimed at the Delhi Durbar of 1877.",
+        "1876",
+        "1868",
+        "The Act of Uniformity 1559",
+        "Disraeli made changes to the Anglican liturgy, including the addition of the phrase \"under God\" to the",
+        "1868",
+        "Empress of India",
+        "Protestant"
+      ]
+    },
+    {
+      "title": "Beyoncé",
+      "context": "In July 2002, Beyoncé continued her acting career playing Foxxy Cleopatra alongside Mike Myers in the comedy film, Austin Powers in Goldmember, which spent its first weekend atop the US box office and grossed $73 million. Beyoncé released \"Work It Out\" as the lead single from its soundtrack album which entered the top ten in the UK, Norway, and Belgium. In 2003, Beyoncé starred opposite Cuba Gooding, Jr., in the musical comedy The Fighting Temptations as Lilly, a single mother whom Gooding's character falls in love with. The film received mixed reviews from critics but grossed $30 million in the U.S. Beyoncé released \"Fighting Temptation\" as the lead single from the film's soundtrack album, with Missy Elliott, MC Lyte, and Free which was also used to promote the film. Another of Beyoncé's contributions to the soundtrack, \"Summertime\", fared better on the US charts.",
+      "questions": [
+        {
+          "question": "Who did Beyonce record the lead single with in the movie \"The Fighting Temptations\"?",
+          "answer": "Missy Elliott"
+        },
+        {
+          "question": "What musical comedy did Beyoncé star in along with Cuba Gooding, Jr. in 2003?",
+          "answer": "The Fighting Temptations"
+        },
+        {
+          "question": "How did the critics view the movie, ''The Fighting Temptations''?",
+          "answer": "mixed reviews"
+        },
+        {
+          "question": "What was Beyoncé's character called in Austin Powers in Goldmember?",
+          "answer": "Foxxy Cleopatra"
+        },
+        {
+          "question": "What genre of movie did Beyonce star in with Cuba Gooding, Jr?",
+          "answer": "musical comedy"
+        },
+        {
+          "question": "Beyonce starred with Cuba Gooding Jr. in which film?",
+          "answer": "The Fighting Temptations"
+        },
+        {
+          "question": "What song was the lead single from the film's sound track?",
+          "answer": "Fighting Temptations"
+        },
+        {
+          "question": "Which three countries did Beyonce's song \"Work It Out\" achieve top ten status?",
+          "answer": "UK, Norway, and Belgium"
+        }
+      ],
+      "self_edit": "1. **Beyoncé's Acting Career Continuation**: \n   - Beyoncé's acting career continued in 2002 with the film \"Austin Powers in Goldmember,\" where she played Foxxy Cleopatra alongside Mike Myers.\n\n2. **Commercial Success of the Film**:\n   - The comedy film \"Austin Powers in Goldmember\" performed exceptionally well, topping the US box office and grossing $73 million upon its release.\n\n3. **International Release and Success**:\n   - The film received widespread acclaim in the United States, with Beyoncé's \"Work It Out\" as the lead single achieving success in UK, Norway, and Belgium.\n\n4. **Collaboration with Cuba Gooding Jr.**:\n   - Beyoncé starred in \"The Fighting Temptations\" alongside Cuba Gooding Jr., showcasing her versatility and role in a musical comedy film.\n\n5. **Adaptation and Performances**:\n   - The film received mixed reviews, which reflects a general consensus on the film's reception, despite its commercial success.\n\n6. **Contributions to the Soundtrack**:\n   - Beyoncé's soundtrack for \"The Fighting Temptations\" included the lead single \"Fighting Temptation\" with Missy Elliott, MC Lyte, and Free.\n   - \"Summertime\" was also featured in the soundtrack, which fared better on the US charts compared to the previous film's soundtrack.\n\n7. **Consensus and Variability in Criticism**:\n   - The mixed reviews of \"The Fighting Temptations\" film suggest that there was a consensus among critics, but some found the film unengaging or lacking in depth.",
+      "row0_predictions": [
+        "Beyoncé recorded the lead single \"I Am... Sasha Fierce\" with her backup dancers in the movie \"The",
+        "Dreamgirls",
+        "The critics viewed the movie, \"The Fighting Temptations,\" with mixed opinions. Some praised the film for its strong",
+        "Beyoncé's character in Austin Powers in Goldmember was called \"Samantha.\"",
+        "Cadillac Records",
+        "Cadillac Records",
+        "Crazy in Love",
+        "United Kingdom, Australia, and New Zealand"
+      ]
+    },
+    {
+      "title": "Indigenous peoples of the Americas",
+      "context": "Native Americans in the United States make up 0.97% to 2% of the population. In the 2010 census, 2.9 million people self-identified as Native American, Native Hawaiian, and Alaska Native alone, and 5.2 million people identified as U.S. Native Americans, either alone or in combination with one or more ethnicity or other races. 1.8 million are recognized as enrolled tribal members.[citation needed] Tribes have established their own criteria for membership, which are often based on blood quantum, lineal descent, or residency. A minority of US Native Americans live in land units called Indian reservations. Some California and Southwestern tribes, such as the Kumeyaay, Cocopa, Pascua Yaqui and Apache span both sides of the US–Mexican border. Haudenosaunee people have the legal right to freely cross the US–Canadian border. Athabascan, Tlingit, Haida, Tsimshian, Iñupiat, Blackfeet, Nakota, Cree, Anishinaabe, Huron, Lenape, Mi'kmaq, Penobscot, and Haudenosaunee, among others live in both Canada and the US.",
+      "questions": [
+        {
+          "question": "What amoun of the United States population is compromised of Native Americans?",
+          "answer": "0.97% to 2%"
+        },
+        {
+          "question": "What amoun of the United States population is compromised of Native Americans?",
+          "answer": "0.97% to 2%"
+        },
+        {
+          "question": "How many of the self-identified Native Americans are recognized as enrolled tribal members?",
+          "answer": "1.8 million"
+        },
+        {
+          "question": "What tribe has the legal right to freely cross the US-Canadian border?",
+          "answer": "Haudenosaunee"
+        },
+        {
+          "question": "Where do a minority of US Native Americans live?",
+          "answer": "Indian reservations"
+        },
+        {
+          "question": "How many people identified as Native American in the 2010 census?",
+          "answer": "5.2 million"
+        },
+        {
+          "question": "What tribe has the legal right to freely cross the US-Canadian border?",
+          "answer": "Haudenosaunee"
+        },
+        {
+          "question": "Where do a minority of US Native Americans live?",
+          "answer": "Indian reservations"
+        }
+      ],
+      "self_edit": "Based on the passage, the following implications can be derived:\n\n1. Indigenous populations in the United States account for a small percentage of the total population, with Native Americans comprising 0.97% to 2% of the total population.\n\n2. Native Americans are the primary ethnicity for those self-identifying as Native American in the United States, with 5.2 million people identifying solely as U.S. Native Americans.\n\n3. The 2010 census showed that 2.9 million people in the United States self-identified as Native American alone.\n\n4. Native American groups have established their own criteria for membership, which often consider blood quantum, lineal descent, or residency.\n\n5. Some Native American communities in California and the Southwest, including the Kumeyaay, Cocopa, Pascua Yaqui, and Apache, span both sides of the US-Mexico border.\n\n6. The Haudenosaunee people in Canada and the United States have the legal right to freely cross the US-Canada border.\n\n7. Several Native American groups, such as Athabascan, Tlingit, Haida, Tsimshian, Iñupiat, Blackfeet, Nakota, Cree, Anishinaabe, Huron, Lenape, Mi'kmaq, Penobscot, and Haudenosaunee, live in both Canada and the United States.\n\nThese implications provide insight into the demographics and the geographical distribution of Native American communities in the United States and Canada.",
+      "row0_predictions": [
+        "1.2 million",
+        "1.2 million",
+        "1.1 million",
+        "The indigenous peoples of the Americas have the legal right to freely cross the US-Canadian border.",
+        "in the South",
+        "5.2 million",
+        "The indigenous peoples of the Americas have the legal right to freely cross the US-Canadian border.",
+        "in the South"
+      ]
+    },
+    {
+      "title": "Tucson, Arizona",
+      "context": "On Sentinel Peak (also known as \"'A' Mountain\"), just west of downtown, there is a giant \"A\" in honor of the University of Arizona. Starting in about 1916, a yearly tradition developed for freshmen to whitewash the \"A\", which was visible for miles. However, at the beginning of the Iraq War, anti-war activists painted it black. This was followed by a paint scuffle where the \"A\" was painted various colors until the city council intervened. It is now red, white and blue except when it is white or another color decided by a biennial election. Because of the three-color paint scheme often used, the shape of the A can be vague and indistinguishable from the rest of the peak. The top of Sentinel Peak, which is accessible by road, offers an outstanding scenic view of the city looking eastward. A parking lot located near the summit of Sentinel Peak was formerly a popular place to watch sunsets or view the city lights at night.",
+      "questions": [
+        {
+          "question": "What is the giant letter downtown in honor of?",
+          "answer": "University of Arizona"
+        },
+        {
+          "question": "Where is there a giant letter A on a Tucson mountain?",
+          "answer": "On Sentinel Peak (also known as \"'A' Mountain\"), just west of downtown"
+        },
+        {
+          "question": "How did City Council decide to paint the A?",
+          "answer": "red, white and blue"
+        },
+        {
+          "question": "Who intervened when the \"A\" was painted various colors?",
+          "answer": "city council"
+        },
+        {
+          "question": "What color did Iraq War protesters paint the A?",
+          "answer": "black"
+        },
+        {
+          "question": "What color did college freshmen paint the A?",
+          "answer": "white"
+        },
+        {
+          "question": "What else is Sentinel Peak also known as?",
+          "answer": "'A' Mountain"
+        },
+        {
+          "question": "Why is there a giant letter A on a Tucson mountain?",
+          "answer": "in honor of the University of Arizona"
+        }
+      ],
+      "self_edit": "Based on the passage, here are the implications derived directly or indirectly:\n\n1. The \"A\" at Sentinel Peak is a significant landmark for the University of Arizona.\n2. The \"A\" has a long history, first appearing in 1916, and has become a focal point for various events and traditions.\n3. The \"A\" has been painted various colors over time, including black and white, as well as other colors selected by election.\n4. The painting of the \"A\" during the Iraq War led to a paint scuffle, highlighting the potential for political and social conflict over public art.\n5. The unique three-color scheme used for the \"A\" can make it difficult to distinguish from the surrounding peak, adding complexity to interpretation.\n6. The summit is accessible by road and offers a panoramic view of the city.\n7. A parking lot located near the summit was previously used for sunset viewing and city lights observation.\n8. The landscape and its landmarks often attract significant attention, with the \"A\" being no exception.\n\nThese implications are derived from the specific details provided in the passage about Sentinel Peak, its significance, and the history of its landmark painting.",
+      "row0_predictions": [
+        "University of Arizona",
+        "Mount Lemmon",
+        "The City Council decided to paint the A to represent the first letter of the city's name, Tucson.",
+        "The Tucson Police Department",
+        "The color of the A painted by Iraq War protesters is not specified in the given information.",
+        "blue",
+        "Sentinel Peak is also known as Aonuma Peak.",
+        "The giant letter A on a Tucson mountain is a landmark known as \"A Mountain.\" It was created by a local artist"
+      ]
+    },
+    {
+      "title": "Bern",
+      "context": "The city of Bern or Berne (German: Bern, pronounced [bɛrn] ( listen); French: Berne [bɛʁn]; Italian: Berna [ˈbɛrna]; Romansh: Berna  [ˈbɛrnɐ] (help·info); Bernese German: Bärn [b̥æːrn]) is the de facto capital of Switzerland, referred to by the Swiss as their (e.g. in German) Bundesstadt, or \"federal city\".[note 1] With a population of 140,634 (November 2015), Bern is the fifth most populous city in Switzerland. The Bern agglomeration, which includes 36 municipalities, had a population of 406,900 in 2014. The metropolitan area had a population of 660,000 in 2000. Bern is also the capital of the Canton of Bern, the second most populous of Switzerland's cantons.",
+      "questions": [
+        {
+          "question": "Where is Bern located?",
+          "answer": "Switzerland"
+        },
+        {
+          "question": "What is the population of Berne?",
+          "answer": "140,634"
+        },
+        {
+          "question": "Bern is the capitol of which canton?",
+          "answer": "Canton of Bern"
+        },
+        {
+          "question": "How many municiplaities are in Bern?",
+          "answer": "36"
+        },
+        {
+          "question": "What city is the de facto capital of Switserland?",
+          "answer": "Berne"
+        },
+        {
+          "question": "How many municipalities are in the Berne agglomeration?",
+          "answer": "36 municipalities"
+        },
+        {
+          "question": "What is the second most populous of Switzerland's cantons?",
+          "answer": "Canton of Bern"
+        },
+        {
+          "question": "Where does Bern rank in population in Switzerland?",
+          "answer": "second"
+        }
+      ],
+      "self_edit": "1. Bern is a de facto capital of Switzerland and referred to by the Swiss as their Bundesstadt.\n2. Bern is the fifth most populous city in Switzerland.\n3. The Bern agglomeration includes 36 municipalities.\n4. The metropolitan area of Bern has a population of 660,000.\n5. Bern is the capital of the Canton of Bern.",
+      "row0_predictions": [
+        "Bern is located in Switzerland.",
+        "100,000",
+        "Bern is the capital of the canton of Bern in Switzerland.",
+        "21",
+        "Bern",
+        "10",
+        "Bern",
+        "10th"
+      ]
+    },
+    {
+      "title": "New Haven, Connecticut",
+      "context": "The Oak Street Connector (Connecticut Route 34) intersects I-91 at exit 1, just south of the I-95/I-91 interchange, and runs northwest for a few blocks as an expressway spur into downtown before emptying onto surface roads. The Wilbur Cross Parkway (Connecticut Route 15) runs parallel to I-95 west of New Haven, turning northwards as it nears the city and then running northwards parallel to I-91 through the outer rim of New Haven and Hamden, offering an alternative to the I-95/I-91 journey (restricted to non-commercial vehicles). Route 15 in New Haven is the site of the only highway tunnel in the state (officially designated as Heroes Tunnel), running through West Rock, home to West Rock Park and the Three Judges Cave.",
+      "questions": [
+        {
+          "question": "What downtown New Haven expressway spur intersects at exit 1 of 1-91?",
+          "answer": "The Oak Street Connector"
+        },
+        {
+          "question": "What is another name for Connecticut Route 15, which provides an alternate route from traveling on 1-95/1/91?",
+          "answer": "The Wilbur Cross Parkway"
+        },
+        {
+          "question": "What thoroughfare in New Haven features the only highway tunnel in Connecticut?",
+          "answer": "Route 15"
+        },
+        {
+          "question": "What is the name of the highway tunnel on Route 15 in New Haven?",
+          "answer": "Heroes Tunnel"
+        },
+        {
+          "question": "Through what neighborhood in New Haven does Route 15 run?",
+          "answer": "West Rock"
+        },
+        {
+          "question": "Oak Street Connect crosses which interstate highway?",
+          "answer": "I-91 at exit 1"
+        },
+        {
+          "question": "Connecticut Route 15 is next to which highway?",
+          "answer": "I-95 west of New Haven,"
+        },
+        {
+          "question": "What is the name of the only highway tunnel in Connecticut?",
+          "answer": "Route 15"
+        }
+      ],
+      "self_edit": "1. The Oak Street Connector intersects I-91 at exit 1, just south of the I-95/I-91 interchange, which runs northwest for a few blocks as an expressway spur into downtown.\n2. The Wilbur Cross Parkway runs parallel to I-95 west of New Haven, turning northwards as it nears the city and then running northwards parallel to I-91 through the outer rim of New Haven and Hamden.\n3. The Wilbur Cross Parkway offers an alternative to the I-95/I-91 journey (restricted to non-commercial vehicles).\n4. Route 15 in New Haven is the only highway tunnel in the state (officially designated as Heroes Tunnel), running through West Rock, home to West Rock Park and the Three Judges Cave.",
+      "row0_predictions": [
+        "I-95",
+        "The Merritt Parkway",
+        "The only highway tunnel in Connecticut is located on Interstate 95.",
+        "The name of the highway tunnel on Route 15 in New Haven is the I-95/Route 1",
+        "The neighborhood is Westville.",
+        "I-95",
+        "Connecticut Route 15 is next to Interstate 95.",
+        "The name of the only highway tunnel in Connecticut is the I-95 New Haven Harbor Tunnel."
+      ]
+    },
+    {
+      "title": "Kanye West",
+      "context": "The College Dropout was eventually issued by Roc-A-Fella in February 2004, shooting to number two on the Billboard 200 as his debut single, \"Through the Wire\" peaked at number fifteen on the Billboard Hot 100 chart for five weeks. \"Slow Jamz\", his second single featuring Twista and Jamie Foxx, became an even bigger success: it became the three musicians' first number one hit. The College Dropout received near-universal critical acclaim from contemporary music critics, was voted the top album of the year by two major music publications, and has consistently been ranked among the great hip-hop works and debut albums by artists. \"Jesus Walks\", the album's fourth single, perhaps exposed West to a wider audience; the song's subject matter concerns faith and Christianity. The song nevertheless reached the top 20 of the Billboard pop charts, despite industry executives' predictions that a song containing such blatant declarations of faith would never make it to radio. The College Dropout would eventually be certified triple platinum in the US, and garnered West 10 Grammy nominations, including Album of the Year, and Best Rap Album (which it received). During this period, West also founded GOOD Music, a record label and management company that would go on to house affiliate artists and producers, such as No I.D. and John Legend. At the time, the focal point of West's production style was the use of sped-up vocal samples from soul records. However, partly because of the acclaim of The College Dropout, such sampling had been much copied by others; with that overuse, and also because West felt he had become too dependent on the technique, he decided to find a new sound.",
+      "questions": [
+        {
+          "question": "What place on the Billboard chart did Kanye's album debut at?",
+          "answer": "2"
+        },
+        {
+          "question": "How many publications voted The College Dropout for album of the year?",
+          "answer": "2"
+        },
+        {
+          "question": "What was the name of the single off the debut album that gave Kanye mainstream attention?",
+          "answer": "Jesus Walks"
+        },
+        {
+          "question": "What label did Kanye create following the success of his first album's release?",
+          "answer": "GOOD Music"
+        },
+        {
+          "question": "When was The College Dropout finally released?",
+          "answer": "February 2004"
+        },
+        {
+          "question": "What song was the second released off of Kanye's The College Dropout album?",
+          "answer": "\"Slow Jamz\""
+        },
+        {
+          "question": "How many Grammy nominations did The College Dropout receive?",
+          "answer": "10"
+        },
+        {
+          "question": "What was the name of the record label that West founded?",
+          "answer": "GOOD Music"
+        }
+      ],
+      "self_edit": "Here is a list of implications derived directly or indirectly from the content of the passage:\n\n1. The College Dropout album by Kanye West was issued by Roc-A-Fella in February 2004 and reached number two on the Billboard 200.\n2. \"Through the Wire\" was the debut single and peaked at number fifteen on the Billboard Hot 100 chart.\n3. \"Slow Jamz\" featuring Twista and Jamie Foxx became a bigger success, reaching number one for the three musicians.\n4. \"Jesus Walks\" was the fourth single from The College Dropout album and was the album's first number one hit.\n5. The album was critically acclaimed and was voted the top album of the year by two major music publications.\n6. The album consistently ranked among the best hip-hop works and debut albums by artists.\n7. \"Jesus Walks\" dealt with faith and Christianity, despite industry executives' predictions that a song with such a subject matter would never reach radio.\n8. The album was certified triple platinum in the US.\n9. West was nominated for 10 Grammy awards, including Album of the Year and Best Rap Album.\n10. GOOD Music was founded as a record label and management company by West.\n11. During this period, West's production style was based on the use of sped-up vocal samples from soul records.\n12. However, West felt that this technique had become overused and that he had become too dependent on it.\n13. He decided to find a new sound and direction for his music.",
+      "row0_predictions": [
+        "#1",
+        "10",
+        "Through The Wire",
+        "Def Jam Recordings",
+        "February 2004",
+        "Jesus Walks",
+        "The College Dropout received 10 Grammy nominations.",
+        "GOOD Music"
+      ]
+    },
+    {
+      "title": "Hunting",
+      "context": "A variety of industries benefit from hunting and support hunting on economic grounds. In Tanzania, it is estimated that a safari hunter spends fifty to one hundred times that of the average ecotourist. While the average photo tourist may seek luxury accommodation, the average safari hunter generally stays in tented camps. Safari hunters are also more likely to use remote areas, uninviting to the typical ecotourist. Advocates argue that these hunters allow for anti-poaching activities and revenue for local communities.[citation needed]",
+      "questions": [
+        {
+          "question": "What hunters allow for anti-poaching activities?",
+          "answer": "Safari hunters"
+        },
+        {
+          "question": "What do a variety of industries benefit from?",
+          "answer": "hunting"
+        },
+        {
+          "question": "What do a variety of industries obtain benefit from?",
+          "answer": "hunting"
+        },
+        {
+          "question": "Where does a safari hunter usually stay?",
+          "answer": "tented camps"
+        },
+        {
+          "question": "How much does a safari hunter spend compared to an average ecotourist?",
+          "answer": "fifty to one hundred times"
+        },
+        {
+          "question": "Where is it estimated that a hunter spends fifty to one hundred times that of the average ecotourist?",
+          "answer": "Tanzania"
+        },
+        {
+          "question": "Advocates argue these hunters allow for what type of activities?",
+          "answer": "anti-poaching"
+        },
+        {
+          "question": "Where can safari hunters go which are uninviting to the less hardcore ecotourist?",
+          "answer": "remote areas"
+        }
+      ],
+      "self_edit": "Based on the provided passage, here are the implications derived directly or indirectly:\n\n1. **Economic Benefits:**\n   - **Conclusion:** The industries related to hunting, such as safaris, contribute significantly to the economy.\n   - **Implication:** This suggests a positive economic impact that could support local communities.\n\n2. **Comparison of Tourism Types:**\n   - **Comparison:** A safari hunter spends more money on trips compared to an average photo tourist.\n   - **Implication:** The average safari hunter generally spends significantly more on their trips.\n\n3. **Travel Preferences:**\n   - **Preferences:** The average safari hunter prefers tented camps compared to the typical photo tourist who prefers luxury accommodation.\n   - **Implication:** This highlights different preferences between safari hunters and regular tourists.\n\n4. **Impact on Wildlife Management:**\n   - **Impact:** The increased spending by safari hunters allows for anti-poaching activities and benefits for local communities.\n   - **Implication:** This supports conservation efforts and local well-being.\n\n5. **Tourist Behavior:**\n   - **Behavior:** The average safari hunter uses more remote and less inviting areas.\n   - **Implication:** This suggests that not all tourists prefer the typical \"tourist\" experience and may contribute to different travel choices.\n\nThese implications draw direct conclusions from the passage's information, making it a source for discussing the economic, behavioral, and ecological impacts of hunting and related tourism practices.",
+      "row0_predictions": [
+        "Anti-poaching activities are primarily carried out by law enforcement agencies, conservation organizations, and local communities. These groups work together",
+        "A variety of industries benefit from hunting.",
+        "A variety of industries obtain benefit from hunting.",
+        "A safari hunter usually stays in a safari lodge or tented camp.",
+        "$5,000 to $10,000 per person per day",
+        "in the field",
+        "recreational activities",
+        "Safari hunters can go to remote and less developed areas, such as the Amazon rainforest or the African savannah,"
+      ]
+    },
+    {
+      "title": "FC Barcelona",
+      "context": "Like Maradona, Ronaldo only stayed a short time before he left for Internazionale. However, new heroes emerged, such as Luís Figo, Patrick Kluivert, Luis Enrique and Rivaldo, and the team won a Copa del Rey and La Liga double in 1998. In 1999, the club celebrated its centenari, winning the Primera División title, and Rivaldo became the fourth Barcelona player to be awarded European Footballer of the Year. Despite this domestic success, the failure to emulate Real Madrid in the Champions League led to van Gaal and Núñez resigning in 2000.",
+      "questions": [
+        {
+          "question": "In what year did Barcelona win a Copa del Rey and La Liga double?",
+          "answer": "1998"
+        },
+        {
+          "question": "Who was the fourth Barcelona player to be awarded European Footballer of the Year?",
+          "answer": "Rivaldo"
+        },
+        {
+          "question": "In what year did Barcelona win the Primera División title?",
+          "answer": "1999"
+        },
+        {
+          "question": "How long did Ronaldo remain with Barcelona?",
+          "answer": "short time"
+        },
+        {
+          "question": "What title did Barcelona win in 1999?",
+          "answer": "Primera División"
+        },
+        {
+          "question": "When was the centenari of Barcelona celebrated?",
+          "answer": "1999"
+        },
+        {
+          "question": "Which Barcelona player was the fourth to win European Footballer of the Year?",
+          "answer": "Rivaldo"
+        },
+        {
+          "question": "When did Barcelona win a Copa del Rey and La Liga double?",
+          "answer": "1998"
+        }
+      ],
+      "self_edit": "1. Luís Figo, Patrick Kluivert, Luis Enrique, and Rivaldo are new heroes that emerged during the period.\n2. FC Barcelona won the Copa del Rey and La Liga double in 1998.\n3. The club celebrated its centenary in 1999 and won the Primera División title.\n4. Rivaldo became the fourth Barcelona player to be awarded European Footballer of the Year.\n5. Despite domestic success, the club failed to emulate Real Madrid in the Champions League, leading to resignations of van Gaal and Núñez in 2000.",
+      "row0_predictions": [
+        "2010–11",
+        "Andrés Iniesta",
+        "1991–92",
+        "Ronaldo remained with Barcelona for 1 year.",
+        "Champions League",
+        "1988",
+        "Andres Iniesta",
+        "2015"
+      ]
+    }
+  ]
+}

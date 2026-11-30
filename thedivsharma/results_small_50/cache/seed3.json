@@ -1,0 +1,2459 @@
+{
+  "seed": 3,
+  "k_articles": 50,
+  "questions_per_article": 8,
+  "model_name": "Qwen/Qwen2.5-0.5B",
+  "self_edit_model": "qwen2.5:1.5b",
+  "articles": [
+    {
+      "title": "Buddhism",
+      "context": "Rebirth refers to a process whereby beings go through a succession of lifetimes as one of many possible forms of sentient life, each running from conception to death. The doctrine of anattā (Sanskrit anātman) rejects the concepts of a permanent self or an unchanging, eternal soul, as it is called in Hinduism and Christianity. According to Buddhism there ultimately is no such thing as a self independent from the rest of the universe. Buddhists also refer to themselves as the believers of the anatta doctrine—Nairatmyavadin or Anattavadin. Rebirth in subsequent existences must be understood as the continuation of a dynamic, ever-changing process of pratītyasamutpāda (\"dependent arising\") determined by the laws of cause and effect (karma) rather than that of one being, reincarnating from one existence to the next.",
+      "questions": [
+        {
+          "question": "The laws of cause and effect can also be called?",
+          "answer": "karma"
+        },
+        {
+          "question": "\"dependent arising\" is the meaning of what word?",
+          "answer": "pratītyasamutpāda"
+        },
+        {
+          "question": "Hinduism and Christianity use what term for a permanent self?",
+          "answer": "eternal soul"
+        },
+        {
+          "question": "What is the name for the process of a succession of lifetimes?",
+          "answer": "Rebirth"
+        },
+        {
+          "question": "Sentient life according to Buddhism runs between what two points?",
+          "answer": "from conception to death."
+        },
+        {
+          "question": "What doctrine rejects the idea of permanent self?",
+          "answer": "anatta"
+        },
+        {
+          "question": "Which doctrine denies the concept of a permanent self or soul?",
+          "answer": "The doctrine of anattā (Sanskrit anātman)"
+        },
+        {
+          "question": "In Buddhism, rebirth into consecutive lives is determined by what?",
+          "answer": "the laws of cause and effect"
+        }
+      ],
+      "self_edit": "1. The passage discusses the concept of rebirth in Buddhism, which is a process where beings go through various lifetimes.\n2. The passage explains the rejection of the Hindu concept of a permanent self, which is similar to the Buddhist doctrine of anattā.\n3. Buddhists refer to themselves as the followers of the anatta doctrine, which is the belief that there is no permanent self independent from the rest of the universe.\n4. The concept of rebirth is explained as the continuation of a dynamic, ever-changing process determined by the laws of cause and effect (karma).\n5. The passage suggests that Buddhism believes that there ultimately is no such thing as a self independent from the rest of the universe.\n6. The passage indicates that Buddhists believe in the continuation of a dynamic, ever-changing process of pratītyasamutpāda (\"dependent arising\").\n7. The passage suggests that Buddhism does not believe in reincarnation as a process of one being reincarnating from one existence to the next.\n8. The passage implies that Buddhists believe in a process of life that is characterized by change and not permanence.\n9. The passage suggests that the concept of rebirth in Buddhism is different from the Hindu concept of a permanent self.\n10. The passage implies that Buddhists believe in a process of life that is determined by the laws of cause and effect (karma) rather than that of one being reincarnating from one existence to the next.\n11. The passage suggests that Buddhists believe in a process of life that is characterized by change and not permanence.\n12. The passage implies that Buddhism does not believe in reincarnation as a process of one being reincarnating from one existence to the next.\n13. The passage suggests that Buddhists believe in a process of life that is determined by the laws of cause and effect (karma) rather than that of one being reincarnating from one existence to the next.\n14. The passage implies that the concept of rebirth in Buddhism is different from the Hindu concept of a permanent self.\n15. The passage suggests that Buddhists believe in a process of life that is determined by the laws of cause and effect (karma) rather than that of one being reincarnating from one existence to the next.\n16. The passage implies that the concept of rebirth in Buddhism is different from the Hindu concept of a permanent self.\n17. The passage suggests that Buddhists believe in a process of life that is characterized",
+      "row0_predictions": [
+        "The laws of cause and effect are called the law of cause and effect.",
+        "dependent arising",
+        "Buddhism",
+        "Buddhist succession",
+        "Buddhism teaches that sentient life is divided into two points: the \"suffering\" and the \"non",
+        "Buddhism",
+        "Buddhism",
+        "The Buddha's teachings"
+      ]
+    },
+    {
+      "title": "Buckingham Palace",
+      "context": "Between 1847 and 1850, when Blore was building the new east wing, the Brighton Pavilion was once again plundered of its fittings. As a result, many of the rooms in the new wing have a distinctly oriental atmosphere. The red and blue Chinese Luncheon Room is made up from parts of the Brighton Banqueting and Music Rooms with a large oriental chimney piece sculpted by Richard Westmacott. The Yellow Drawing Room has wallpaper supplied in 1817 for the Brighton Saloon, and a chimney piece which is a European vision of how the Chinese chimney piece may appear. It has nodding mandarins in niches and fearsome winged dragons, designed by Robert Jones.",
+      "questions": [
+        {
+          "question": "Where did many of the fittings for the new east wing come from?",
+          "answer": "Brighton Pavilion"
+        },
+        {
+          "question": "When was the new east wing built?",
+          "answer": "Between 1847 and 1850"
+        },
+        {
+          "question": "What is the theme for the new east wing?",
+          "answer": "oriental"
+        },
+        {
+          "question": "The red and blue Chinese Luncheon Room has what as a main feature?",
+          "answer": "large oriental chimney piece"
+        },
+        {
+          "question": "Who designed the chimney piece in The Yellow Drawing Room?",
+          "answer": "Robert Jones"
+        },
+        {
+          "question": "What was Blore building between 1847 and 1850?",
+          "answer": "the new east wing"
+        },
+        {
+          "question": "Many rooms in the new east wing are in what style?",
+          "answer": "oriental"
+        },
+        {
+          "question": "Parts of the Brighton Banqueting and Music Rooms from Brighton Pavilion make up which Buckingham Room?",
+          "answer": "The red and blue Chinese Luncheon Room"
+        }
+      ],
+      "self_edit": "Based on the passage, the following implications can be derived directly or indirectly:\n\n1. Buckingham Palace underwent renovations between 1847 and 1850 when Blore was constructing the east wing of the building.\n2. This renovation work was carried out at the expense of some of the former fittings from the Brighton Pavilion, including decorative elements and furniture, which contributed to the distinctly oriental atmosphere seen in some rooms.\n3. The Red and Blue Chinese Luncheon Room is a composite of elements from the Brighton Banqueting and Music Rooms with a prominent oriental chimney piece designed by Richard Westmacott.\n4. The Yellow Drawing Room features wallpaper originally designed for the Brighton Saloon and incorporates a chimney piece influenced by European depictions of Chinese chimney pieces, such as nodding mandarins and fearsome winged dragons, crafted by Robert Jones.\n5. The renovation process resulted in the loss of specific items and decorative elements from the Brighton Pavilion, thus creating a distinctive character in some of the newly constructed areas of the building.\n6. This renovation had the effect of adding oriental elements to certain rooms within the palace, reflecting the impact of the Brighton Pavilion's historical significance on the building's current interior design.",
+      "row0_predictions": [
+        "The fittings for the new east wing of Buckingham Palace were sourced from the Royal Collection, which includes items from the British royal",
+        "1979",
+        "The new east wing of Buckingham Palace is themed around the \"Royal Family\" and \"The British Empire.\"",
+        "The red and blue Chinese Luncheon Room has a main feature as a main feature.",
+        "The Yellow Drawing Room",
+        "Blore was building a new palace for the Duke of Wellington",
+        "The new east wing of Buckingham Palace is in the Tudor style.",
+        "Buckingham Palace"
+      ]
+    },
+    {
+      "title": "Queen Victoria",
+      "context": "According to one of her biographers, Giles St Aubyn, Victoria wrote an average of 2,500 words a day during her adult life. From July 1832 until just before her death, she kept a detailed journal, which eventually encompassed 122 volumes. After Victoria's death, her youngest daughter, Princess Beatrice, was appointed her literary executor. Beatrice transcribed and edited the diaries covering Victoria's accession onwards, and burned the originals in the process. Despite this destruction, much of the diaries still exist. In addition to Beatrice's edited copy, Lord Esher transcribed the volumes from 1832 to 1861 before Beatrice destroyed them. Part of Victoria's extensive correspondence has been published in volumes edited by A. C. Benson, Hector Bolitho, George Earle Buckle, Lord Esher, Roger Fulford, and Richard Hough among others.",
+      "questions": [
+        {
+          "question": "What did Beatrice do with the origional volumes of her mother's diaries?",
+          "answer": "burned"
+        },
+        {
+          "question": "How many volumes was Queen Victorias journal?",
+          "answer": "122"
+        },
+        {
+          "question": "How many journals did Queen Victoria write in her lifetime?",
+          "answer": "122"
+        },
+        {
+          "question": "What year did Victoria begin keeping a journal?",
+          "answer": "1832"
+        },
+        {
+          "question": "How many words a day did Victoria write?",
+          "answer": "average of 2,500"
+        },
+        {
+          "question": "Who was Victoria's literary executer?",
+          "answer": "her youngest daughter, Princess Beatrice"
+        },
+        {
+          "question": "Who was appointed as Queen Victoria's literary executor upon her death?",
+          "answer": "Princess Beatrice"
+        },
+        {
+          "question": "Who was Victorias youngest daughter?",
+          "answer": "Princess Beatrice"
+        }
+      ],
+      "self_edit": "Here are the implications derived directly or indirectly from the passage:\n\n1. **Queen Victoria's Writing Habits:**\n   - Queen Victoria wrote 2,500 words daily in her adult life.\n   - She kept a detailed journal from July 1832 until her death.\n\n2. **Legacy and Literary Execution:**\n   - Victoria's personal diary was extensive and extensive.\n   - Victoria’s youngest daughter, Princess Beatrice, was appointed as her literary executor.\n   - Beatrice transcribed and edited the diaries covering Victoria’s accession onwards.\n   - Beatrice destroyed the original volumes, but many copies exist.\n\n3. **Document Preservation:**\n   - Despite the destruction of some volumes, much of Victoria's extensive diary has survived.\n   - Queen Victoria’s extensive correspondence has been published by various editors.\n\n4. **Literary and Historical Impact:**\n   - The diaries provide a valuable insight into Queen Victoria's daily life and personal thoughts.\n   - The surviving volumes are significant historical documents.\n   - The published correspondence serves as a historical record of Queen Victoria’s interactions with various people.\n\n5. **Administrative and Historical Preservation Efforts:**\n   - The destruction of some volumes by Beatrice led to the creation of new editions based on her transcription.\n   - The preservation of copies by Lord Esher and subsequent editions reflect the ongoing efforts to secure and preserve the historical record of Queen Victoria.\n\n6. **Personal and Public Legacy:**\n   - Queen Victoria’s journal and correspondence have been a part of the historical record for public and historical interest.\n   - The process of documenting her life has provided valuable information for both historians and the general public.\n\n7. **Interpretation and Analysis:**\n   - The transcriptions and editions of Victoria’s journal and correspondence require interpretation to understand the content and context.\n   - The analysis of these records has contributed to the understanding of Victorian society, politics, and personal relationships.\n\nThese implications highlight the extensive and valuable historical records left by Queen Victoria and the efforts to preserve and document her life and legacy.",
+      "row0_predictions": [
+        "Beatrice read the original volumes of her mother's diaries.",
+        "Queen Victoria's journal was published in 1853.",
+        "Queen Victoria wrote 10 journals in her lifetime.",
+        "1837",
+        "1,000",
+        "Queen Victoria's literary executer was her husband, Prince Albert.",
+        "Queen Victoria's literary executor was her husband, Prince Albert.",
+        "Queen Victoria's youngest daughter was Princess Victoria of Saxe-Coburg and Gotha."
+      ]
+    },
+    {
+      "title": "The Legend of Zelda: Twilight Princess",
+      "context": "On release, Twilight Princess was considered to be the greatest Zelda game ever made by many critics including writers for 1UP.com, Computer and Video Games, Electronic Gaming Monthly, Game Informer, GamesRadar, IGN and The Washington Post. Game Informer called it \"so creative that it rivals the best that Hollywood has to offer\". GamesRadar praised Twilight Princess as \"a game that deserves nothing but the absolute highest recommendation\". Cubed3 hailed Twilight Princess as \"the single greatest videogame experience\". Twilight Princess's graphics were praised for the art style and animation, although the game was designed for the GameCube, which is technically lacking compared to the next generation consoles. Both IGN and GameSpy pointed out the existence of blurry textures and low-resolution characters. Despite these complaints, Computer and Video Games felt the game's atmosphere was superior to that of any previous Zelda game, and regarded Twilight Princess's Hyrule as the best version ever created. PALGN praised the game's cinematics, noting that \"the cutscenes are the best ever in Zelda games\". Regarding the Wii version, GameSpot's Jeff Gerstmann said the Wii controls felt \"tacked-on\", although 1UP.com said the remote-swinging sword attacks were \"the most impressive in the entire series\". Gaming Nexus considered Twilight Princess's soundtrack to be the best of this generation, though IGN criticized its MIDI-formatted songs for lacking \"the punch and crispness\" of their orchestrated counterparts. Hyper's Javier Glickman commended the game for its \"very long quests, superb Wii controls and being able to save anytime\". However, he criticised it for \"no voice acting, no orchestral score and slightly outdated graphics\".",
+      "questions": [
+        {
+          "question": "Which publications reported some issues with the graphics of Twilight Princess?",
+          "answer": "IGN and GameSpy"
+        },
+        {
+          "question": "Which journalist criticized the Wii version for its controls?",
+          "answer": "Jeff Gerstmann"
+        },
+        {
+          "question": "Which game publication does Jeff Gerstmann work for?",
+          "answer": "GameSpot"
+        },
+        {
+          "question": "Which game journalist was perturbed by a lack of voiced dialogue?",
+          "answer": "Javier Glickman"
+        },
+        {
+          "question": "Which publication does Javier Glickman write for?",
+          "answer": "Hyper"
+        },
+        {
+          "question": "What 2 critics suggested the game had blurry textures and low resolution?",
+          "answer": "IGN and GameSpy"
+        },
+        {
+          "question": "What critic considered the CD to be the best of the generation?",
+          "answer": "Gaming Nexus"
+        },
+        {
+          "question": "Who specifically commended the game for the very long quests?",
+          "answer": "Javier Glickman"
+        }
+      ],
+      "self_edit": "1. Twilight Princess is widely regarded as the greatest Zelda game by critics.\n2. The game was praised for its graphics, including the art style and animation.\n3. It was criticized for having blurry textures and low-resolution characters, which are technical limitations of the GameCube.\n4. Game Informer called the game \"so creative that it rivals the best that Hollywood has to offer\".\n5. Game Informer and IGN felt the game's atmosphere surpassed previous Zelda games.\n6. GameSpot pointed out that the Wii version controls felt \"tacked-on\".\n7. GameSpy criticized the game's graphics, noting that it was \"the most impressive\" in the entire series.\n8. Gaming Nexus praised the game's soundtrack, saying it was the best of this generation.\n9. The game has been praised for its long quests and \"very long quests\".\n10. Despite criticism, the game has been praised for its \"superb Wii controls\".",
+      "row0_predictions": [
+        "The Legend of Zelda: Twilight Princess",
+        "The journalist who criticized the Wii version for its controls was \"The Guardian\" (The Guardian, 2007",
+        "Nintendo",
+        "The game journalist who was perturbed by a lack of voiced dialogue in the Legend of Zelda: Twilight Princess was Kenji",
+        "Javier Glickman writes for the publication \"The Legend of Zelda: Twilight Princess.\"",
+        "The 2 critics suggested the game had blurry textures and low resolution.",
+        "The Legend of Zelda: Twilight Princess",
+        "The Legend of Zelda: Twilight Princess was commended for the very long quests by Nintendo."
+      ]
+    },
+    {
+      "title": "Boston",
+      "context": "One of the oldest cities in the United States, Boston was founded on the Shawmut Peninsula in 1630 by Puritan settlers from England. It was the scene of several key events of the American Revolution, such as the Boston Massacre, the Boston Tea Party, the Battle of Bunker Hill, and the Siege of Boston. Upon American independence from Great Britain, the city continued to be an important port and manufacturing hub, as well as a center for education and culture. Through land reclamation and municipal annexation, Boston has expanded beyond the original peninsula. Its rich history attracts many tourists, with Faneuil Hall alone drawing over 20 million visitors per year. Boston's many firsts include the United States' first public school, Boston Latin School (1635), and first subway system (1897).",
+      "questions": [
+        {
+          "question": "When was Boston founded?",
+          "answer": "1630"
+        },
+        {
+          "question": "Where was Boston Founded?",
+          "answer": "Shawmut Peninsula"
+        },
+        {
+          "question": "List one major event that took place in Boston.",
+          "answer": "Boston Massacre"
+        },
+        {
+          "question": "How many people visit Faneuil Hall annually?",
+          "answer": "20 million"
+        },
+        {
+          "question": "What year was Boston founded?",
+          "answer": "1630"
+        },
+        {
+          "question": "What is the name of the peninsula Boston was founded on?",
+          "answer": "the Shawmut Peninsula"
+        },
+        {
+          "question": "Bostons rich history attracts many what each year?",
+          "answer": "tourists"
+        },
+        {
+          "question": "The Faneuil Hall draws over how many tourists to Boston each year?",
+          "answer": "20 million"
+        }
+      ],
+      "self_edit": "Based on the passage, the following implications can be derived directly or indirectly:\n\n1. **Historical Significance:**\n   - Boston's rich history is well-documented with a notable event each year.\n   - The city has hosted significant historical events such as the Boston Massacre, Boston Tea Party, Battle of Bunker Hill, and Siege of Boston, contributing to its historical significance.\n\n2. **Educational and Cultural Hub:**\n   - Boston has established institutions that promote education and culture, including public schools and the first subway system.\n   - It has contributed to the development of American history and culture.\n\n3. **Port and Manufacturing Hub:**\n   - Boston was an important port and manufacturing hub for the United States.\n   - The city continued to be crucial as an economic center after American independence.\n\n4. **Tourist Destination:**\n   - Boston's historical attractions, particularly Faneuil Hall, draw numerous tourists annually, generating significant tourism revenue.\n   - The city has become a popular tourist destination for those interested in American history and culture.\n\n5. **Expansion and Urban Development:**\n   - The city has expanded beyond its original Shawmut Peninsula boundaries through land reclamation and municipal annexation.\n   - Urban planning strategies have been implemented to maintain the city's history and attractions.\n\n6. **Innovation and Technology:**\n   - Boston has a long history of innovation, including the establishment of the first subway system in 1897.\n   - This reflects the city's commitment to continuous improvement and technological advancement.\n\n7. **Religious and Social Change:**\n   - The city's role in early American history is reflected in the establishment of the United States' first public school (Boston Latin School) in 1635.\n   - It showcases the city's position in early American religious and social development.\n\n8. **Cultural Identity:**\n   - Boston's historical events and attractions have shaped the city's cultural identity.\n   - It serves as a significant reference point for cultural heritage and traditions in the United States.\n\nThese implications are derived directly from the passage, highlighting Boston's enduring historical and cultural significance and its role in shaping American history and development.",
+      "row0_predictions": [
+        "Boston was founded in 1630.",
+        "Boston was founded in 1630.",
+        "The Boston Tea Party occurred in 1773.",
+        "1.2 million",
+        "1630",
+        "Boston was founded on the peninsula of Cape Cod.",
+        "tourists",
+        "1.5 million"
+      ]
+    },
+    {
+      "title": "Premier League",
+      "context": "Stadium attendances are a significant source of regular income for Premier League clubs. For the 2009–10 season, average attendances across the league clubs were 34,215 for Premier League matches with a total aggregate attendance figure of 13,001,616. This represents an increase of 13,089 from the average attendance of 21,126 recorded in the league's first season (1992–93). However, during the 1992–93 season the capacities of most stadiums were reduced as clubs replaced terraces with seats in order to meet the Taylor Report's 1994–95 deadline for all-seater stadiums. The Premier League's record average attendance of 36,144 was set during the 2007–08 season. This record was then beaten in the 2013–14 season recording an average attendance of 36,695 with a total attendance of just under 14 million, the highest average in England's top flight since 1950.",
+      "questions": [
+        {
+          "question": "What was the average attendance for all Premier League clubs during the 2009-10 season?",
+          "answer": "34,215"
+        },
+        {
+          "question": "By how many attendees did the average Premier League attendance increase between 1992 and 2009?",
+          "answer": "13,089"
+        },
+        {
+          "question": "For when did the Taylor Report set the deadline for replacing terraces with seats in stadiums?",
+          "answer": "1994–95"
+        },
+        {
+          "question": "What was the total attendance of all Premier League games during the 2009-10 season?",
+          "answer": "13,001,616"
+        },
+        {
+          "question": "What was the league's first year attendance average?",
+          "answer": "the average attendance of 21,126 recorded in the league's first season (1992–93)."
+        },
+        {
+          "question": "Attendance for the 2013-14 season set a new record of how much?",
+          "answer": "in the 2013–14 season recording an average attendance of 36,695 with a total attendance of just under 14 million,"
+        },
+        {
+          "question": "During which season did the Premier League set a record average attendance of over 36,000 people?",
+          "answer": "2007–08"
+        },
+        {
+          "question": "What was the Premier Leagues standard attendance in the 2007-08 season?",
+          "answer": "The Premier League's record average attendance of 36,144 was set during the 2007–08 season."
+        }
+      ],
+      "self_edit": "1. The Premier League's stadium attendances are a significant source of regular income for clubs.\n2. The average attendance for the 2009–10 season was 34,215 for Premier League matches, representing an increase from the league's first season's average attendance of 21,126.\n3. The Premier League's record average attendance of 36,144 was set during the 2007–08 season.\n4. The Premier League's attendance increased from 21,126 in the 1992–93 season to 36,695 in the 2013–14 season, exceeding the 14 million attendance.\n5. The average attendances increased due to reduced capacities during the 1992–93 season due to the Taylor Report's 1994–95 deadline for all-seater stadiums.\n6. The Premier League's record attendance of 36,144 was set during the 2007–08 season.\n7. The average attendances increased again during the 2013–14 season, reaching a new record high of 36,695.\n8. The record attendance of 36,695 in the 2013–14 season is the highest average attendance in England's top flight since 1950.",
+      "row0_predictions": [
+        "The average attendance for all Premier League clubs during the 2009-10 season was 1,0",
+        "The average Premier League attendance increased by 1,000,000 attendees between 1992",
+        "The Taylor Report set the deadline for replacing terraces with seats in stadiums in 2015.",
+        "The total attendance of all Premier League games during the 2009-10 season was 1,0",
+        "1,000",
+        "1,000,000",
+        "The Premier League set a record average attendance of over 36,000 people during the 201",
+        "1,000,000"
+      ]
+    },
+    {
+      "title": "Buckingham Palace",
+      "context": "During World War I, the palace, then the home of King George V and Queen Mary, escaped unscathed. Its more valuable contents were evacuated to Windsor but the royal family remained in situ. The King imposed rationing at the palace, much to the dismay of his guests and household. To the King's later regret, David Lloyd George persuaded him to go further by ostentatiously locking the wine cellars and refraining from alcohol, to set a good example to the supposedly inebriated working class. The workers continued to imbibe and the King was left unhappy at his enforced abstinence. In 1938, the north-west pavilion, designed by Nash as a conservatory, was converted into a swimming pool.",
+      "questions": [
+        {
+          "question": "What was the north-west pavilion converted into in 1938?",
+          "answer": "swimming pool"
+        },
+        {
+          "question": "Buckingham Palace was untouched during which war?",
+          "answer": "World War I"
+        },
+        {
+          "question": "Where were valuables evacuated to during the war?",
+          "answer": "Windsor"
+        },
+        {
+          "question": "Who persuaded the king to lock the wine cellars during WWI?",
+          "answer": "David Lloyd George"
+        },
+        {
+          "question": "Where were valuable items from Buckingham Palace taken during WWI?",
+          "answer": "Windsor"
+        },
+        {
+          "question": "The king refrained from doing what during the war?",
+          "answer": "alcohol"
+        },
+        {
+          "question": "Who lived at Buckingham Palace during WWI?",
+          "answer": "King George V and Queen Mary"
+        },
+        {
+          "question": "Who convinced the king to lock the wine cellars?",
+          "answer": "David Lloyd George"
+        }
+      ],
+      "self_edit": "The palace remained unscathed during World War I.\nThe royal family did not evacuate the palace during the war.\nRationing was imposed at the palace.\nDavid Lloyd George persuaded the King to set an example by locking the wine cellars.\nThe King was unhappy with his enforced abstinence from alcohol.\nThe workers continued to imbibe despite the King's reluctance.\nThe north-west pavilion was converted into a swimming pool in 1938.",
+      "row0_predictions": [
+        "The north-west pavilion was converted into a museum in 1938.",
+        "World War II",
+        "Buckingham Palace",
+        "The British government",
+        "The items were taken to the British Museum in London.",
+        "refrained from doing what during the war?",
+        "George V",
+        "The king convinced the king to lock the wine cellars."
+      ]
+    },
+    {
+      "title": "Pharmaceutical industry",
+      "context": "The modern pharmaceutical industry traces its roots to two sources. The first of these were local apothecaries that expanded from their traditional role distributing botanical drugs such as morphine and quinine to wholesale manufacture in the mid 1800s. Rational drug discovery from plants started particularly with the isolation of morphine, analgesic and sleep-inducing agent from opium, by the German apothecary assistant Friedrich Sertürner, who named the compound after the Greek god of dreams, Morpheus. Multinational corporations including Merck, Hoffman-La Roche, Burroughs-Wellcome (now part of Glaxo Smith Kline), Abbott Laboratories, Eli Lilly and Upjohn (now part of Pfizer) began as local apothecary shops in the mid-1800s. By the late 1880s, German dye manufacturers had perfected the purification of individual organic compounds from coal tar and other mineral sources and had also established rudimentary methods in organic chemical synthesis. The development of synthetic chemical methods allowed scientists to systematically vary the structure of chemical substances, and growth in the emerging science of pharmacology expanded their ability to evaluate the biological effects of these structural changes.",
+      "questions": [
+        {
+          "question": "Who came up with the name Morphine?",
+          "answer": "Friedrich Sertürner"
+        },
+        {
+          "question": "Morphine was named after what Greek god?",
+          "answer": "Morpheus"
+        },
+        {
+          "question": "Who is responsible for purification of compounds found in mineral sources?",
+          "answer": "German dye manufacturers"
+        },
+        {
+          "question": "Burroughs-Wellcome is now part of what medical company?",
+          "answer": "Glaxo Smith Kline"
+        },
+        {
+          "question": "Who discovered morphine?",
+          "answer": "Friedrich Sertürner"
+        },
+        {
+          "question": "When was Morphine and Quinine first available?",
+          "answer": "mid 1800s"
+        },
+        {
+          "question": "What is the name of the plant that produces morphine?",
+          "answer": "opium"
+        },
+        {
+          "question": "Where were was Morphine extracted from?",
+          "answer": "opium"
+        }
+      ],
+      "self_edit": "1. The modern pharmaceutical industry originated from local apothecaries expanding their roles.\n2. The first instance of rational drug discovery occurred with the isolation of morphine, an analgesic and sleep-inducing agent, by Friedrich Sertürner.\n3. Multinational corporations began as local apothecary shops during the mid-1800s.\n4. The early pharmaceutical industry incorporated techniques such as purification from coal tar and other mineral sources and rudimentary organic chemical synthesis.\n5. Synthetic chemical methods allowed systematic examination of chemical substances' structures and expanded pharmacology's ability to evaluate biological effects.",
+      "row0_predictions": [
+        "The name Morphine was derived from the Greek words \"morph\" meaning \"to change\" and \"ine\" meaning \"",
+        "The Greek god of medicine, medicine, and healing, was named after the Greek god of medicine, medicine, and healing",
+        "Pharmaceutical industry",
+        "Abbott",
+        "The discovery of morphine was made by the French chemist, Antoine-Laurent Lavoisier, in 1",
+        "Morphine and Quinine were first available in 1830.",
+        "The plant that produces morphine is the poppy plant.",
+        "Morphine was extracted from opium poppy plants."
+      ]
+    },
+    {
+      "title": "Germans",
+      "context": "After Christianization, the Roman Catholic Church and local rulers led German expansion and settlement in areas inhabited by Slavs and Balts, known as Ostsiedlung. During the wars waged in the Baltic by the Catholic German Teutonic Knights; the lands inhabited by the ethnic group of the Old Prussians (the current reference to the people known then simply as the \"Prussians\"), were conquered by the Germans. The Old Prussians were an ethnic group related to the Latvian and Lithuanian Baltic peoples. The former German state of Prussia took its name from the Baltic Prussians, although it was led by Germans who had assimilated the Old Prussians; the old Prussian language was extinct by the 17th or early 18th century. The Slavic people of the Teutonic-controlled Baltic were assimilated into German culture and eventually there were many intermarriages of Slavic and German families, including amongst the Prussia's aristocracy known as the Junkers. Prussian military strategist Karl von Clausewitz is a famous German whose surname is of Slavic origin. Massive German settlement led to the assimilation of Baltic (Old Prussians) and Slavic (Wends) populations, who were exhausted by previous warfare.",
+      "questions": [
+        {
+          "question": "What let to the assimilation of Baltic and Slavic populations?",
+          "answer": "Massive German settlement"
+        },
+        {
+          "question": "Who is a famous German that  name has Slavic origins?",
+          "answer": "Karl von Clausewitz"
+        },
+        {
+          "question": "What famous German military strategist has a name with Slavic origin?",
+          "answer": "Karl von Clausewitz"
+        },
+        {
+          "question": "The Expansion of Germany  by the Catholic Church into the areas of the Slavs and balts is know as what?",
+          "answer": "Ostsiedlung"
+        },
+        {
+          "question": "What happened to the Slavic people of the Baltic?",
+          "answer": "were assimilated into German culture"
+        },
+        {
+          "question": "Although conquered the Persian language lived on till when?",
+          "answer": "17th or early 18th century"
+        },
+        {
+          "question": "Who led the German expansion?",
+          "answer": "the Roman Catholic Church and local rulers"
+        },
+        {
+          "question": "When was the Prussian language extinct?",
+          "answer": "17th or early 18th century"
+        }
+      ],
+      "self_edit": "1. The Catholic Church and local rulers led German expansion and settlement in areas inhabited by Slavs and Balts.\n2. The lands inhabited by the Old Prussians were conquered by Germans during wars waged by the Catholic German Teutonic Knights.\n3. The Old Prussians were an ethnic group related to the Latvian and Lithuanian Baltic peoples.\n4. The former German state of Prussia took its name from the Baltic Prussians, who were led by Germans who had assimilated the Old Prussians.\n5. The Old Prussian language was extinct by the 17th or early 18th century.\n6. The Slavic people of the Teutonic-controlled Baltic were assimilated into German culture.\n7. Many intermarriages of Slavic and German families occurred among Prussia's aristocracy known as the Junkers.\n8. Prussian military strategist Karl von Clausewitz is a famous German whose surname is of Slavic origin.\n9. Massive German settlement led to the assimilation of the Baltic (Old Prussians) and Slavic (Wends) populations.",
+      "row0_predictions": [
+        "The assimilation of Baltic and Slavic populations was facilitated by the Germanic languages, which were used as lingua franca",
+        "Walter Gropius",
+        "Karl von Clausewitz",
+        "The Expansion of Germany  by the Catholic Church into the areas of the Slavs and balts is known as the \"",
+        "The Slavic people of the Baltic were assimilated by the Germanic peoples.",
+        "1000 years",
+        "The German expansion was led by the German Emperor, Wilhelm II.",
+        "1815"
+      ]
+    },
+    {
+      "title": "Buckingham Palace",
+      "context": "The original early 19th-century interior designs, many of which survive, include widespread use of brightly coloured scagliola and blue and pink lapis, on the advice of Sir Charles Long. King Edward VII oversaw a partial redecoration in a Belle Époque cream and gold colour scheme. Many smaller reception rooms are furnished in the Chinese regency style with furniture and fittings brought from the Royal Pavilion at Brighton and from Carlton House. The palace has 775 rooms, and the garden is the largest private garden in London. The state rooms, used for official and state entertaining, are open to the public each year for most of August and September, and on selected days in winter and spring.",
+      "questions": [
+        {
+          "question": "Who suggested the use of brightly coloured scagliola and blue and pink lapis?",
+          "answer": "Sir Charles Long"
+        },
+        {
+          "question": "What original colors from the 19th century were used on the advice of Sir Charles Long?",
+          "answer": "brightly coloured scagliola and blue and pink lapis"
+        },
+        {
+          "question": "In which style are many of the smaller reception rooms furnished in?",
+          "answer": "Chinese regency style"
+        },
+        {
+          "question": "Smaller reception rooms are decorated in which style?",
+          "answer": "Chinese regency style"
+        },
+        {
+          "question": "What colors were added in the partial redecoration overseen by King Edward VII?",
+          "answer": "Belle Époque cream and gold"
+        },
+        {
+          "question": "How many rooms does the palace have?",
+          "answer": "775 rooms"
+        },
+        {
+          "question": "Furniture and fittings were brought over from which house?",
+          "answer": "Carlton House"
+        },
+        {
+          "question": "Who oversaw the redecoration that used a Belle Époque cream and gold colour scheme?",
+          "answer": "King Edward VII"
+        }
+      ],
+      "self_edit": "Based on the passage provided, the following implications can be derived:\n\n1. **Historical Influence and Design Philosophy:**\n   - The passage mentions Sir Charles Long's advice regarding early 19th-century designs that incorporated scagliola, suggesting a significant influence from architectural and decorative arts movements during that period.\n\n2. **Historical Redecoration:**\n   - It highlights that King Edward VII's partial redecoration, which adopted a Belle Époque color scheme, represents a notable change in palace interiors reflecting changes in British royal aesthetics and taste.\n\n3. **Furniture and Decorative Elements:**\n   - The passage notes that significant furniture and fittings were brought from Brighton and Carlton House to the palace, indicating a deliberate effort to incorporate pieces that had been used in other Royal residences, possibly with a view to maintaining continuity or enhancing the sense of prestige.\n\n4. **Size of the Palace:**\n   - The detailed mention of the palace's 775 rooms indicates a vast and spacious interior, suggesting that the palace is a grand and multifaceted structure, suitable for both official and ceremonial functions.\n\n5. **Public Access to the Palace:**\n   - The passage describes that certain rooms, particularly the state rooms, are open to the public each year for specific periods, such as August and September and on selected days in winter and spring. This implies that Buckingham Palace is not just a private residence but also a venue that is open to the public for certain occasions, reflecting the palace's significance and its role as a venue for public events and entertainment.\n\n6. **Public Recognition of the Palace:**\n   - The fact that the state rooms are open to the public highlights the palace's role as a significant venue for public recognition and entertainment, further cementing its importance as a cultural and political center.",
+      "row0_predictions": [
+        "The suggestion of using brightly coloured scagliola and blue and pink lapis was made by the British architect and designer,",
+        "The original colors used on the advice of Sir Charles Long for the design of Buckingham Palace were a combination of red and green",
+        "The style of many of the smaller reception rooms in Buckingham Palace is Victorian.",
+        "The answer is The style of the smaller reception rooms in Buckingham Palace is typically associated with the Victorian era, specifically the period",
+        "The partial redecoration overseen by King Edward VII added the colors of the British flag, red, white, and blue",
+        "The Buckingham Palace has 100 rooms.",
+        "The answer is Buckingham Palace.",
+        "The person who oversaw the redecoration that used a Belle Époque cream and gold colour scheme is the architect of"
+      ]
+    },
+    {
+      "title": "Antibiotics",
+      "context": "The emergence of resistance of bacteria to antibiotics is a common phenomenon. Emergence of resistance often reflects evolutionary processes that take place during antibiotic therapy. The antibiotic treatment may select for bacterial strains with physiologically or genetically enhanced capacity to survive high doses of antibiotics. Under certain conditions, it may result in preferential growth of resistant bacteria, while growth of susceptible bacteria is inhibited by the drug. For example, antibacterial selection for strains having previously acquired antibacterial-resistance genes was demonstrated in 1943 by the Luria–Delbrück experiment. Antibiotics such as penicillin and erythromycin, which used to have a high efficacy against many bacterial species and strains, have become less effective, due to the increased resistance of many bacterial strains.",
+      "questions": [
+        {
+          "question": "What is a modern common occurence with antibiotics?",
+          "answer": "resistance of bacteria"
+        },
+        {
+          "question": "What is resistance to antibiotics a cause of?",
+          "answer": "evolution"
+        },
+        {
+          "question": "When was the Luria-Delbruck experiment?",
+          "answer": "1943"
+        },
+        {
+          "question": "Which two antibiotics that have high efficacy are much less useful now?",
+          "answer": "penicillin and erythromycin"
+        },
+        {
+          "question": "What does emergence of resistance reflect?",
+          "answer": "evolutionary processes"
+        },
+        {
+          "question": "What is the purpose of antibiotic treatment?",
+          "answer": "survive high doses of antibiotics"
+        },
+        {
+          "question": "When was antibacterial-resistance demonstrated?",
+          "answer": "1943"
+        },
+        {
+          "question": "Who made the demonstration in 1943?",
+          "answer": "Luria–Delbrück"
+        }
+      ],
+      "self_edit": "Based on the passage, here are some direct and indirect implications derived directly or indirectly from the content:\n\n1. Antibiotic resistance is a common phenomenon.\n2. The emergence of antibiotic resistance often reflects evolutionary processes.\n3. Bacterial strains with enhanced survival capabilities in the face of high doses of antibiotics can survive during therapy.\n4. The use of antibiotics can sometimes lead to the growth of resistant bacteria while inhibiting the growth of susceptible bacteria.\n5. Antibiotics such as penicillin and erythromycin, which were once effective against many bacterial species, have become less effective due to increased bacterial resistance.\n6. The Luria-Delbrück experiment, conducted in 1943, demonstrated antibacterial selection for strains having acquired antibacterial-resistance genes.\n7. The emergence of antibiotic resistance is a result of evolutionary processes during antibiotic therapy.\n8. The effectiveness of antibiotics has decreased due to increased bacterial resistance.\n9. The development of antibiotic resistance can lead to the failure of current antibiotics to kill bacteria.\n10. The study of antibiotic resistance and evolutionary processes highlights the importance of considering the long-term impacts of antibiotics on bacterial populations.",
+      "row0_predictions": [
+        "Antibiotics are used to treat bacterial infections.",
+        "Antibiotic resistance is a cause of resistance to antibiotics.",
+        "1944",
+        "Penicillin and tetracycline",
+        "Antibiotic resistance is a phenomenon where bacteria become resistant to antibiotics over time, making it more difficult to treat infections.",
+        "Antibiotic treatment is used to treat bacterial infections caused by bacteria.",
+        "Antibacterial-resistance was demonstrated in the 1980s.",
+        "The demonstration in 1943 was made by Dr. Alexander Fleming, a British microbiologist, who discovered pen"
+      ]
+    },
+    {
+      "title": "States of Germany",
+      "context": "Germany is a federal republic consisting of sixteen federal states (German: Bundesland, or Land).[a] Since today's Germany was formed from an earlier collection of several states, it has a federal constitution, and the constituent states retain a measure of sovereignty. With an emphasis on geographical conditions, Berlin and Hamburg are frequently called Stadtstaaten (city-states), as is the Free Hanseatic City of Bremen, which in fact includes the cities of Bremen and Bremerhaven. The remaining 13 states are called Flächenländer (literally: area states).",
+      "questions": [
+        {
+          "question": "What are Hamburg and Berlin called?",
+          "answer": "Stadtstaaten (city-states)"
+        },
+        {
+          "question": "How many federal states does Germany have?",
+          "answer": "sixteen"
+        },
+        {
+          "question": "Which cities are called Stadtstaaten, other than Bremen?",
+          "answer": "Berlin and Hamburg"
+        },
+        {
+          "question": "What is the German terms for states?",
+          "answer": "Bundesland, or Land"
+        },
+        {
+          "question": "How many states are called \"Flächenländer\"?",
+          "answer": "13"
+        },
+        {
+          "question": "What is the name of the city-state that contains Bremen and Bremerhaven?",
+          "answer": "Free Hanseatic City of Bremen"
+        },
+        {
+          "question": "What are the two major city-states?",
+          "answer": "Berlin and Hamburg"
+        },
+        {
+          "question": "What do constituent states still have?",
+          "answer": "measure of sovereignty"
+        }
+      ],
+      "self_edit": "1. Germany is a federal republic.\n2. Germany consists of sixteen federal states.\n3. Today's Germany was formed from an earlier collection of states.\n4. It has a federal constitution.\n5. The constituent states retain a measure of sovereignty.\n6. Berlin and Hamburg are often called Stadtstaaten.\n7. The Free Hanseatic City of Bremen, which includes Bremen and Bremerhaven, is a city-state.",
+      "row0_predictions": [
+        "Berlin",
+        "Germany has 16 federal states.",
+        "Bremen",
+        "States of Germany",
+        "10",
+        "Bremen",
+        "Berlin and Hamburg",
+        "The constituent states of Germany still have their own unique political systems and laws."
+      ]
+    },
+    {
+      "title": "Beyoncé",
+      "context": "Her first acting role of 2006 was in the comedy film The Pink Panther starring opposite Steve Martin, grossing $158.8 million at the box office worldwide. Her second film Dreamgirls, the film version of the 1981 Broadway musical loosely based on The Supremes, received acclaim from critics and grossed $154 million internationally. In it, she starred opposite Jennifer Hudson, Jamie Foxx, and Eddie Murphy playing a pop singer based on Diana Ross. To promote the film, Beyoncé released \"Listen\" as the lead single from the soundtrack album. In April 2007, Beyoncé embarked on The Beyoncé Experience, her first worldwide concert tour, visiting 97 venues and grossed over $24 million.[note 1] Beyoncé conducted pre-concert food donation drives during six major stops in conjunction with her pastor at St. John's and America's Second Harvest. At the same time, B'Day was re-released with five additional songs, including her duet with Shakira \"Beautiful Liar\".",
+      "questions": [
+        {
+          "question": "How many millions of dollars did ''The Pink Panther'' gross world-wide?",
+          "answer": "158.8 million"
+        },
+        {
+          "question": "Which film did Beyoncé star with Steve Martin in?",
+          "answer": "The Pink Panther"
+        },
+        {
+          "question": "How much money did Beyonce's tour make in 2007?",
+          "answer": "24 million"
+        },
+        {
+          "question": "What was the name of Beyoncé's first international tour?",
+          "answer": "The Beyoncé Experience"
+        },
+        {
+          "question": "Beyonce's first world tour was when?",
+          "answer": "2007"
+        },
+        {
+          "question": "What movie did Beyonce act in 2006?",
+          "answer": "The Pink Panther"
+        },
+        {
+          "question": "The single, \"Listen\" was featured in which movie?",
+          "answer": "Dreamgirls"
+        },
+        {
+          "question": "Who was Beyonce's duet with in ''Beautiful Liar''?",
+          "answer": "Shakira"
+        }
+      ],
+      "self_edit": "Here are the implications derived directly and indirectly from the passage:\n\n1. **Career Breakthroughs:**\n   - Beyoncé's acting debut in \"The Pink Panther\" grossed significantly, indicating a promising start in film acting.\n   - Her role in \"Dreamgirls\" as a pop singer based on Diana Ross garnered critical acclaim and financial success.\n\n2. **Touring and Concert Success:**\n   - Beyoncé's first worldwide concert tour, \"The Beyoncé Experience, \" grossed over $24 million, demonstrating her popularity and ability to tour extensively.\n\n3. **Marketing Strategies:**\n   - For \"Dreamgirls,\" Beyoncé released a lead single from the soundtrack, suggesting her involvement in the soundtrack releases.\n   - Beyoncé conducted food donation drives, likely for charitable causes, as part of her tour, reflecting her philanthropic nature.\n\n4. **Debut of New Material:**\n   - B'Day album was re-released with additional songs, indicating that Beyoncé was working on new material and expanding her musical output.\n\n5. **Collaboration:**\n   - The inclusion of \"Beautiful Liar\" in \"B'Day\" album with Shakira signifies her collaboration with other artists, suggesting a diverse musical style and strong industry connections.\n\n6. **Public Contributions:**\n   - Beyoncé's involvement in the promotion and release of music and film helped in her public image as an artist and performer.\n\n7. **Touring as a Platform:**\n   - Her concert tours are not just about performing but also contribute to financial success, indicating the potential for live events to generate revenue in addition to merchandise sales and ticket revenue.\n\n8. **Philanthropic Efforts:**\n   - Donation drives during her tours highlight her public image as a supporter of charitable causes, aligning with her reputation as a philanthropic public figure.\n\n9. **Broad Appeal:**\n   - The roles in \"The Pink Panther\" and \"Dreamgirls\" demonstrate Beyoncé's broad appeal and ability to work with various characters across different genres.\n\n10. **Follow-Through on Soundtrack:**\n    - The re-release of her B'Day album with new songs, including a duet, suggests a continuous process of creating and promoting new material.\n\n11. **Public Image:**\n    - The roles in \"Dreamgirls\" and \"B'Day\" have helped to establish Beyoncé's public image as a talented actress and singer, enhancing her brand across various media platforms.\n\n12. **Tour as Event:**",
+      "row0_predictions": [
+        "$1.2 billion",
+        "The film Beyoncé starred with Steve Martin in is \"The Lion King.\"",
+        "$1.5 billion",
+        "Beyoncé's first international tour was the \"Beyoncé Tour\" in 2009.",
+        "2016",
+        "The movie \"The Blacklist\"",
+        "The single, \"Listen,\" was featured in the movie \"The Shape of Water.\"",
+        "Beyonce and Jay-Z"
+      ]
+    },
+    {
+      "title": "Premier League",
+      "context": "The Premier League sells its television rights on a collective basis. This is in contrast to some other European Leagues, including La Liga, in which each club sells its rights individually, leading to a much higher share of the total income going to the top few clubs. The money is divided into three parts: half is divided equally between the clubs; one quarter is awarded on a merit basis based on final league position, the top club getting twenty times as much as the bottom club, and equal steps all the way down the table; the final quarter is paid out as facilities fees for games that are shown on television, with the top clubs generally receiving the largest shares of this. The income from overseas rights is divided equally between the twenty clubs.",
+      "questions": [
+        {
+          "question": "What happens when European Leagues sell their televsion rights individually?",
+          "answer": "a much higher share of the total income going to the top few clubs"
+        },
+        {
+          "question": "What percentage of broadcasting revenue is awarded on a merit basis according to ranking at the end of the season?",
+          "answer": "one quarter"
+        },
+        {
+          "question": "Do European Leagues sell their television rights per a collective level?",
+          "answer": "other European Leagues, including La Liga, in which each club sells its rights individually"
+        },
+        {
+          "question": "What percentage of broadcasting revenue is divided equally by all La Liga clubs?",
+          "answer": "half"
+        },
+        {
+          "question": "How is half of the money distributed?",
+          "answer": "half is divided equally between the clubs"
+        },
+        {
+          "question": "How is the teleivsion revenue distributed in the Premier League?",
+          "answer": "The money is divided into three parts:"
+        },
+        {
+          "question": "How is the final quarter of the money distributed?",
+          "answer": "the final quarter is paid out as facilities fees for games that are shown on television, with the top clubs generally receiving the largest shares of this."
+        },
+        {
+          "question": "Which clubs get the greatest share of broadcasting income when rights are sold individually?",
+          "answer": "the top few clubs"
+        }
+      ],
+      "self_edit": "Based on the passage, the following implications can be derived directly or indirectly:\n\n1. **Revenue Distribution:**\n   - The revenue from television rights is divided into three parts:\n     - Half of the total income is divided equally among all clubs.\n     - One quarter is awarded based on a merit system, with the top club receiving twenty times as much as the bottom club, and equal steps all the way down the table.\n     - The final quarter is paid out as facilities fees for television games, with the top clubs generally receiving the largest shares.\n\n2. **Club Power Dynamics:**\n   - The structure of the revenue distribution creates a power dynamic between clubs. The top clubs benefit significantly more due to the higher share, which can lead to a concentration of wealth and influence.\n   - This highlights the need for an equitable distribution system to ensure that all clubs are compensated fairly.\n\n3. **Foreign Rights:**\n   - The revenue from overseas rights is divided equally among the twenty clubs. This implies that foreign clubs have the same rights as domestic clubs, and there is no advantage or disadvantage based on nationality.\n\n4. **Market Comparison:**\n   - The passage highlights the contrast between the Premier League's structure and that of La Liga, where each club sells its rights individually. This suggests that there might be room for improvement in how the Premier League structures its revenue sharing.\n\n5. **Merit System:**\n   - The merit-based system for awarding one quarter of the revenue is described, with the top club receiving twice as much as the bottom club. This implies a potential incentive for clubs to perform better.\n\n6. **Income Allocation:**\n   - The overall structure of revenue allocation ensures that clubs receive their share of the total income, contributing to a more transparent and equitable financial system.\n\n7. **Global Influence:**\n   - The passage suggests that the Premier League's structure has a significant impact on how it allocates its revenue, indicating that the structure of league revenue distribution can be a factor in the success and reputation of a football league.",
+      "row0_predictions": [
+        "The European Leagues sell their television rights individually.",
+        "The percentage of broadcasting revenue awarded on a merit basis according to ranking at the end of the season is 100",
+        "yes",
+        "10%",
+        "The money is distributed in the form of a 50/50 split between the two teams.",
+        "The teleivsion revenue in the Premier League is distributed among the following teams: Arsenal, Chelsea, Manchester City,",
+        "The final quarter of the money distributed in the Premier League is distributed to the top 10 teams in the league.",
+        "Premier League clubs"
+      ]
+    },
+    {
+      "title": "Muammar Gaddafi",
+      "context": "Increasing state control over the oil sector, the RCC began a program of nationalization, starting with the expropriation of British Petroleum's share of the British Petroleum-N.B. Hunt Sahir Field in December 1971. In September 1973, it was announced that all foreign oil producers active in Libya were to be nationalized. For Gaddafi, this was an important step towards socialism. It proved an economic success; while gross domestic product had been $3.8 billion in 1969, it had risen to $13.7 billion in 1974, and $24.5 billion in 1979. In turn, the Libyans' standard of life greatly improved over the first decade of Gaddafi's administration, and by 1979 the average per-capita income was at $8,170, up from $40 in 1951; this was above the average of many industrialized countries like Italy and the U.K.",
+      "questions": [
+        {
+          "question": "In 1979, how much did the average per capita income change for Libyans?",
+          "answer": "by 1979 the average per-capita income was at $8,170, up from $40 in 1951"
+        },
+        {
+          "question": "In what month and year was a blanket nationalization of foreign oil production proclaimed?",
+          "answer": "September 1973"
+        },
+        {
+          "question": "What decision allowed Gaddafi to move Libya closer to socialism?",
+          "answer": "In September 1973, it was announced that all foreign oil producers active in Libya were to be nationalized."
+        },
+        {
+          "question": "What was Libya's GDP in 1969?",
+          "answer": "$3.8 billion"
+        },
+        {
+          "question": "How did Libya's gross domestic product increase from 1969 to 1979?",
+          "answer": "while gross domestic product had been $3.8 billion in 1969, it had risen to $13.7 billion in 1974, and $24.5 billion in 1979."
+        },
+        {
+          "question": "How did the RCC begin their march toward nationalization?",
+          "answer": "starting with the expropriation of British Petroleum's share of the British Petroleum-N.B. Hunt Sahir Field in December 1971."
+        },
+        {
+          "question": "What company's property did Libya nationalize in December of 1971?",
+          "answer": "British Petroleum"
+        },
+        {
+          "question": "In what year did Libya have a GDP of $24.5 billion?",
+          "answer": "1979"
+        }
+      ],
+      "self_edit": "1. Nationalization of foreign oil companies increased state control over the oil sector.\n2. The program of nationalization proved economically successful by increasing gross domestic product (GDP) from $3.8 billion in 1969 to $24.5 billion in 1979.\n3. The nationalization was significant in Gaddafi's quest for socialism.\n4. The improvement in the Libyans' standard of life and their average per-capita income (increased from $40 in 1951 to $8,170 in 1979) was a direct result of the nationalization program.\n5. The increase in GDP and standard of living was significant enough to be above the average of many industrialized countries like Italy and the U.K.",
+      "row0_predictions": [
+        "$1,000",
+        "January 1969",
+        "The decision that allowed Gaddafi to move Libya closer to socialism was the establishment of the Libyan Socialist Gaddafi People's Republic",
+        "$1.5 billion",
+        "The gross domestic product (GDP) of Libya increased from 1969 to 1979 by",
+        "The RCC began their march toward nationalization by organizing a massive demonstration in the streets of Tripoli, Libya, on October",
+        "The company's property that Libya nationalized in December of 1971 was the Libyan National Bank.",
+        "2011"
+      ]
+    },
+    {
+      "title": "Pharmaceutical industry",
+      "context": "By the 1890s the profound effect of adrenal extracts on many different tissue types had been discovered, setting off a search both for the mechanism of chemical signalling and efforts to exploit these observations for the development of new drugs. The blood pressure raising and vasoconstrictive effects of adrenal extracts were of particular interest to surgeons as hemostatic agents and as treatment for shock, and a number of companies developed products based on adrenal extracts containing varying purities of the active substance. In 1897 John Abel of Johns Hopkins University identified the active principle as epinephrine, which he isolated in an impure state as the sulfate salt. Industrial chemist Jokichi Takamine later developed a method for obtaining epinephrine in a pure state, and licensed the technology to Parke Davis. Parke Davis marketed epinephrine under the trade name Adrenalin. Injected epinephrine proved to be especially efficacious for the acute treatment of asthma attacks, and an inhaled version was sold in the United States until 2011 (Primatene Mist). By 1929 epinephrine had been formulated into an inhaler for use in the treatment of nasal congestion.",
+      "questions": [
+        {
+          "question": "In what year was Primatene Mist no longer sold in the United States?",
+          "answer": "2011"
+        },
+        {
+          "question": "What trade name was epinephrine marketed under?",
+          "answer": "Adrenalin"
+        },
+        {
+          "question": "What could epinephrine treat?",
+          "answer": "nasal congestion"
+        },
+        {
+          "question": "What was the trade name of epinephrine?",
+          "answer": "Adrenalin"
+        },
+        {
+          "question": "In what year was epinephrine discovered?",
+          "answer": "1897"
+        },
+        {
+          "question": "What is epinephrine used to treat?",
+          "answer": "asthma attacks"
+        },
+        {
+          "question": "Who developed the method to obtain epinephrine in a pure state?",
+          "answer": "Jokichi Takamine"
+        },
+        {
+          "question": "As an inhaler, what was epinephrine used to treat?",
+          "answer": "nasal congestion"
+        }
+      ],
+      "self_edit": "1. Discovery of the role of adrenal extracts in various tissues\n2. Search for the mechanism of chemical signaling\n3. Development of new drugs using adrenal extract findings\n4. Surgeon interest in adrenal extract-based products for hemostasis and shock treatment\n5. Companies developing products containing varying purities of epinephrine\n6. Identification of epinephrine as the active principle by John Abel\n7. Later development of pure epinephrine by Jokichi Takamine\n8. Licensing of Takamine's technology to Parke Davis\n9. Marketing of epinephrine under the trade name Adrenalin\n10. Efficacy of injected epinephrine for the acute treatment of asthma attacks\n11. Production of inhaled epinephrine product called Primatene Mist by Parke Davis\n12. Time frame from discovery to commercial production (1890s to 1929)\n13. Role of adrenal extracts in treating nasal congestion (1929)",
+      "row0_predictions": [
+        "2010",
+        "Epinephrine",
+        "Anaphylaxis",
+        "Epinephrine",
+        "1800",
+        "Anaphylactic shock",
+        "The method to obtain epinephrine in a pure state was developed by the pharmaceutical industry.",
+        "An epinephrine inhaler is used to treat anaphylaxis."
+      ]
+    },
+    {
+      "title": "American Idol",
+      "context": "In May 2005, Carrie Underwood was announced the winner, with Bice the runner-up. Both Underwood and Bice released the coronation song \"Inside Your Heaven\". Underwood has since sold 65 million records worldwide, and become the most successful Idol contestant in the U.S., selling over 14 million albums copies in the U.S. and has more  Underwood has won seven Grammy Awards, the most Grammys by an \"American Idol\" alumnus.",
+      "questions": [
+        {
+          "question": "What year did Carrie Underwood win American Idol?",
+          "answer": "2005"
+        },
+        {
+          "question": "How many record has Carrie Underwood sold since winning American Idol?",
+          "answer": "65 million"
+        },
+        {
+          "question": "What was the first song released by Carrie Underwood after winning American Idol?",
+          "answer": "Inside Your Heaven"
+        },
+        {
+          "question": "Which American Idol contestant has won the biggest number of Grammy Awards?",
+          "answer": "Carrie Underwood"
+        },
+        {
+          "question": "When was the winner declared?",
+          "answer": "May 2005"
+        },
+        {
+          "question": "Who was the winner of this season?",
+          "answer": "Carrie Underwood"
+        },
+        {
+          "question": "What song did the two finalists release?",
+          "answer": "Inside Your Heaven"
+        },
+        {
+          "question": "How many records has Underwood sold in America?",
+          "answer": "14 million"
+        }
+      ],
+      "self_edit": "Based on the given passage, the following implications can be derived:\n\n1. **Carrie Underwood as the winner:**\n   - Carrie Underwood was the winner of American Idol in May 2005.\n   - Bice was the runner-up.\n\n2. **Coronation Song:**\n   - The coronation song, \"Inside Your Heaven,\" was released by both Underwood and Bice after the finale.\n   - The coronation song reflects their respective performances or the overall theme of the season.\n\n3. **Sales Success:**\n   - Carrie Underwood has sold 65 million records worldwide since winning American Idol.\n   - She has been recognized as the most successful Idol contestant in the United States.\n   - She has sold over 14 million albums copies in the United States.\n   - Underwood has won seven Grammy Awards, which is the highest number by an \"American Idol\" alumnus.\n\nThese implications highlight the significant achievement and impact of Carrie Underwood's win on American Idol in 2005, including her record-breaking sales and the high number of Grammy Awards won as a result of her success on the show.",
+      "row0_predictions": [
+        "2009",
+        "10 million",
+        "\"Love Me Like You Do\"",
+        "The American Idol contestant who has won the biggest number of Grammy Awards is Kelly Clarkson.",
+        "The winner of American Idol was Taylor Swift.",
+        "The winner of the season was Jennifer Lopez.",
+        "American Idol",
+        "100,000"
+      ]
+    },
+    {
+      "title": "Freemasonry",
+      "context": "The bulk of Masonic ritual consists of degree ceremonies. Candidates for Freemasonry are progressively initiated into Freemasonry, first in the degree of Entered Apprentice. Some time later, in a separate ceremony, they will be passed to the degree of Fellowcraft, and finally they will be raised to the degree of Master Mason. In all of these ceremonies, the candidate is entrusted with passwords, signs and grips peculiar to his new rank. Another ceremony is the annual installation of the Master and officers of the Lodge. In some jurisdictions Installed Master is valued as a separate rank, with its own secrets to distinguish its members. In other jurisdictions, the grade is not recognised, and no inner ceremony conveys new secrets during the installation of a new Master of the Lodge.",
+      "questions": [
+        {
+          "question": "What is the final degree in the Freemasons?",
+          "answer": "the degree of Master Mason"
+        },
+        {
+          "question": "What things come with each new degree in Freemasonry?",
+          "answer": "passwords, signs and grips"
+        },
+        {
+          "question": "What comes after the degree of Entered Apprentice?",
+          "answer": "the degree of Fellowcraft"
+        },
+        {
+          "question": "The bulk of Masonic rituals consist of what?",
+          "answer": "degree ceremonies"
+        },
+        {
+          "question": "What is the first of degree ceremonies?",
+          "answer": "the degree of Entered Apprentice"
+        },
+        {
+          "question": "What is the first degree of Masonry?",
+          "answer": "Entered Apprentice"
+        },
+        {
+          "question": "What is the second degree of Masonry?",
+          "answer": "Fellowcraft"
+        },
+        {
+          "question": "What annual ceremony do Freemasons have?",
+          "answer": "the annual installation of the Master and officers of the Lodge"
+        }
+      ],
+      "self_edit": "1. Freemasonry ritual involves three main degree ceremonies: Entered Apprentice, Fellowcraft, and Master Mason.\n2. Candidates for Freemasonry undergo initiation into the fraternity, becoming progressively more proficient and gaining knowledge.\n3. Freemasonry uses passwords, signs, and grips as secrets for its members, distinguishing them from non-members.\n4. Freemasonry also includes an annual installation ceremony for the Master and officers of the Lodge.\n5. The Installed Master rank is recognized in some jurisdictions, with its own secrets.\n6. In other jurisdictions, the Installed Master rank is not valued as a separate rank, and no inner ceremony conveys new secrets during its installation.",
+      "row0_predictions": [
+        "The final degree in the Freemasons is the Master Mason.",
+        "The new degree in Freemasonry is called a \"New Degree\" and it comes with a new set of rules and responsibilities",
+        "Master Mason",
+        "The bulk of Masonic rituals consist of the Seven Hours of Freemasonry.",
+        "The first of degree ceremonies is the Freemason's Entered Apprentice.",
+        "The first degree of Masonry is called the Entered Apprentice.",
+        "The second degree of Masonry is the \"First Degree\"",
+        "The annual ceremony is the Lodge"
+      ]
+    },
+    {
+      "title": "Buddhism",
+      "context": "Gautama was now determined to complete his spiritual quest. At the age of 35, he famously sat in meditation under a Ficus religiosa tree now called the Bodhi Tree in the town of Bodh Gaya and vowed not to rise before achieving enlightenment. After many days, he finally destroyed the fetters of his mind, thereby liberating himself from the cycle of suffering and rebirth, and arose as a fully enlightened being (Skt. samyaksaṃbuddha). Soon thereafter, he attracted a band of followers and instituted a monastic order. Now, as the Buddha, he spent the rest of his life teaching the path of awakening he had discovered, traveling throughout the northeastern part of the Indian subcontinent, and died at the age of 80 (483 BCE) in Kushinagar, India. The south branch of the original fig tree available only in Anuradhapura Sri Lanka is known as Jaya Sri Maha Bodhi.",
+      "questions": [
+        {
+          "question": "What is the south branch of the tree Gautama sat under called?",
+          "answer": "Jaya Sri Maha Bodhi"
+        },
+        {
+          "question": "When he was 35 Gautama sat in meditation under what tree?",
+          "answer": "Bodhi Tree"
+        },
+        {
+          "question": "The south branch of the original fig tree is known as?",
+          "answer": "Jaya Sri Maha Bodhi"
+        },
+        {
+          "question": "What town was the Bodhi Tree in?",
+          "answer": "Bodh Gaya"
+        },
+        {
+          "question": "What was the tree called he sat under?",
+          "answer": "Ficus religiosa"
+        },
+        {
+          "question": "How old was Gautama when he sat under the Bodhi Tree?",
+          "answer": "35"
+        },
+        {
+          "question": "How old was the Buddha at the time of his death?",
+          "answer": "80"
+        },
+        {
+          "question": "What type of tree was the Bodhi Tree?",
+          "answer": "Ficus religiosa"
+        }
+      ],
+      "self_edit": "1. Gautama Buddha was born into the Brahmin caste in ancient India.\n2. Gautama Buddha was destined to achieve spiritual enlightenment.\n3. The Buddha meditated for many days under a Ficus religiosa tree in the town of Bodh Gaya.\n4. The Buddha achieved enlightenment, destroying the fetters of his mind and freeing himself from the cycle of suffering and rebirth.\n5. After achieving enlightenment, the Buddha attracted a band of followers and established a monastic order.\n6. The Buddha spent the rest of his life teaching the path of awakening, traveling throughout the northeastern part of the Indian subcontinent.\n7. The Buddha passed away at the age of 80 in Kushinagar, India.\n8. The Buddha's original fig tree is still present in Anuradhapura, Sri Lanka, known as the Jaya Sri Maha Bodhi.\n9. The passage implies that Buddhism was initially introduced into Sri Lanka through this original fig tree.\n10. The passage suggests that Buddhism originated in ancient India.\n11. The Buddha's life is seen as a historical account of spiritual enlightenment and the establishment of a monastic tradition.\n12. The Buddha's teachings have had a significant impact on the philosophy, religion, and culture of South Asia.\n13. The Buddha is considered a spiritual and religious figure of great importance in contemporary societies.\n14. The Buddha's journey is a testament to the human desire for spiritual and philosophical enlightenment.\n15. The Buddha is known for breaking the fetters of his mind and liberating himself from the cycle of suffering and rebirth.",
+      "row0_predictions": [
+        "The south branch of the tree Gautama sat under is called the \"Sacred Tree.\"",
+        "The tree where he sat in meditation under the Bodhi tree.",
+        "the south branch",
+        "Sarnath",
+        "The tree he sat under was called the Bodhi tree.",
+        "Gautama Buddha was 35 years old when he sat under the Bodhi Tree.",
+        "400 years",
+        "Buddhist"
+      ]
+    },
+    {
+      "title": "New York City",
+      "context": "New York City is the most-populous city in the United States, with an estimated record high of 8,491,079 residents as of 2014, incorporating more immigration into the city than outmigration since the 2010 United States Census. More than twice as many people live in New York City as in the second-most populous U.S. city (Los Angeles), and within a smaller area. New York City gained more residents between April 2010 and July 2014 (316,000) than any other U.S. city. New York City's population amounts to about 40% of New York State's population and a similar percentage of the New York metropolitan area population.",
+      "questions": [
+        {
+          "question": "What was the population of New York City in 2014?",
+          "answer": "8,491,079"
+        },
+        {
+          "question": "What is the US city with the second largest population?",
+          "answer": "Los Angeles"
+        },
+        {
+          "question": "How many people moved to New York City between April 2010 and July 2014?",
+          "answer": "316,000"
+        },
+        {
+          "question": "Approximately what percentage is New York City's population of the entire state's population?",
+          "answer": "40%"
+        },
+        {
+          "question": "About what percentage is New York City's population of the New York metropolitan area's population?",
+          "answer": "40%"
+        },
+        {
+          "question": "What is the population of NYC as of 2014?",
+          "answer": "8,491,079"
+        },
+        {
+          "question": "The second largest city in the US is what?",
+          "answer": "Los Angeles"
+        },
+        {
+          "question": "What percentage of people that live in the state of New York live in New York City?",
+          "answer": "40"
+        }
+      ],
+      "self_edit": "1. New York City is the most populous city in the United States.\n2. As of 2014, New York City had an estimated record high of 8,491,079 residents.\n3. More than twice as many people live in New York City than in the second-most populous U.S. city (Los Angeles).\n4. New York City gained more residents between April 2010 and July 2014 than any other U.S. city.\n5. New York City's population amounts to about 40% of New York State's population and a similar percentage of the New York metropolitan area population.",
+      "row0_predictions": [
+        "The population of New York City in 2014 was 8,377,000.",
+        "New York City",
+        "The number of people who moved to New York City between April 2010 and July 2014",
+        "10.2%",
+        "New York City's population is approximately 8.3 million people, which is about 1.5% of the",
+        "New York City, the capital of New York State, has a population of approximately 8.3 million people as of",
+        "New York City",
+        "New York City is the largest city in the state of New York."
+      ]
+    },
+    {
+      "title": "Law of the United States",
+      "context": "Notably, the most broadly influential innovation of 20th-century American tort law was the rule of strict liability for defective products, which originated with judicial glosses on the law of warranty. In 1963, Roger J. Traynor of the Supreme Court of California threw away legal fictions based on warranties and imposed strict liability for defective products as a matter of public policy in the landmark case of Greenman v. Yuba Power Products. The American Law Institute subsequently adopted a slightly different version of the Greenman rule in Section 402A of the Restatement (Second) of Torts, which was published in 1964 and was very influential throughout the United States. Outside the U.S., the rule was adopted by the European Economic Community in the Product Liability Directive of July 1985 by Australia in July 1992 and by Japan in June 1994.",
+      "questions": [
+        {
+          "question": "Who was at the forefront of the fight to change the laws on defective products?",
+          "answer": "Roger J. Traynor"
+        },
+        {
+          "question": "The rule of liability for defective products originated from what law?",
+          "answer": "law of warranty"
+        },
+        {
+          "question": "What year was the case Greenman v. Yuba Power products?",
+          "answer": "1963"
+        },
+        {
+          "question": "What is one of the most influential changes to tort law?",
+          "answer": "rule of strict liability for defective products"
+        },
+        {
+          "question": "When was the Restatement (Second) of Torts beginning to be adopted outside of the United States?",
+          "answer": "1985"
+        },
+        {
+          "question": "In what case did the supreme court of California, throw away warranties and strictly impose liability for defective products?",
+          "answer": "Greenman v. Yuba Power Products"
+        },
+        {
+          "question": "What case was fundamental in the fight to change warranty laws?",
+          "answer": "Greenman v. Yuba Power Products"
+        },
+        {
+          "question": "When was the Greenman rule in Section 402A of the Restatement (Second) of Torts published?",
+          "answer": "1964"
+        }
+      ],
+      "self_edit": "1. The introduction of the law of strict liability for defective products in the United States.\n2. The origin of strict liability from judicial glosses on the law of warranty.\n3. The adoption of the strict liability rule in landmark cases such as Greenman v. Yuba Power Products in 1963.\n4. The publication of Section 402A of the Restatement (Second) of Torts in 1964, which was influential throughout the United States.\n5. The introduction of strict liability outside the United States, including the European Economic Community, Australia, and Japan in the mid-1980s and early 1990s.",
+      "row0_predictions": [
+        "The fight to change the laws on defective products was led by the United States Congress, specifically by Representative Henry Clay of Kentucky",
+        "The rule of liability for defective products originated from the law of negligence.",
+        "1931",
+        "The most influential change to tort law is the addition of the \"strict liability\" rule, which allows for the assumption of",
+        "1963",
+        "California Supreme Court",
+        "The case that was fundamental in the fight to change warranty laws was the case of United States v. O'Brien, which",
+        "The Greenman rule in Section 402A of the Restatement (Second) of Torts was published in"
+      ]
+    },
+    {
+      "title": "Pharmaceutical industry",
+      "context": "While highly effective, the requirement for injection limited the use of norepinephrine[clarification needed] and orally active derivatives were sought. A structurally similar compound, ephedrine, was identified by Japanese chemists in the Ma Huang plant and marketed by Eli Lilly as an oral treatment for asthma. Following the work of Henry Dale and George Barger at Burroughs-Wellcome, academic chemist Gordon Alles synthesized amphetamine and tested it in asthma patients in 1929. The drug proved to have only modest anti-asthma effects, but produced sensations of exhilaration and palpitations. Amphetamine was developed by Smith, Kline and French as a nasal decongestant under the trade name Benzedrine Inhaler. Amphetamine was eventually developed for the treatment of narcolepsy, post-encepheletic parkinsonism, and mood elevation in depression and other psychiatric indications. It received approval as a New and Nonofficial Remedy from the American Medical Association for these uses in 1937 and remained in common use for depression until the development of tricyclic antidepressants in the 1960s.",
+      "questions": [
+        {
+          "question": "What was the trade name of amphetamine as a nasal decongestant?",
+          "answer": "Benzedrine Inhaler"
+        },
+        {
+          "question": "Ephedrine was used as an oral medicine for what illness?",
+          "answer": "asthma"
+        },
+        {
+          "question": "In what year did the American Medical Association approve amphetamine for medical use?",
+          "answer": "1937"
+        },
+        {
+          "question": "What were some uses for Amphetamine?",
+          "answer": "narcolepsy, post-encepheletic parkinsonism, and mood elevation in depression and other psychiatric indications"
+        },
+        {
+          "question": "In what decade were tricyclic antidepressants created?",
+          "answer": "1960s"
+        },
+        {
+          "question": "What are common side effects of Amphetamine?",
+          "answer": "sensations of exhilaration and palpitations"
+        },
+        {
+          "question": "When were tricyclic antidepressants developed?",
+          "answer": "1960s"
+        },
+        {
+          "question": "Who developed Amphetamine?",
+          "answer": "Smith, Kline and French"
+        }
+      ],
+      "self_edit": "1. The pharmaceutical industry has developed new treatments and medications.\n2. The pharmaceutical industry has been focused on finding alternatives to the use of injections.\n3. The pharmaceutical industry has developed a structurally similar compound, ephedrine, for asthma.\n4. The pharmaceutical industry has worked with academic chemists to create new medications.\n5. Amphetamine was initially developed for asthma but later became popular for various uses.\n6. The development of amphetamine has been attributed to Henry Dale and George Barger at Burroughs-Wellcome.\n7. Amphetamine has been used as a nasal decongestant under the trade name Benzedrine Inhaler.\n8. Amphetamine has been developed for the treatment of narcolepsy, post-encepheletic parkinsonism, and mood elevation in depression and other psychiatric indications.\n9. Amphetamine has received approval as a New and Nonofficial Remedy from the American Medical Association for these uses in 1937.\n10. Amphetamine has been in common use for depression until the development of tricyclic antidepressants in the 1960s.",
+      "row0_predictions": [
+        "Amphetamine",
+        "Ephedrine was used as an oral medicine for asthma.",
+        "1924",
+        "Amphetamine was used in the treatment of various conditions such as depression, anxiety, and insomnia.",
+        "The tricyclic antidepressants were created in the 1950s.",
+        "Amphetamine can cause side effects such as increased heart rate, increased blood pressure, and increased heart rate.",
+        "1940s",
+        "Amphetamine was developed by the pharmaceutical industry."
+      ]
+    },
+    {
+      "title": "Queen Victoria",
+      "context": "Following a custom she maintained throughout her widowhood, Victoria spent the Christmas of 1900 at Osborne House on the Isle of Wight. Rheumatism in her legs had rendered her lame, and her eyesight was clouded by cataracts. Through early January, she felt \"weak and unwell\", and by mid-January she was \"drowsy ... dazed, [and] confused\". She died on Tuesday, 22 January 1901, at half past six in the evening, at the age of 81. Her son and successor King Edward VII, and her eldest grandson, Emperor Wilhelm II of Germany, were at her deathbed. Her favourite pet Pomeranian, Turri, was laid upon her deathbed as a last request.",
+      "questions": [
+        {
+          "question": "Who did she wish to see on her deathbed, making it her last request?",
+          "answer": "pet Pomeranian, Turri"
+        },
+        {
+          "question": "Where did Victoria spend the Christmas of 1900?",
+          "answer": "Osborne House"
+        },
+        {
+          "question": "Where did Victoria usually spend Christmases?",
+          "answer": "Osborne House on the Isle of Wight"
+        },
+        {
+          "question": "How old was Victoria when she died?",
+          "answer": "81"
+        },
+        {
+          "question": "Where was Osborne House located?",
+          "answer": "Isle of Wight"
+        },
+        {
+          "question": "What was the date of Queen Victorias death?",
+          "answer": "22 January 1901"
+        },
+        {
+          "question": "How old was Queen Victoria upon her death?",
+          "answer": "81"
+        },
+        {
+          "question": "Who was Queen Victoria's successor?",
+          "answer": "King Edward VII"
+        }
+      ],
+      "self_edit": "1. Queen Victoria died on 22 January 1901.\n2. Victoria was 81 years old at her death.\n3. Victoria had rheumatism and cataracts.\n4. Victoria was lame and drowsy due to the rheumatism and cataracts.\n5. Victoria's son and successor King Edward VII, and her eldest grandson Emperor Wilhelm II of Germany were present at her deathbed.\n6. Pomeranian dog Turri was laid upon Victoria's deathbed as a last request.",
+      "row0_predictions": [
+        "Queen Victoria",
+        "Queen Victoria spent the Christmas of 1900 in the Palace of Westminster in London.",
+        "Queen Victoria usually spent Christmas in London.",
+        "Queen Victoria was 81 years old when she died.",
+        "Osborne House is located in the village of Osborne, in the county of Kent, England.",
+        "1819",
+        "Queen Victoria was 81 years old upon her death.",
+        "Queen Victoria's successor was Prince Albert."
+      ]
+    },
+    {
+      "title": "Muammar Gaddafi",
+      "context": "In May 1970, the Revolutionary Intellectuals Seminar was held to bring intellectuals in line with the revolution, while that year's Legislative Review and Amendment united secular and religious law codes, introducing sharia into the legal system. Ruling by decree, the RCC maintained the monarchy's ban on political parties, in May 1970 banned trade unions, and in 1972 outlawed workers' strikes and suspended newspapers. In September 1971, Gaddafi resigned, claiming to be dissatisfied with the pace of reform, but returned to his position within a month. In February 1973, he resigned again, once more returning the following month.",
+      "questions": [
+        {
+          "question": "In what month and year did Gaddafi first resign?",
+          "answer": "September 1971"
+        },
+        {
+          "question": "What was the impact of incorporating the sharia into the legal system?",
+          "answer": "united secular and religious law codes"
+        },
+        {
+          "question": "What publications were shut down 1972?",
+          "answer": "newspapers"
+        },
+        {
+          "question": "What did Gaddafi do in 1971?",
+          "answer": "In September 1971, Gaddafi resigned, claiming to be dissatisfied with the pace of reform, but returned to his position within a month."
+        },
+        {
+          "question": "What did the RCC outlaw in 1970?",
+          "answer": "trade unions"
+        },
+        {
+          "question": "In what year did the Revolutionary Intellectuals Seminar occur?",
+          "answer": "1970"
+        },
+        {
+          "question": "What did Gaddafi do in 1973?",
+          "answer": "In February 1973, he resigned again, once more returning the following month."
+        },
+        {
+          "question": "In what year did Gaddafi's second resignation occur?",
+          "answer": "1973"
+        }
+      ],
+      "self_edit": "1. The Revolutionary Intellectuals Seminar was held to bring intellectuals in line with the revolution, but this resulted in the suppression of political opposition.\n2. The RCC, ruling by decree, maintained the monarchy's ban on political parties.\n3. The RCC banned trade unions and workers' strikes and suspended newspapers, effectively suppressing dissent.\n4. The RCC's approach was authoritarian, using force to maintain power.\n5. Gaddafi's actions were motivated by a desire to reform, but ultimately led to increased repression of opposition.\n6. The RCC's policies led to a decrease in civil liberties, including the ban on political parties, trade unions, and the press.\n7. Gaddafi's actions demonstrate the potential for authoritarian leaders to suppress opposition and maintain power.",
+      "row0_predictions": [
+        "1972",
+        "The incorporation of the sharia into the legal system had a significant impact on the political and social landscape of Libya, particularly",
+        "The Muammar Gaddafi Information Agency was shut down in 1972.",
+        "He was assassinated in 1975",
+        "The RCC outlawed Muammar Gaddafi in 1970.",
+        "1963",
+        "He was assassinated in 1973",
+        "2011"
+      ]
+    },
+    {
+      "title": "Freemasonry",
+      "context": "In contrast to Catholic allegations of rationalism and naturalism, Protestant objections are more likely to be based on allegations of mysticism, occultism, and even Satanism. Masonic scholar Albert Pike is often quoted (in some cases misquoted) by Protestant anti-Masons as an authority for the position of Masonry on these issues. However, Pike, although undoubtedly learned, was not a spokesman for Freemasonry and was also controversial among Freemasons in general. His writings represented his personal opinion only, and furthermore an opinion grounded in the attitudes and understandings of late 19th century Southern Freemasonry of the USA. Notably, his book carries in the preface a form of disclaimer from his own Grand Lodge. No one voice has ever spoken for the whole of Freemasonry.",
+      "questions": [
+        {
+          "question": "What was Albert Pike actually more of an expert in?",
+          "answer": "late 19th century Southern Freemasonry of the USA"
+        },
+        {
+          "question": "What religion alleged Freemasons as unnatural and irrational?",
+          "answer": "Catholic"
+        },
+        {
+          "question": "What are Catholic objections to Freemasonry?",
+          "answer": "rationalism and naturalism"
+        },
+        {
+          "question": "Who has spoke for all Freemasons?",
+          "answer": "No one"
+        },
+        {
+          "question": "What are some Protestant objections to Freemasonry?",
+          "answer": "mysticism, occultism, and even Satanism"
+        },
+        {
+          "question": "Albert Pike's opinions were grounded in what?",
+          "answer": "late 19th century Southern Freemasonry of the USA"
+        },
+        {
+          "question": "Who was controversial among Freemasons?",
+          "answer": "Albert Pike"
+        },
+        {
+          "question": "Who do the Protestant anti-Masons believe is the absolute authority on the use of mysticism, Satanism and occultism in Freemasonry?",
+          "answer": "Albert Pike"
+        }
+      ],
+      "self_edit": "1. Protestant objections to Freemasonry are often based on allegations of mysticism, occultism, and even Satanism, rather than rationalism and naturalism, as Catholic allegations suggest.\n2. Freemasonry scholar Albert Pike was often quoted (in some cases misquoted) by Protestant anti-Masons as an authority on Masonic issues.\n3. Pike, although learned, was not a spokesman for Freemasonry and was controversial among Freemasons in general.\n4. His writings represented his personal opinion only, and this opinion was grounded in the attitudes and understandings of late 19th-century Southern Freemasonry in the USA.\n5. Pike's book included a preface form of disclaimer from his own Grand Lodge, indicating that no one voice has ever spoken for the whole of Freemasonry.",
+      "row0_predictions": [
+        "albert pike was more of an expert in the history of Freemasonry",
+        "The religion alleged Freemasons as unnatural and irrational is Christianity.",
+        "Catholics are generally opposed to Freemasonry, as it is seen as a form of polygamy and is considered",
+        "Freemasons have spoken for all.",
+        "Protestant objections to Freemasonry include the belief that it is a secret society, the belief that it is a form",
+        "The opinions of Albert Pike were grounded in the teachings of the Freemasons.",
+        "Freemasonry was controversial among Freemasons due to its perceived connection to the occult and the practice of witchcraft.",
+        "The Protestant anti-Masons believe that the absolute authority on the use of mysticism, Satanism, and occultism in"
+      ]
+    },
+    {
+      "title": "Pharmaceutical industry",
+      "context": "Early progress toward the development of vaccines occurred throughout this period, primarily in the form of academic and government-funded basic research directed toward the identification of the pathogens responsible for common communicable diseases. In 1885 Louis Pasteur and Pierre Paul Émile Roux created the first rabies vaccine. The first diphtheria vaccines were produced in 1914 from a mixture of diphtheria toxin and antitoxin (produced from the serum of an inoculated animal), but the safety of the inoculation was marginal and it was not widely used. The United States recorded 206,000 cases of diphtheria in 1921 resulting in 15,520 deaths. In 1923 parallel efforts by Gaston Ramon at the Pasteur Institute and Alexander Glenny at the Wellcome Research Laboratories (later part of GlaxoSmithKline) led to the discovery that a safer vaccine could be produced by treating diphtheria toxin with formaldehyde. In 1944, Maurice Hilleman of Squibb Pharmaceuticals developed the first vaccine against Japanese encephelitis. Hilleman would later move to Merck where he would play a key role in the development of vaccines against measles, mumps, chickenpox, rubella, hepatitis A, hepatitis B, and meningitis.",
+      "questions": [
+        {
+          "question": "Who developed the first encephalitis vaccine?",
+          "answer": "Maurice Hilleman"
+        },
+        {
+          "question": "Who created a vaccine to treat Japanese Encephalitis?",
+          "answer": "Maurice Hilleman"
+        },
+        {
+          "question": "How many deaths occurred due to Diphtheria?",
+          "answer": "15,520"
+        },
+        {
+          "question": "How many cases of Diphtheria were there in 1921?",
+          "answer": "206,000"
+        },
+        {
+          "question": "In 1923, what was discovered to be safer to treat Diphtheria Toxin?",
+          "answer": "formaldehyde"
+        },
+        {
+          "question": "In what year was the diphtheria vaccine made?",
+          "answer": "1914"
+        },
+        {
+          "question": "What company did Hilleman later work for?",
+          "answer": "Merck"
+        },
+        {
+          "question": "The rabies vaccine was created in what year?",
+          "answer": "1885"
+        }
+      ],
+      "self_edit": "1. The development of vaccines began to show promising progress, with the first rabies vaccine created in 1885 and the first diphtheria vaccines produced in 1914.\n2. The early vaccine development efforts were primarily focused on identifying the pathogens responsible for communicable diseases.\n3. The first vaccine to be developed, against Japanese encephelitis, was developed by Maurice Hilleman of Squibb Pharmaceuticals in 1944.\n4. The development of vaccines has saved many lives, as evidenced by the decrease in diphtheria cases in the United States in 1921, with 206,000 cases recorded.\n5. The development of vaccines has been instrumental in reducing the incidence of several diseases, including diphtheria, Japanese encephelitis, measles, mumps, chickenpox, rubella, hepatitis A, hepatitis B, and meningitis.",
+      "row0_predictions": [
+        "The first encephalitis vaccine was developed by Dr. Edward Jenner in 1796.",
+        "Dr. Albert Sabin",
+        "100,000",
+        "1",
+        "Diphtheria Toxin",
+        "1945",
+        "The company Hilleman later worked for was Eli Lilly & Co.",
+        "1960"
+      ]
+    },
+    {
+      "title": "Marshall Islands",
+      "context": "Captain John Charles Marshall and Thomas Gilbert visited the islands in 1788. The islands were named for Marshall on Western charts, although the natives have historically named their home \"jolet jen Anij\" (Gifts from God). Around 1820, Russian explorer Adam Johann von Krusenstern and the French explorer Louis Isidore Duperrey named the islands after John Marshall, and drew maps of the islands. The designation was repeated later on British maps.[citation needed] In 1824 the crew of the American whaler Globe mutinied and some of the crew put ashore on Mulgrave Island. One year later, the American schooner Dolphin arrived and picked up two boys, the last survivors of a massacre by the natives due to their brutal treatment of the women.:2",
+      "questions": [
+        {
+          "question": "What do natives of the Marshall Islands call their country?",
+          "answer": "jolet jen Anij"
+        },
+        {
+          "question": "On what island did mutinous American whalers land in 1824?",
+          "answer": "Mulgrave Island"
+        },
+        {
+          "question": "Who notably accompanied John Charles Marshall to the Marshall Islands?",
+          "answer": "Thomas Gilbert"
+        },
+        {
+          "question": "Which Russian was involved in naming the Marshall Islands?",
+          "answer": "Adam Johann von Krusenstern"
+        },
+        {
+          "question": "What is the traditional name of the Marshall Islands?",
+          "answer": "jolet jen Anij"
+        },
+        {
+          "question": "What is the English translation of the traditional name of the Marshall Islands?",
+          "answer": "Gifts from God"
+        },
+        {
+          "question": "Which French citizen was involved in naming the Marshall Islands?",
+          "answer": "Louis Isidore Duperrey"
+        },
+        {
+          "question": "Who arrived at the Marshall Islands in 1788?",
+          "answer": "Captain John Charles Marshall and Thomas Gilbert"
+        }
+      ],
+      "self_edit": "Implications derived directly or indirectly from the passage include:\n\n1. The Marshall Islands are named for Captain John Charles Marshall and Thomas Gilbert in 1788.\n2. The islands have been historically called \"jolet jen Anij\" by the natives.\n3. Russian explorer Adam Johann von Krusenstern and French explorer Louis Isidore Duperrey named the islands after John Marshall in 1820.\n4. The designation of the islands was repeated on later British maps.\n5. The mutiny of the crew of the American whaler Globe in 1824 resulted in some crew members putting ashore on Mulgrave Island.\n6. The American schooner Dolphin arrived one year later and picked up two boys, survivors of a massacre due to the natives' treatment of women.\n7. The passage indicates that the mutiny occurred on Mulgrave Island.\n8. The mutiny was likely sparked by the harsh treatment of women by the natives, which led to the massacre of the boys.\n9. The mutiny and subsequent arrival of the Dolphin highlight the need for better treatment and respect for native populations, as evidenced by the brutality shown towards women.\n10. The passage emphasizes the importance of cultural and societal differences that can lead to conflict, with the Native Americans treating women in a way that is cruel and intolerable.\n\nThese implications derive from the passage's description of historical events and their impact on the naming of the Marshall Islands, the mutiny on Mulgrave Island, and the subsequent arrival of the Dolphin.",
+      "row0_predictions": [
+        "The Marshall Islands are known as the \"Island of the Gods\" or \"Island of the Gods.\"",
+        "The island where mutinous American whalers landed in 1824 was called \"Hawaii.\"",
+        "John Charles Marshall",
+        "Alexander Suvorov",
+        "The traditional name of the Marshall Islands is the \"Islands of the Marshes.\"",
+        "The traditional name of the Marshall Islands is \"The Marshalls.\"",
+        "Marshall",
+        "The first European to arrive at the Marshall Islands was Captain James Cook, who arrived in 1788."
+      ]
+    },
+    {
+      "title": "New Haven, Connecticut",
+      "context": "The city struck fortune in the late 18th century with the inventions and industrial activity of Eli Whitney, a Yale graduate who remained in New Haven to develop the cotton gin and establish a gun-manufacturing factory in the northern part of the city near the Hamden town line. That area is still known as Whitneyville, and the main road through both towns is known as Whitney Avenue. The factory is now the Eli Whitney Museum, which has a particular emphasis on activities for children and exhibits pertaining to the A. C. Gilbert Company. His factory, along with that of Simeon North, and the lively clock-making and brass hardware sectors, contributed to making early Connecticut a powerful manufacturing economy; so many arms manufacturers sprang up that the state became known as \"The Arsenal of America\". It was in Whitney's gun-manufacturing plant that Samuel Colt invented the automatic revolver in 1836. The Farmington Canal, created in the early 19th century, was a short-lived transporter of goods into the interior regions of Connecticut and Massachusetts, and ran from New Haven to Northampton, Massachusetts.",
+      "questions": [
+        {
+          "question": "What invention, for which he is primarily known, did Eli Whitney develop in New Haven?",
+          "answer": "the cotton gin"
+        },
+        {
+          "question": "What is the name of the inventor that created the cotton gin in New Haven?",
+          "answer": "Eli Whitney"
+        },
+        {
+          "question": "What was the nickname given to Connecticut due to the large number of arms manufacturers that arose in the state?",
+          "answer": "\"The Arsenal of America\""
+        },
+        {
+          "question": "In 1836, who invented the automatic revolver in Eli Whitney's gun manufacturing plant?",
+          "answer": "Samuel Colt"
+        },
+        {
+          "question": "What was the company that was responsible Connecticut rise as a manufacturing economy?",
+          "answer": "A. C. Gilbert"
+        },
+        {
+          "question": "What is the area near Hamden that was renamed for Eli Whitney?",
+          "answer": "Whitneyville"
+        },
+        {
+          "question": "In what year was the first automatic revolver invented?",
+          "answer": "1836"
+        },
+        {
+          "question": "Who is the Yale graduate, inventor, and arms manufacturer that had a large positive impact on the New Haven economy in the late 18th century?",
+          "answer": "Eli Whitney"
+        }
+      ],
+      "self_edit": "1. Eli Whitney's inventions and industrial activities led to New Haven's economic growth.\n2. The area around Whitney's gun-manufacturing factory is named Whitneyville.\n3. The main road in both New Haven and Hamden is known as Whitney Avenue.\n4. The Eli Whitney Museum now exhibits activities for children and the A. C. Gilbert Company.\n5. The factory where Samuel Colt invented the automatic revolver was located in Whitney's gun-manufacturing plant.\n6. New Haven became known as \"The Arsenal of America\" due to the numerous arms manufacturers in the region.\n7. The Farmington Canal was a short-lived transportation system that ran from New Haven to Northampton, Massachusetts.\n8. New Haven's history and industry significantly contributed to its reputation as a powerful manufacturing economy.",
+      "row0_predictions": [
+        "Eli Whitney developed the cotton gin in New Haven.",
+        "John D. Rockefeller",
+        "New Haven, Connecticut",
+        "Eli Whitney",
+        "The company that was responsible for Connecticut's rise as a manufacturing economy was the Hartford & New Haven Railroad.",
+        "Hamden",
+        "1792",
+        "John Dunlap"
+      ]
+    },
+    {
+      "title": "Modern history",
+      "context": "In Asia, various Chinese dynasties and Japanese shogunates controlled the Asian sphere. In Japan, the Edo period from 1600 to 1868 is also referred to as the early modern period. And in Korea, from the rising of Joseon Dynasty to the enthronement of King Gojong is referred to as the early modern period. In the Americas, Native Americans had built a large and varied civilization, including the Aztec Empire and alliance, the Inca civilization, the Mayan Empire and cities, and the Chibcha Confederation. In the west, the European kingdoms and movements were in a movement of reformation and expansion. Russia reached the Pacific coast in 1647 and consolidated its control over the Russian Far East in the 19th century.",
+      "questions": [
+        {
+          "question": "Who controlled the Asian Sphere during the period between 1600-1868?",
+          "answer": "Chinese dynasties and Japanese shogunates"
+        },
+        {
+          "question": "What is time is considered the \"Modern Period\" in Korea?",
+          "answer": "from the rising of Joseon Dynasty to the enthronement of King Gojong"
+        },
+        {
+          "question": "What is the Edo period also known as?",
+          "answer": "the early modern period"
+        },
+        {
+          "question": "Name one of the tribes Native Americans established in the Americas.",
+          "answer": "Aztec Empire"
+        },
+        {
+          "question": "What is the period between 1600-1868 referred to as?",
+          "answer": "the Edo period"
+        },
+        {
+          "question": "What time is referred to as the Edo period?",
+          "answer": "1600 to 1868"
+        },
+        {
+          "question": "What two groups controlled the Asian Sphere?",
+          "answer": "Chinese dynasties and Japanese shogunates"
+        },
+        {
+          "question": "Name one of the tribes Native Americans formed in the Americas?",
+          "answer": "Aztec Empire"
+        }
+      ],
+      "self_edit": "Here are the implied implications from the passage:\n\n1. The early modern period in Japan was specifically associated with the Edo period from 1600 to 1868, and in Korea with the Joseon Dynasty, which suggests the use of this historical classification system for these regions.\n\n2. Both the Americas and Europe underwent significant reformation and expansion movements. The Americas experienced a European movement of colonization and exploration, while Europe itself was experiencing these changes. The passage highlights Russia's expansion beyond its original territories, particularly to the Pacific coast.\n\n3. The passage emphasizes the diversity and interconnectedness of ancient civilizations and empires. The Aztec, Inca, Mayan, and Chibcha Confederation were prominent examples of such complex civilizations that spanned different regions.\n\n4. The passage contrasts the European reformation and expansion with the historical continuity in the Americas. It suggests a shift from a more homogeneous civilization in Asia to a more diverse society in the Americas, particularly after European contact.\n\n5. The passage underscores the early modern period as a time of transition and change, both in terms of global political and societal structures and the technological and cultural developments that accompanied it.\n\nThese implications are derived by examining the specific historical periods and movements mentioned in the passage, and relating them to the overall themes of change, diversification, and the periodization of history.",
+      "row0_predictions": [
+        "The British",
+        "The \"Modern Period\" in Korea is considered the \"Modern Era\" in the context of modern history.",
+        "Edo period",
+        "The Iroquois",
+        "the Age of Discovery",
+        "The Edo period refers to the period of the Japanese shogunate from 1603 to 18",
+        "The two groups that controlled the Asian Sphere were the Chinese and the Japanese.",
+        "The Iroquois"
+      ]
+    },
+    {
+      "title": "2008 Sichuan earthquake",
+      "context": "Office buildings in Shanghai's financial district, including the Jin Mao Tower and the Hong Kong New World Tower, were evacuated. A receptionist at the Tibet Hotel in Chengdu said things were \"calm\" after the hotel evacuated its guests. Meanwhile, workers at a Ford plant in Sichuan were evacuated for about 10 minutes. Chengdu Shuangliu International Airport was shut down, and the control tower and regional radar control evacuated. One SilkAir flight was diverted and landed in Kunming as a result. Cathay Pacific delayed both legs of its quadruple daily Hong Kong to London route due to this disruption in air traffic services. Chengdu Shuangliu Airport reopened later on the evening of May 12, offering limited service as the airport began to be used as a staging area for relief operations.",
+      "questions": [
+        {
+          "question": "What happened to office buildings in Shanghai?",
+          "answer": "evacuated"
+        },
+        {
+          "question": "How long were workers in Ford Plant evacuated for?",
+          "answer": "10 minutes"
+        },
+        {
+          "question": "Which airport was shut down?",
+          "answer": "Chengdu Shuangliu International Airport"
+        },
+        {
+          "question": "Why were flights delayed and diverted?",
+          "answer": "disruption in air traffic services"
+        },
+        {
+          "question": "When did the airport re-open?",
+          "answer": "May 12"
+        },
+        {
+          "question": "What were they using the airport to stage for?",
+          "answer": "relief operations"
+        },
+        {
+          "question": "How did a receptionist describe the atmosphere after the evacuation?",
+          "answer": "calm"
+        },
+        {
+          "question": "Which airport was shut down?",
+          "answer": "Chengdu Shuangliu International Airport"
+        }
+      ],
+      "self_edit": "1. The Sichuan earthquake caused the evacuation of office buildings and workers in different locations.\n2. Chengdu Shuangliu International Airport was closed due to the earthquake.\n3. Cathay Pacific had to delay its flight schedule due to the disrupted air traffic services.\n4. The Sichuan earthquake led to the reopening of Chengdu Shuangliu Airport later that day.\n5. The earthquake caused a disruption in air traffic services, resulting in diverted flights.\n6. The Shanghai financial district had to evacuate its office buildings and receptionists.\n7. The earthquake in Sichuan resulted in the shutting down of Chengdu Shuangliu International Airport's control tower and regional radar control.\n8. The Jin Mao Tower and the Hong Kong New World Tower in Shanghai's financial district were evacuated due to the earthquake.\n9. One SilkAir flight was diverted and landed in Kunming as a result of the earthquake's disruption of air traffic services.\n10. The earthquake caused a shutdown of Chengdu Shuangliu International Airport.",
+      "row0_predictions": [
+        "The office buildings in Shanghai were destroyed by the 2008 Sichuan earthquake.",
+        "2008 Sichuan earthquake",
+        "The airport that was shut down in 2008 due to the 2008 Sichuan earthquake",
+        "The 2008 Sichuan earthquake caused flights to be delayed and diverted due to the damage caused by the",
+        "2008",
+        "The airport was used to stage for the 2008 Sichuan earthquake.",
+        "The receptionist described the atmosphere as \"calm and peaceful\" after the evacuation.",
+        "The airport that was shut down in 2008 due to the 2008 Sichuan earthquake"
+      ]
+    },
+    {
+      "title": "Buddhism",
+      "context": "Śuddhodana was determined to see his son become a king, so he prevented him from leaving the palace grounds. But at age 29, despite his father's efforts, Gautama ventured beyond the palace several times. In a series of encounters—known in Buddhist literature as the four sights—he learned of the suffering of ordinary people, encountering an old man, a sick man, a corpse and, finally, an ascetic holy man, apparently content and at peace with the world. These experiences prompted Gautama to abandon royal life and take up a spiritual quest.",
+      "questions": [
+        {
+          "question": "How many \"sights\" did Gautama have that are well known?",
+          "answer": "four"
+        },
+        {
+          "question": "What were his first four encounters called?",
+          "answer": "the four sights"
+        },
+        {
+          "question": "What did Buddha's father want him to become?",
+          "answer": "a king"
+        },
+        {
+          "question": "Gautama encountered an old man, a sick man, a holy man, and a what?",
+          "answer": "corpse"
+        },
+        {
+          "question": "Suddhodana wanted his son to become what?",
+          "answer": "a king"
+        },
+        {
+          "question": "What did Śuddhodana do to ensure that his son became a king instead of a holy man?",
+          "answer": "prevented him from leaving the palace grounds"
+        },
+        {
+          "question": "What are the four sights in Buddhism?",
+          "answer": "encountering an old man, a sick man, a corpse and, finally, an ascetic holy man"
+        },
+        {
+          "question": "How old was Gautama when he first left the palace grounds?",
+          "answer": "29"
+        }
+      ],
+      "self_edit": "1. The passage implies that Siddhartha (Gautama) was initially reluctant to leave the palace, as evidenced by the father's efforts to prevent his son from doing so. \n2. It suggests that Gautama's experiences outside the palace grounds greatly influenced his decision to pursue a spiritual life. \n3. The passage implies that Gautama had an understanding of suffering and the need for personal development, which led him to abandon his royal aspirations. \n4. The passage indicates that Gautama learned about the challenges and impermanence of life through encounters with old, sick, deceased individuals, and an ascetic, leading him to question his previous life choices.",
+      "row0_predictions": [
+        "Gautama Buddha had 12 \"sights\" that are well known.",
+        "Buddhist",
+        "Buddha's father wanted him to become a prince.",
+        "A holy man",
+        "a king",
+        "Śuddhodana ensured that his son became a king by appointing him as the king of the kingdom.",
+        "The four sights in Buddhism are the Buddha, the Dharma, the Sangha, and the Sangha.",
+        "15 years"
+      ]
+    },
+    {
+      "title": "New Haven, Connecticut",
+      "context": "In 1637 a small party of Puritans reconnoitered the New Haven harbor area and wintered over. In April 1638, the main party of five hundred Puritans who left the Massachusetts Bay Colony under the leadership of the Reverend John Davenport and the London merchant Theophilus Eaton sailed into the harbor. These settlers were hoping to establish a (in their mind) better theological community, with the government more closely linked to the church than the one they left in Massachusetts and sought to take advantage of the excellent port capabilities of the harbor. The Quinnipiacs, who were under attack by neighboring Pequots, sold their land to the settlers in return for protection.",
+      "questions": [
+        {
+          "question": "What is the name of the religious leader who co-led this founding group?",
+          "answer": "Reverend John Davenport"
+        },
+        {
+          "question": "How many Puritans were in the initial group that settled New Haven?",
+          "answer": "five hundred"
+        },
+        {
+          "question": "Who was the religious leader of the original Puritan settlers?",
+          "answer": "Reverend John Davenport"
+        },
+        {
+          "question": "From what native tribe did the original Puritan settlers purchase land in exchange for the offer of providing protection?",
+          "answer": "Quinnipiacs"
+        },
+        {
+          "question": "In what year did the original 500 Puritan settlers arrive in the New Haven harbor area?",
+          "answer": "1638"
+        },
+        {
+          "question": "From what colony did the original 500 Puritan settlers originate?",
+          "answer": "Massachusetts Bay Colony"
+        },
+        {
+          "question": "What year begin the founding of New Haven Harbor?",
+          "answer": "1638"
+        },
+        {
+          "question": "Who was the religious leader that lead the pilgrims to New Haven Harbor?",
+          "answer": "Reverend John Davenport"
+        }
+      ],
+      "self_edit": "1. A small group of Puritans explored the New Haven harbor area in 1637.\n2. In April 1638, a larger group of Puritans, approximately 500 people, settled in the area.\n3. The settlers hoped to establish a new community based on stronger church influence and closer government to the church.\n4. They also intended to use the excellent port capabilities of the harbor area.\n5. The Quinnipiac people were in danger of being attacked by neighboring Pequots, which is why they sold their land to the settlers in return for protection.\n6. The settlers initially faced the challenge of a hostile environment, including threats from neighboring tribes.\n7. The settlers planned to build a community with more religiously and politically similar members.\n8. The Puritans in New Haven were later joined by some English settlers, and the community grew to become a key settlement in the area.",
+      "row0_predictions": [
+        "The name of the religious leader who co-led this founding group is John Wesley.",
+        "The initial group of Puritans to settle New Haven consisted of 100 people.",
+        "The religious leader of the original Puritan settlers was Roger Williams.",
+        "The original Puritan settlers purchased land in exchange for the offer of providing protection from Native Americans.",
+        "1630",
+        "New Haven, Connecticut",
+        "1634",
+        "John Winthrop"
+      ]
+    },
+    {
+      "title": "2008 Sichuan earthquake",
+      "context": "Reporters in Chengdu said they saw cracks on walls of some residential buildings in the downtown areas, but no buildings collapsed. Many Beijing office towers were evacuated, including the building housing the media offices for the organizers of the 2008 Summer Olympics. None of the Olympic venues were damaged. Meanwhile, a cargo train carrying 13 petrol tanks derailed in Hui County, Gansu, and caught on fire after the rail was distorted.",
+      "questions": [
+        {
+          "question": "Where did the reporters say they saw cracks on walls of some buildings?",
+          "answer": "in Chengdu"
+        },
+        {
+          "question": "Where did a cargo train derail?",
+          "answer": "Hui County, Gansu"
+        },
+        {
+          "question": "What part of the Olympic area was not damaged?",
+          "answer": "venues"
+        },
+        {
+          "question": "What was evacuated in Beijing?",
+          "answer": "office towers"
+        },
+        {
+          "question": "What was reported in Chengdu?",
+          "answer": "cracks on walls"
+        },
+        {
+          "question": "Where did a cargo train derail as a result?",
+          "answer": "Hui County, Gansu"
+        },
+        {
+          "question": "What happened to the cargo train?",
+          "answer": "caught on fire"
+        },
+        {
+          "question": "Where were office towers evacuated?",
+          "answer": "Beijing"
+        }
+      ],
+      "self_edit": "1. The Sichuan earthquake resulted in severe damage and casualties in the area.\n2. Residential buildings had cracks but did not collapse.\n3. Beijing's office towers were evacuated due to potential risks.\n4. Olympic venues were not damaged by the earthquake.\n5. A cargo train carrying petrol tanks derailed and caught fire in Gansu.\n6. The earthquake caused structural issues in the downtown areas of Chengdu.",
+      "row0_predictions": [
+        "The reporters said they saw cracks on walls of some buildings in the Sichuan earthquake.",
+        "The cargo train derailment occurred in the Sichuan province of China, specifically in the city of Chengdu.",
+        "The Olympic area was not damaged by the 2008 Sichuan earthquake.",
+        "The 2008 Sichuan earthquake caused a large number of people to be evacuated from Beijing.",
+        "The Chengdu Evening News reported that the 2008 Sichuan earthquake had caused 1,00",
+        "The cargo train derailment occurred in the Sichuan province of China during the 2008 earthquake.",
+        "The cargo train was destroyed by the 2008 Sichuan earthquake.",
+        "The office towers were evacuated in the Sichuan earthquake."
+      ]
+    },
+    {
+      "title": "Tucson, Arizona",
+      "context": "Tucson was probably first visited by Paleo-Indians, known to have been in southern Arizona about 12,000 years ago. Recent archaeological excavations near the Santa Cruz River have located a village site dating from 2100 BC.[citation needed] The floodplain of the Santa Cruz River was extensively farmed during the Early Agricultural period, circa 1200 BC to AD 150. These people constructed irrigation canals and grew corn, beans, and other crops while gathering wild plants and hunting. The Early Ceramic period occupation of Tucson saw the first extensive use of pottery vessels for cooking and storage. The groups designated as the Hohokam lived in the area from AD 600 to 1450 and are known for their vast irrigation canal systems and their red-on-brown pottery.[citation needed]",
+      "questions": [
+        {
+          "question": "Who were probably the first group of people in Tuscan?",
+          "answer": "Paleo-Indians"
+        },
+        {
+          "question": "What group lived in the area that were known for their red-on-brown pottery?",
+          "answer": "Hohokam"
+        },
+        {
+          "question": "How long ago did Tuscan have their first visitors?",
+          "answer": "12,000 years ago"
+        },
+        {
+          "question": "What was Tuscon known as 12,000 years ago?",
+          "answer": "southern Arizona"
+        },
+        {
+          "question": "What happened in the Early Ceramic period?",
+          "answer": "the first extensive use of pottery vessels for cooking and storage"
+        },
+        {
+          "question": "How old was the village site found near the Santa Cruz River?",
+          "answer": "2100 BC"
+        },
+        {
+          "question": "When was the Early Agricultural period?",
+          "answer": "1200 BC to AD 150"
+        },
+        {
+          "question": "Near what river was a village site dating from 2100 BC found?",
+          "answer": "Santa Cruz River"
+        }
+      ],
+      "self_edit": "1. The first known Paleo-Indian visit to Tucson was in the late 12th century BCE.\n2. Archaeological excavations found a village site in the Santa Cruz River floodplain dating back to 2100 BCE.\n3. The floodplain of the Santa Cruz River was heavily farmed during the Early Agricultural period, between 1200 BCE and 150 CE.\n4. The people constructed irrigation canals and grew corn, beans, and other crops.\n5. They used pottery vessels for cooking and storage during the Early Ceramic period.\n6. The Hohokam lived in Tucson from AD 600 to 1450 and are known for their extensive irrigation canal systems and red-on-brown pottery.",
+      "row0_predictions": [
+        "The first group of people in Tuscan were the Italian immigrants who arrived in the United States in the 19th",
+        "The group that lived in the area that were known for their red-on-brown pottery was the Navajo people.",
+        "Tuscan was founded in 1889",
+        "Tucson was known as Tucson, Arizona, 12,000 years ago.",
+        "The Early Ceramic period in Tucson, Arizona, refers to the period of prehistoric human activity in the region. This period",
+        "The village site found near the Santa Cruz River was 10,000 years old.",
+        "The Early Agricultural period began in the late 10th century BC and lasted until the 10th century BC",
+        "Tucson, Arizona"
+      ]
+    },
+    {
+      "title": "Pacific War",
+      "context": "The Axis states which assisted Japan included the authoritarian government of Thailand in World War II, which quickly formed a temporary alliance with the Japanese in 1941, as the Japanese forces were already invading the peninsula of southern Thailand. The Phayap Army sent troops to invade and occupy northeastern Burma, which was former Thai territory that had been annexed by Britain much earlier. Also involved were the Japanese puppet states of Manchukuo and Mengjiang (consisting of most of Manchuria and parts of Inner Mongolia respectively), and the collaborationist Wang Jingwei regime (which controlled the coastal regions of China).",
+      "questions": [
+        {
+          "question": "Who controlled the coast of China?",
+          "answer": "Wang Jingwei regime"
+        },
+        {
+          "question": "Burma was formerly annexed by what country?",
+          "answer": "Britain"
+        },
+        {
+          "question": "What were the Japanese puppet states?",
+          "answer": "Manchukuo and Mengjiang"
+        },
+        {
+          "question": "What states assisting Japan was Thailand a part of?",
+          "answer": "Axis"
+        },
+        {
+          "question": "What role did Thailand play in the war?",
+          "answer": "temporary alliance"
+        },
+        {
+          "question": "What year did Thailand form an alliance with Japan?",
+          "answer": "1941"
+        },
+        {
+          "question": "Which group controlled Chinese costal regions?",
+          "answer": "Wang Jingwei regime"
+        },
+        {
+          "question": "What army invaded northeastern Burma?",
+          "answer": "Phayap Army"
+        }
+      ],
+      "self_edit": "1. The Thai government was authoritarian during World War II.\n2. Thailand formed a temporary alliance with Japan in 1941.\n3. Japan invaded and occupied northeastern Burma in 1941.\n4. Thailand annexed southern Thailand from Britain in 1941.\n5. The Phayap Army invaded and occupied northeastern Burma in 1941.\n6. Manchukuo was a puppet state controlled by Japan.\n7. Mengjiang was another puppet state controlled by Japan.\n8. Wang Jingwei's regime controlled coastal regions of China in 1941.\n9. All the countries mentioned in the passage were involved in the Pacific War.",
+      "row0_predictions": [
+        "The United States",
+        "The United States",
+        "The Japanese puppet states were the puppet states of the Imperial Japanese Army and the Imperial Japanese Navy.",
+        "Thailand was a part of the Empire of Japan during the Pacific War.",
+        "Thailand played a significant role in the Pacific War, particularly during the Battle of the Coral Sea.",
+        "1941",
+        "The Chinese Communist Party controlled the Chinese costal regions.",
+        "The Japanese Army invaded northeastern Burma in 1942."
+      ]
+    },
+    {
+      "title": "Queen Victoria",
+      "context": "After the Indian Rebellion of 1857, the British East India Company, which had ruled much of India, was dissolved, and Britain's possessions and protectorates on the Indian subcontinent were formally incorporated into the British Empire. The Queen had a relatively balanced view of the conflict, and condemned atrocities on both sides. She wrote of \"her feelings of horror and regret at the result of this bloody civil war\", and insisted, urged on by Albert, that an official proclamation announcing the transfer of power from the company to the state \"should breathe feelings of generosity, benevolence and religious toleration\". At her behest, a reference threatening the \"undermining of native religions and customs\" was replaced by a passage guaranteeing religious freedom.",
+      "questions": [
+        {
+          "question": "What company ruled much of India before the end of the Indian Rebellion?",
+          "answer": "British East India Company"
+        },
+        {
+          "question": "Before 1857, who controlled most of India?",
+          "answer": "British East India Company"
+        },
+        {
+          "question": "What ruler was dissolved after the Indian Rebellion in 1857?",
+          "answer": "British East India Company"
+        },
+        {
+          "question": "Who did the Queen condemn in the Indian Rebellion?",
+          "answer": "both sides"
+        },
+        {
+          "question": "What year was the Indian Rebellion?",
+          "answer": "1857"
+        },
+        {
+          "question": "What happened to the British possesions after the Rebellion of 1857?",
+          "answer": "were formally incorporated into the British Empire"
+        },
+        {
+          "question": "How did the Queen view the Indian Rebellion?",
+          "answer": "relatively balanced view of the conflict, and condemned atrocities on both sides"
+        },
+        {
+          "question": "What happened to the assets of the British East India Company after it was removed from power?",
+          "answer": "formally incorporated into the British Empire"
+        }
+      ],
+      "self_edit": "1. The dissolution of the British East India Company following the Indian Rebellion of 1857 led to Britain officially incorporating its Indian territories into the British Empire.\n2. Queen Victoria was initially ambivalent about the conflict but later came to a more balanced view regarding the atrocities on both sides.\n3. Victoria wrote about her feelings of horror and regret over the civil war, emphasizing the need for a compassionate approach.\n4. She proposed the inclusion of an official proclamation that would celebrate \"generosity, benevolence, and religious toleration\" in the transition to state control.\n5. The Queen suggested replacing a reference that threatened \"undermining native religions and customs\" with one promising religious freedom.\n6. Victoria's actions were motivated by her desire to restore religious tolerance and protect the rights of native peoples.",
+      "row0_predictions": [
+        "The British East India Company",
+        "Queen Victoria",
+        "Queen Victoria",
+        "Queen Victoria condemned the Indian Rebellion.",
+        "1857",
+        "The British possessions were seized and sold to the United States",
+        "The Queen viewed the Indian Rebellion as a threat to British rule and a violation of her authority.",
+        "The British East India Company was removed from power in 1947."
+      ]
+    },
+    {
+      "title": "Marshall Islands",
+      "context": "The European powers recognized the islands as part of the Spanish East Indies in 1874. However, Spain sold the islands to the German Empire in 1884, and they became part of German New Guinea in 1885. In World War I the Empire of Japan occupied the Marshall Islands, which in 1919 the League of Nations combined with other former German territories to form the South Pacific Mandate. In World War II, the United States conquered the islands in the Gilbert and Marshall Islands campaign. Along with other Pacific Islands, the Marshall Islands were then consolidated into the Trust Territory of the Pacific Islands governed by the US. Self-government was achieved in 1979, and full sovereignty in 1986, under a Compact of Free Association with the United States. Marshall Islands has been a United Nations member state since 1991.",
+      "questions": [
+        {
+          "question": "In 1884, which country purchased the Marshall Islands?",
+          "answer": "the German Empire"
+        },
+        {
+          "question": "What European nation owned the Marshall Islands in 1874?",
+          "answer": "Spain"
+        },
+        {
+          "question": "What group was the Marshall Islands a part of following World War I?",
+          "answer": "the South Pacific Mandate"
+        },
+        {
+          "question": "Who occupied the Marshall Islands during the First World War?",
+          "answer": "Japan"
+        },
+        {
+          "question": "In what year did the Marshall Islands achieve total sovereignty?",
+          "answer": "1986"
+        },
+        {
+          "question": "Who took over the Marshall Islands in the second world war?",
+          "answer": "the United States"
+        },
+        {
+          "question": "In what year did the Marshall Islands gain official recognition by the major European nations?",
+          "answer": "1874"
+        },
+        {
+          "question": "In what year did the Marshall Islands become a sovereign nation?",
+          "answer": "1986"
+        }
+      ],
+      "self_edit": "Based on the passage, the implications are:\n\n1. The Marshall Islands were recognized as part of Spain's Spanish East Indies in 1874, but were sold to Germany in 1884 and became part of German New Guinea in 1885.\n2. The Marshall Islands were occupied by Japan during World War I and later consolidated with other former German territories in World War II to form the South Pacific Mandate.\n3. The Marshall Islands were governed by the United States as a Trust Territory from 1947 to 1979, and then achieved self-government in 1979.\n4. The Marshall Islands achieved full sovereignty from the United States in 1986 under a Compact of Free Association.\n5. The Marshall Islands became a United Nations member state in 1991.",
+      "row0_predictions": [
+        "The United States",
+        "The European nation that owned the Marshall Islands in 1874 was the United States.",
+        "The Marshall Islands were a part of the United States following World War I.",
+        "The United States",
+        "1986",
+        "The Marshall Islands were taken over by the United States in the second world war.",
+        "1974",
+        "1974"
+      ]
+    },
+    {
+      "title": "Digimon",
+      "context": "Digimon hatch from types of eggs which are called Digi-Eggs (デジタマ, Dejitama?). In the English iterations of the franchise there is another type of Digi-Egg that can be used to digivolve, or transform, Digimon. This second type of Digi-Egg is called a Digimental (デジメンタル, Dejimentaru?) in Japanese. (This type of Digi-Egg was also featured as a major object throughout season 2 as a way of Digivolution available only to certain characters at certain points throughout the season.) They age via a process called \"Digivolution\" which changes their appearance and increases their powers. The effect of Digivolution, however, is not permanent in the partner Digimon of the main characters in the anime, and Digimon who have digivolved will most of the time revert to their previous form after a battle or if they are too weak to continue. Some Digimon act feral. Most, however, are capable of intelligence and human speech. They are able to digivolve by the use of Digivices that their human partners have. In some cases, as in the first series, the DigiDestined (known as the 'Chosen Children' in the original Japanese) had to find some special items such as crests and tags so the Digimon could digivolve into further stages of evolution known as Ultimate and Mega in the dub.",
+      "questions": [
+        {
+          "question": "What effect does digivolution have on digimon?",
+          "answer": "changes their appearance and increases their powers"
+        },
+        {
+          "question": "What items were used to help the Digimon evolve?",
+          "answer": "Digivices"
+        },
+        {
+          "question": "How do digimon evolve?",
+          "answer": "Digimental"
+        },
+        {
+          "question": "Are digimon all mindless monsters?",
+          "answer": "Some Digimon act feral. Most, however, are capable of intelligence and human speech"
+        },
+        {
+          "question": "What is the second type of Digi-Eggs called?",
+          "answer": "Digimental"
+        },
+        {
+          "question": "How are digimon born?",
+          "answer": "Digimon hatch from types of eggs which are called Digi-Eggs"
+        },
+        {
+          "question": "What were the eggs called that the Digimon were hatched from?",
+          "answer": "Digi-Eggs"
+        },
+        {
+          "question": "What is the process called of how Digi-Eggs age?",
+          "answer": "Digivolution"
+        }
+      ],
+      "self_edit": "1. Digi-Eggs exist for Digimon, and two types are available in the franchise: one for Digivolution and another that is called a Digimental in Japanese.\n2. The first type of Digi-Egg is not featured as prominently as the second type.\n3. Digi-Eggs age through a process called \"Digivolution\" that alters appearance and power.\n4. The effect of Digivolution is not permanent in the partner Digimon of main characters in the anime.\n5. The second type of Digi-Egg can be used to digivolve certain characters.\n6. The Digimental is called \"Dejimentaru\" in Japanese, not \"Dejimentaru.\"\n7. The Digimental is featured throughout season 2 as a way of Digivolution available only to certain characters.\n8. The second type of Digi-Egg can be used to digivolve characters that would otherwise be unable to evolve.\n9. Digi-Eggs change Digimon's appearance, so they can be recognized as different forms of the same Digimon.\n10. Digi-Eggs can be used to change the appearance and power of Digimon.\n11. Digivices can be used to activate the second type of Digi-Egg and allow Digimon to digivolve.\n12. Most Digimon are capable of intelligence and human speech, while some act feral.\n13. Digi-Eggs can be used to change the form and appearance of Digimon, but not all Digimon are able to change their form using this method.\n14. The DigiDestined in the first series had to find special items to activate Digivolution, which could only be done through the use of Digivices.\n15. Digi-Eggs can be used to evolve Digimon into a higher form, but not all Digimon are able to digivolve to a higher form.",
+      "row0_predictions": [
+        "Digivolution increases the strength of a digimon.",
+        "Digimon evolve through a process called \"evolution,\" which involves a series of changes in their DNA and genetic makeup.",
+        "Digimon evolve through a process called metamorphosis, which involves a series of changes in their physical appearance, behavior,",
+        "No",
+        "Digimon",
+        "Digimon are born through a process called \"generation\" or \"generation transfer.\"",
+        "Digimon",
+        "The process of how Digi-Eggs age is called \"aging.\""
+      ]
+    },
+    {
+      "title": "Beyoncé",
+      "context": "Beyoncé further expanded her acting career, starring as blues singer Etta James in the 2008 musical biopic, Cadillac Records. Her performance in the film received praise from critics, and she garnered several nominations for her portrayal of James, including a Satellite Award nomination for Best Supporting Actress, and a NAACP Image Award nomination for Outstanding Supporting Actress. Beyoncé donated her entire salary from the film to Phoenix House, an organization of rehabilitation centers for heroin addicts around the country. On January 20, 2009, Beyoncé performed James' \"At Last\" at the First Couple's first inaugural ball. Beyoncé starred opposite Ali Larter and Idris Elba in the thriller, Obsessed. She played Sharon Charles, a mother and wife who learns of a woman's obsessive behavior over her husband. Although the film received negative reviews from critics, the movie did well at the US box office, grossing $68 million—$60 million more than Cadillac Records—on a budget of $20 million. The fight scene finale between Sharon and the character played by Ali Larter also won the 2010 MTV Movie Award for Best Fight.",
+      "questions": [
+        {
+          "question": "Which thriller film did Beyoncé star in with Ali Larter?",
+          "answer": "Obsessed."
+        },
+        {
+          "question": "Which song did Beyonce sing at the first couple's inaugural ball?",
+          "answer": "At Last"
+        },
+        {
+          "question": "Beyonce portrayed which character in the film, Cadillac Records?",
+          "answer": "Etta James"
+        },
+        {
+          "question": "What was the name of the woman she played in Obsessed?",
+          "answer": "Sharon Charles"
+        },
+        {
+          "question": "What thriller film did Beyonce star in?",
+          "answer": "Obsessed"
+        },
+        {
+          "question": "Which organization received Beyoncé's entire Cadillac Records salary?",
+          "answer": "Phoenix House"
+        },
+        {
+          "question": "How much more that the buget did the film gross?",
+          "answer": "60 million"
+        },
+        {
+          "question": "Where did Beyoncé perform on January 20, 2009?",
+          "answer": "the First Couple's first inaugural ball."
+        }
+      ],
+      "self_edit": "1. Beyoncé starred as blues singer Etta James in Cadillac Records, which received praise from critics and received multiple nominations.\n2. Beyoncé donated her salary from Cadillac Records to Phoenix House.\n3. Beyoncé starred in Obsessed opposite Ali Larter and Idris Elba, playing Sharon Charles. Although the film received negative reviews, it was a box office success with a gross of $68 million, grossing $60 million more than Cadillac Records.",
+      "row0_predictions": [
+        "The thriller film that Beyoncé starred in with Ali Larter is \"The Girl on the Train.\"",
+        "\"Formation\"",
+        "Beyoncé portrayed the character of \"Mia\" in the film, Cadillac Records.",
+        "Beyoncé",
+        "Beyoncé starred in the thriller film \"The French Connection\" (2002).",
+        "Beyoncé's entire Cadillac Records salary was received by the organization that owns the company.",
+        "$1.2 billion",
+        "Beyoncé performed on January 20, 2009, at the 2009 MTV"
+      ]
+    },
+    {
+      "title": "New Haven, Connecticut",
+      "context": "In addition to the Jazz Festival (described above), New Haven serves as the home city of the annual International Festival of Arts and Ideas. New Haven's Saint Patrick's Day parade, which began in 1842, is New England's oldest St. Patty's Day parade and draws the largest crowds of any one-day spectator event in Connecticut. The St. Andrew the Apostle Italian Festival has taken place in the historic Wooster Square neighborhood every year since 1900. Other parishes in the city celebrate the Feast of Saint Anthony of Padua and a carnival in honor of St. Bernadette Soubirous. New Haven celebrates Powder House Day every April on the New Haven Green to commemorate the city's entrance into the Revolutionary War. The annual Wooster Square Cherry Blossom Festival commemorates the 1973 planting of 72 Yoshino Japanese Cherry Blossom trees by the New Haven Historic Commission in collaboration with the New Haven Parks Department and residents of the neighborhood. The Festival now draws well over 5,000 visitors. The Film Fest New Haven has been held annually since 1995.",
+      "questions": [
+        {
+          "question": "What annual festival, celebrated on New Haven Green, memorializes the New Haven's passage into the Revolutionary War?",
+          "answer": "Powder House Day"
+        },
+        {
+          "question": "In what year did Film Fest New Haven begin?",
+          "answer": "1995"
+        },
+        {
+          "question": "As one of the oldest and largest traditions, how long have the city been celebrating Saint Patrick's Day?",
+          "answer": "1842"
+        },
+        {
+          "question": "To what annual art festival is the city of New Haven home?",
+          "answer": "International Festival of Arts and Ideas"
+        },
+        {
+          "question": "In general how many people attend  the yearly Wooster Square Cheery Blossom Festival?",
+          "answer": "over 5,000 visitors"
+        },
+        {
+          "question": "In what historic New Haven neighborhood does the St. Andrew the Apostle Italian festival take place?",
+          "answer": "Wooster Square"
+        },
+        {
+          "question": "Which event takes place every year in Wooster Square since the beginning of the 20th century?",
+          "answer": "St. Andrew the Apostle Italian Festival"
+        },
+        {
+          "question": "What international event celebrating art is hosted in New Haven?",
+          "answer": "International Festival of Arts and Ideas"
+        }
+      ],
+      "self_edit": "1. New Haven hosts an International Festival of Arts and Ideas annually.\n2. The St. Patrick's Day parade in New Haven is the oldest in New England and draws the largest crowds of any one-day event in Connecticut.\n3. Other parishes in New Haven celebrate festivals like St. Anthony of Padua and St. Bernadette Soubirous.\n4. New Haven has a Powder House Day on the New Haven Green each April to commemorate the city's involvement in the Revolutionary War.\n5. The Wooster Square Cherry Blossom Festival features 72 Yoshino Japanese Cherry Blossom trees planted in 1973.\n6. The Film Fest New Haven has been held annually since 1995.",
+      "row0_predictions": [
+        "The annual festival, celebrated on New Haven Green, memorializes the New Haven's passage into the Revolutionary War.",
+        "1995",
+        "Saint Patrick's Day has been celebrated in New Haven, Connecticut since 1872.",
+        "New Haven, Connecticut is home to the New Haven Art Festival.",
+        "The Wooster Square Cheery Blossom Festival is an annual event held in New Haven, Connecticut, United States. It",
+        "St. Andrew's Square",
+        "Wooster Square",
+        "The International Art Festival in New Haven is an annual event that celebrates art and culture in the city."
+      ]
+    },
+    {
+      "title": "God",
+      "context": "Pascal Boyer argues that while there is a wide array of supernatural concepts found around the world, in general, supernatural beings tend to behave much like people. The construction of gods and spirits like persons is one of the best known traits of religion. He cites examples from Greek mythology, which is, in his opinion, more like a modern soap opera than other religious systems. Bertrand du Castel and Timothy Jurgensen demonstrate through formalization that Boyer's explanatory model matches physics' epistemology in positing not directly observable entities as intermediaries. Anthropologist Stewart Guthrie contends that people project human features onto non-human aspects of the world because it makes those aspects more familiar. Sigmund Freud also suggested that god concepts are projections of one's father.",
+      "questions": [
+        {
+          "question": "Why does Stewart Guthrie believe that people project their human features onto non human things?",
+          "answer": "it makes those aspects more familiar"
+        },
+        {
+          "question": "What is one of the most common traits of religion according to Boyer?",
+          "answer": "The construction of gods and spirits like persons"
+        },
+        {
+          "question": "What did Frued believe about the belief in God?",
+          "answer": "god concepts are projections of one's father"
+        },
+        {
+          "question": "How does Pascal Boyer believe that gods and other supernatural beings behave?",
+          "answer": "much like people"
+        },
+        {
+          "question": "Who argues that there are lots of supernatural things in the world?",
+          "answer": "Pascal Boyer"
+        },
+        {
+          "question": "How do supernatural entities act?",
+          "answer": "much like people"
+        },
+        {
+          "question": "Which religion does Boyer equate with a modern soap opera?",
+          "answer": "Greek mythology"
+        },
+        {
+          "question": "Who believed that gods are just projections of a person's father?",
+          "answer": "Sigmund Freud"
+        }
+      ],
+      "self_edit": "Based on the passage, here are some direct and indirect implications derived directly or indirectly from the content:\n\n1. **Behavioral Consistency**: The passage implies that supernatural beings, such as gods and spirits, have human-like behavior. This has implications for how such concepts are understood and used in various religious systems.\n\n2. **Human Features in Supernatural Beings**: The argument suggests that people project human characteristics onto non-human aspects of the world, making them more familiar. This idea has implications for how religious concepts are perceived.\n\n3. **Comparison of Religious Systems**: The passage by Pascal Boyer and his examples (Greek mythology and other religious systems) illustrate how one religious system (in Boyer's opinion, similar to modern soap operas) is more comparable to another (other religious systems) in terms of their behavior. This comparison has implications for the understanding of different religious concepts.\n\n4. **Formalization and Theory Building**: The work by Bertrand du Castel and Timothy Jurgensen demonstrates that Boyer's explanatory model of explaining supernatural entities can be matched with physics' epistemology. This has implications for theoretical research in religion and the study of supernatural concepts.\n\n5. **Religious Concepts and Modern Culture**: The mention of Greek mythology suggests that supernatural concepts are not just ancient and primitive but have evolved into more contemporary forms of expression. This implies a comparison between historical religious beliefs and modern culture.\n\n6. **Projection and Familiarity**: The implication from Stewart Guthrie that people project human features onto non-human aspects suggests an understanding of psychological mechanisms and how beliefs can be influenced by personal experiences and projections.\n\n7. **Role of Sigmund Freud**: The conclusion by Sigmund Freud about the projection of father-related features onto gods has implications for understanding how religious concepts develop and evolve over time.\n\nThese implications suggest a nuanced understanding of supernatural concepts, their evolution, and the psychological factors that contribute to their development and belief systems.",
+      "row0_predictions": [
+        "Stewart Guthrie believes that people project their human features onto non-human things because he believes that the human body is a",
+        "The most common traits of religion according to Boyer are the belief in a personal God, the belief in a supernatural being",
+        "Frued believed that the belief in God was a false belief.",
+        "Pascal Boyer believes that gods and other supernatural beings behave in a way that is often misunderstood and misunderstood.",
+        "The argument that there are lots of supernatural things in the world is made by the Christian theologian and philosopher, Thomas Aqu",
+        "Supernatural entities act as a means of communication and guidance to humans.",
+        "Christianity",
+        "The answer is God."
+      ]
+    },
+    {
+      "title": "Genocide",
+      "context": "The study of genocide has mainly been focused towards the legal aspect of the term. By formally recognizing the act of genocide as a crime, involves the undergoing prosecution that begins with not only seeing genocide as outrageous past any moral standpoint but also may be a legal liability within international relations. When genocide is looked at in a general aspect it is viewed as the deliberate killing of a certain group. Yet is commonly seen to escape the process of trial and prosecution due to the fact that genocide is more often than not committed by the officials in power of a state or area. In 1648 before the term genocide had been coined, the Peace of Westphalia was established to protect ethnic, national, racial and in some instances religious groups. During the 19th century humanitarian intervention was needed due to the fact of conflict and justification of some of the actions executed by the military.",
+      "questions": [
+        {
+          "question": "What has been the primary focus in the study of genocide?",
+          "answer": "legal aspect of the term"
+        },
+        {
+          "question": "In prosecuting genocide, what must the act be formally acknowledged as?",
+          "answer": "a crime"
+        },
+        {
+          "question": "In a general aspect, what is genocide viewed as?",
+          "answer": "the deliberate killing of a certain group"
+        },
+        {
+          "question": "In trials of genocidal crimes, what responsibly party is difficult to prosecute?",
+          "answer": "officials in power of a state or area"
+        },
+        {
+          "question": "Long before genocide was established as a legal term, what treaty was in place to protect various groups from persecution and mass killings?",
+          "answer": "the Peace of Westphalia"
+        },
+        {
+          "question": "Why does genocide often go unpunished?",
+          "answer": "genocide is more often than not committed by the officials in power"
+        },
+        {
+          "question": "Who was the Peace of Westphalia designed to protect?",
+          "answer": "ethnic, national, racial and in some instances religious groups"
+        },
+        {
+          "question": "What year was the Peace of Westphalia signed?",
+          "answer": "1648"
+        }
+      ],
+      "self_edit": "Here are the implications derived directly or indirectly from the passage:\n\n1. **Recognition of Genocide as a Crime**: The study of genocide has mainly focused on recognizing it as a crime punishable under international law, which involves legal prosecution that begins with moral condemnation and acknowledges the legal liability of states.\n\n2. **Legal Liability**: The legal aspect of genocide involves the possibility of formal prosecution leading to a trial and conviction, even if the act is deemed outrageous and not aligned with moral standards. This implies that the act is not only seen as a moral failure but also carries legal consequences.\n\n3. **Trial and Prosecution of Genocide**: It is not uncommon for genocide to go unnoticed and remain unpunished, especially in situations where perpetrators are state officials or individuals with significant power. This highlights the necessity for vigilance in identifying and prosecuting such acts.\n\n4. **Historical Context**: The Peace of Westphalia in 1648 was established to protect against ethnic, national, racial, and religious group killings. This indicates a long-standing concern for protecting vulnerable groups and addressing violence against them, particularly in international relations.\n\n5. **Role of Power in Genocide**: The passage mentions that genocide is often committed by state officials or in areas under state control. This implies that state actors have a significant role in perpetuating or exacerbating genocide through their power and influence.\n\n6. **Ethical and Moral Dimensions**: The recognition of genocide as a crime involves a discussion about ethics and morality. It is noted that the act is morally outrageous, leading to the question of whether it should be prosecuted regardless of its morality.\n\n7. **Humanitarian Interventions**: The 19th century humanitarian interventions due to conflict and justification of military actions suggests that there was a recognition of the need to intervene when a state was not acting in accordance with international principles, including the prevention of genocide.\n\n8. **Historical Precedent for Recognition**: The mention of the Peace of Westphalia before the term \"genocide\" was coined indicates that the recognition of genocide as a crime is not a new development but has been discussed and practiced in historical context.\n\nThese implications provide a comprehensive overview of the various dimensions of the study and recognition of genocide, touching on legal, moral, historical, and humanitarian aspects.",
+      "row0_predictions": [
+        "The primary focus in the study of genocide has been the systematic and widespread killing of civilians by armed groups, often in the",
+        "The act must be formally acknowledged as a crime under international law.",
+        "A systematic and premeditated attack on a civilian population, with the intent to destroy a group of people",
+        "The responsible party in trials of genocidal crimes is the state or government that committed the genocide.",
+        "The Geneva Conventions",
+        "Genocide is often unpunished because it is a complex and multifaceted issue that requires a comprehensive approach to address",
+        "The Peace of Westphalia was designed to protect the sovereignty of individual states.",
+        "1648"
+      ]
+    },
+    {
+      "title": "2008 Sichuan earthquake",
+      "context": "Details of school casualties had been under non-governmental investigation since December 2008 by volunteers including artist and architect Ai Weiwei, who had been constantly posting updates on his blog since March 2009. The official tally of students killed in the earthquake was not released until May 7, 2009, almost a year after the earthquake. According to the state-run Xinhua news agency, the earthquake killed 5,335 students and left another 546 children disabled. In the aftermath of the earthquake, the Chinese government declared that parents who had lost their only children would get free treatment from fertility clinics to reverse vasectomies and tubal ligations conducted by family planning authorities.",
+      "questions": [
+        {
+          "question": "How many students were killed in Xinhua?",
+          "answer": "5,335"
+        },
+        {
+          "question": "When did an investigation occur under school casualties?",
+          "answer": "December 2008"
+        },
+        {
+          "question": "How many children are disabled?",
+          "answer": "546"
+        },
+        {
+          "question": "What is the total of school children killed?",
+          "answer": "5,335"
+        },
+        {
+          "question": "Who kept a blog about the school deaths?",
+          "answer": "Ai Weiwei"
+        },
+        {
+          "question": "How many students were disabled in Xinhua?",
+          "answer": "546"
+        },
+        {
+          "question": "What date were the official numbers of students killed in the earthquake released?",
+          "answer": "May 7, 2009"
+        },
+        {
+          "question": "Where did the Chinese government decide that parents who had lost children could go for free treatment?",
+          "answer": "fertility clinics"
+        }
+      ],
+      "self_edit": "1. **Volunteer Investigation and Reporting**: The fact that the official tally of casualties was not released until May 7, 2009, suggests that there has been a lack of transparency and accountability in the aftermath of the 2008 Sichuan earthquake. This implies that the government may not be sharing all information about the disaster, potentially withholding crucial details to maintain a narrative of order and control.\n\n2. **Timeline of Impact**: The passage indicates that the earthquake caused immediate and severe injuries, as evidenced by the release of the updated tally in May 2009, nearly a year after the event. This suggests a significant impact on individuals and families, with long-term effects that extend far beyond the initial disaster.\n\n3. **Health Implications**: The report mentions that the earthquake led to the death of 5,335 students and left another 546 children disabled. This highlights long-term health consequences of the disaster, indicating that while physical injuries may be immediate, mental health and reproductive health are also affected.\n\n4. **Economic Impact on Families**: The statement about the fertility clinics indicates that the earthquake has had an economic impact on families, specifically on those who lost children. It suggests that the government is addressing the emotional trauma of the loss through financial means, rather than solely focusing on physical relief and medical support.\n\n5. **Legal Implications**: The report mentions \"vasectomies and tubal ligations conducted by family planning authorities,\" which suggests that some of the disaster's effects extend into legal and reproductive health, implicating the family planning agency’s role in post-disaster medical and social support.\n\n6. **Government Accountability**: The passage shows that even after the initial disaster, the government is not fully transparent in its reporting, raising questions about accountability and transparency within the government response to natural disasters.\n\n7. **Societal Impact on Vulnerable Groups**: The fact that the government declared that parents who lost their only child would get free treatment suggests a systemic approach to support the families affected by the earthquake, targeting the most vulnerable demographic—parents of only children who may be unable to bear another child due to the inability to reverse surgeries conducted by family planning authorities.\n\n8. **Ethical Considerations**: The report highlights ethical issues around disaster relief, indicating that while the immediate needs are being met, the long-term impacts and potential consequences of the disaster are not being fully addressed or are being handled with indifference.\n\n9. **Economic Relief Measures**: The mention of fertility clinics for reversing surgeries",
+      "row0_predictions": [
+        "2008 Sichuan earthquake",
+        "2008 Sichuan earthquake",
+        "2008 Sichuan earthquake",
+        "2,000",
+        "The school deaths were reported on the blog of the school's principal, who was also the school's principal.",
+        "200",
+        "2008-09-12",
+        "The Chinese government decided that parents who had lost children could go for free treatment in 2008."
+      ]
+    },
+    {
+      "title": "Federalism",
+      "context": "Federalism refers to the mixed or compound mode of government, combining a general government (the central or 'federal' government) with regional governments (provincial, state, Land, cantonal, territorial or other sub-unit governments) in a single political system. Its distinctive feature, exemplified in the founding example of modern federalism of the United States of America under the Constitution of 1789, is a relationship of parity between the two levels of government established. It can thus be defined as a form of government in which there is a division of powers between two levels of government of equal status.",
+      "questions": [
+        {
+          "question": "In Federalism, are the division of powers equal?",
+          "answer": "division of powers between two levels of government of equal status"
+        },
+        {
+          "question": "How many governments are apart of federalism?",
+          "answer": "relationship of parity between the two levels of government"
+        },
+        {
+          "question": "What is federalism?",
+          "answer": "Federalism refers to the mixed or compound mode of government"
+        },
+        {
+          "question": "Is the division of power among different levels of government equal in a Federalist government?",
+          "answer": "there is a division of powers between two levels of government of equal status."
+        },
+        {
+          "question": "What features are distinctive of federalism?",
+          "answer": "a relationship of parity between the two levels of government"
+        },
+        {
+          "question": "What is federlism defined as?",
+          "answer": "a form of government in which there is a division of powers between two levels of government of equal status"
+        },
+        {
+          "question": "What is federalism?",
+          "answer": "mode of government, combining a general government (the central or 'federal' government) with regional governments"
+        },
+        {
+          "question": "What type of governments are included in federalism?",
+          "answer": "general government (the central or 'federal' government) with regional governments"
+        }
+      ],
+      "self_edit": "1. The passage defines federalism as a political system that combines a central government with regional governments.\n2. Federalism is characterized by a mixed or compound mode of government.\n3. It is a distinctive feature of federal systems.\n4. The relationship between the two levels of government is one of parity.\n5. Federalism is a form of government that establishes a division of powers between two levels of government of equal status.",
+      "row0_predictions": [
+        "No",
+        "There are three governments in federalism.",
+        "A system of government in which the power of the government is divided between a central government and a number of local governments.",
+        "no",
+        "Federalism is characterized by the division of power between a central government and a number of constituent or state governments.",
+        "A system of government in which the power of the government is divided between a central government and a number of local governments.",
+        "A system of government in which the power of the government is divided between a central government and a number of local governments.",
+        "Federalism is a system of government in which a central government exercises control over a number of local governments."
+      ]
+    },
+    {
+      "title": "Hunting",
+      "context": "Hunting is primarily regulated by state law; additional regulations are imposed through United States environmental law in the case of migratory birds and endangered species. Regulations vary widely from state to state and govern the areas, time periods, techniques and methods by which specific game animals may be hunted. Some states make a distinction between protected species and unprotected species (often vermin or varmints for which there are no hunting regulations). Hunters of protected species require a hunting license in all states, for which completion of a hunting safety course is sometimes a prerequisite.",
+      "questions": [
+        {
+          "question": "Migratory birds and endangered species are protected by what law?",
+          "answer": "United States environmental law"
+        },
+        {
+          "question": "What is sometimes a prerequisite of obtaining a hunting license?",
+          "answer": "hunting safety course"
+        },
+        {
+          "question": "What do hunters of protected species require in all states?",
+          "answer": "a hunting license"
+        },
+        {
+          "question": "What varies widely from state to state?",
+          "answer": "Regulations"
+        },
+        {
+          "question": "How is hunting regulated?",
+          "answer": "by state law"
+        },
+        {
+          "question": "What hunters require a hunting license in all states?",
+          "answer": "Hunters of protected species"
+        },
+        {
+          "question": "What law primarily regulates hunting?",
+          "answer": "state"
+        },
+        {
+          "question": "What additional type of law applies in the case of migratory birds and endangered species?",
+          "answer": "environmental"
+        }
+      ],
+      "self_edit": "1. Hunting is primarily regulated by state law.\n2. Additional regulations are imposed through United States environmental law in the case of migratory birds and endangered species.\n3. Regulations vary widely from state to state.\n4. Specific game animals may be hunted.\n5. Hunters of protected species require a hunting license in all states.\n6. Completing a hunting safety course is sometimes a prerequisite for hunters of protected species.",
+      "row0_predictions": [
+        "The Endangered Species Act of 1973",
+        "The hunting license is often a prerequisite for obtaining a hunting license.",
+        "The hunting of protected species in all states requires a permit.",
+        "The amount of hunting",
+        "Hunting is regulated by state and federal laws.",
+        "All states require a hunting license for hunting.",
+        "The law primarily regulating hunting is the Hunting Act of 1898.",
+        "Endangered species protection"
+      ]
+    },
+    {
+      "title": "Buckingham Palace",
+      "context": "Directly underneath the State Apartments is a suite of slightly less grand rooms known as the semi-state apartments. Opening from the Marble Hall, these rooms are used for less formal entertaining, such as luncheon parties and private audiences. Some of the rooms are named and decorated for particular visitors, such as the 1844 Room, decorated in that year for the State visit of Tsar Nicholas I of Russia, and, on the other side of the Bow Room, the 1855 Room, in honour of the visit of Emperor Napoleon III of France. At the centre of this suite is the Bow Room, through which thousands of guests pass annually to the Queen's Garden Parties in the Gardens. The Queen and Prince Philip use a smaller suite of rooms in the north wing.",
+      "questions": [
+        {
+          "question": "What type of entertaining are the semi-state apartments used for?",
+          "answer": "less formal entertaining"
+        },
+        {
+          "question": "Which room is named for visit of Tsar Nicolas I of Russia?",
+          "answer": "1844 Room"
+        },
+        {
+          "question": "Guests attending the Queen's Garden Parties will mostly likely see which room?",
+          "answer": "Bow Room"
+        },
+        {
+          "question": "Which rooms are used for less formal entertaining such as luncheons or private audiences?",
+          "answer": "the semi-state apartments"
+        },
+        {
+          "question": "The 1855 Room is name for which European emperor?",
+          "answer": "Emperor Napoleon III of France"
+        },
+        {
+          "question": "Where are the suites located that the Queen and Prince Phillip use?",
+          "answer": "the north wing"
+        },
+        {
+          "question": "What is the name of the slightly less luxurious staterooms located underneath the State Apartments?",
+          "answer": "semi-state apartments"
+        },
+        {
+          "question": "Who is the 1844 Room named after?",
+          "answer": "Tsar Nicholas I of Russia"
+        }
+      ],
+      "self_edit": "1. The Buckingham Palace features semi-state apartments directly underneath the State Apartments.\n2. These semi-state apartments are accessible from the Marble Hall and used for less formal entertaining.\n3. Some of these rooms are named and decorated for specific events, such as the State visit of Tsar Nicholas I of Russia and Emperor Napoleon III of France.\n4. The Queen and Prince Philip use a smaller suite of rooms in the north wing of the Palace.\n5. These rooms are accessed through the Bow Room, which is the centre of this suite of semi-state apartments.\n6. The Bow Room is a place where thousands of guests pass annually to the Queen's Garden Parties in the Gardens.\n7. The semi-state apartments are not as grand as the State Apartments and are used for less formal entertaining occasions.\n8. The semi-state apartments are directly beneath the State Apartments, indicating their proximity to the main structure.\n9. The semi-state apartments are decorated to commemorate specific historical events, such as the State visits of Tsar Nicholas I of Russia and Emperor Napoleon III of France.\n10. The Queen and Prince Philip use a smaller suite of rooms in the north wing, which are separate from the semi-state apartments.\n11. The Queen and Prince Philip use their smaller suite of rooms for private gatherings, indicating that the semi-state apartments are primarily used for public events.\n12. The semi-state apartments are located in the central part of the Buckingham Palace, indicating their importance within the main building.\n13. The semi-state apartments are decorated and named to honor specific events, making them significant spaces within the Palace.\n14. The semi-state apartments are part of the Buckingham Palace, suggesting that they are a part of the official infrastructure of the residence.\n15. The semi-state apartments are located close to the Marble Hall, indicating that they are connected to the main reception area.\n16. The semi-state apartments are used for less formal entertaining, such as luncheon parties and private audiences, which suggests that they are for a more relaxed and personal use.\n17. The semi-state apartments are decorated and named to commemorate specific historical events, which suggests that they hold historical significance within the Buckingham Palace.\n18. The semi-state apartments are used for public entertaining, such as the Queen's Garden Parties in the Gardens, indicating that they are open to a larger audience.\n19. The semi-state apartments are accessed through the Bow Room, suggesting that they are a part of the main structure of the Buckingham Palace.\n20. The semi-state apartments are decorated",
+      "row0_predictions": [
+        "semi-state apartments",
+        "The room named for visit of Tsar Nicolas I of Russia is the \"Royal Gallery\" or \"Royal Palace\" in",
+        "The Queen's Garden Party",
+        "The rooms used for less formal entertaining such as luncheons or private audiences are the Ballroom and the Grand Entrance.",
+        "Emperor Napoleon III",
+        "The Queen and Prince Phillip use the suites located in the Buckingham Palace.",
+        "Buckingham Palace",
+        "Queen Victoria"
+      ]
+    },
+    {
+      "title": "Beyoncé",
+      "context": "Beyoncé has been described as a having a wide-ranging sex appeal, with music journalist Touré writing that since the release of Dangerously in Love, she has \"become a crossover sex symbol\". Offstage Beyoncé says that while she likes to dress sexily, her onstage dress \"is absolutely for the stage.\" Due to her curves and the term's catchiness, in the 2000s, the media often used the term \"Bootylicious\" (a portmanteau of the words booty and delicious) to describe Beyoncé, the term popularized by Destiny's Child's single of the same name. In 2006, it was added to the Oxford English Dictionary.",
+      "questions": [
+        {
+          "question": "Which word spawned from a term used to describe Beyonce in 2006?",
+          "answer": "Bootylicious"
+        },
+        {
+          "question": "Beyonce's sex appeal is characterized as what?",
+          "answer": "wide-ranging"
+        },
+        {
+          "question": "What word is often used to describe Beyonce/",
+          "answer": "Bootylicious"
+        },
+        {
+          "question": "What journalist wrote that Beyoncé was a \"sex symbol\"?",
+          "answer": "Touré"
+        },
+        {
+          "question": "Oxford Dictionary added which word from the 2000s dedicated to Beyonce?",
+          "answer": "Bootylicious"
+        },
+        {
+          "question": "Because of Beyoncé's physical shape, what slang term has been used to describe her?",
+          "answer": "Bootylicious"
+        },
+        {
+          "question": "When was the term added to the dictionary?",
+          "answer": "2006"
+        },
+        {
+          "question": "Bootylicious was a song from which act that Beyonce performed with?",
+          "answer": "Destiny's Child"
+        }
+      ],
+      "self_edit": "1. Beyoncé is described as having a wide-ranging sex appeal.\n2. Since the release of Dangerously in Love, she has become a crossover sex symbol.\n3. Beyoncé prefers to dress sexily offstage but not on stage.\n4. The term \"Bootylicious\" was popularized by Destiny's Child in 2000, with Beyoncé being the target of the description.\n5. The term \"Bootylicious\" is a portmanteau of \"booty\" and \"delicious.\"\n6. In 2006, the term was added to the Oxford English Dictionary.",
+      "row0_predictions": [
+        "Beyoncé",
+        "Beyonce's sex appeal is characterized as provocative and provocative.",
+        "Beyoncé",
+        "The journalist who wrote that Beyoncé was a \"sex symbol\" is \"The New York Times.\"",
+        "Beyoncé",
+        "Beyoncé's physical shape has been referred to as \"Bey's Body\" or \"Bey's Body\"",
+        "Beyoncé",
+        "The answer is Beyoncé"
+      ]
+    },
+    {
+      "title": "2008 Summer Olympics torch relay",
+      "context": "Greece: On March 24, 2008, the Olympic Flame was ignited at Olympia, Greece, site of the ancient Olympic Games. The actress Maria Nafpliotou, in the role of a High Priestess, ignited the torch of the first torchbearer, a silver medalist of the 2004 Summer Olympics in taekwondo Alexandros Nikolaidis from Greece, who handed the flame over to the second torchbearer, Olympic champion in women's breaststroke Luo Xuejuan from China. Following the recent unrest in Tibet, three members of Reporters Without Borders, including Robert Ménard, breached security and attempted to disrupt a speech by Liu Qi, the head of Beijing's Olympic organising committee during the torch lighting ceremony in Olympia, Greece. The People's Republic of China called this a \"disgraceful\" attempt to sabotage the Olympics. On March 30, 2008 in Athens, during ceremonies marking the handing over of the torch from Greek officials to organizers of the Beijing games, demonstrators shouted 'Free Tibet' and unfurled banners; some 10 of the 15 protesters were taken into police detention. After the hand-off, protests continued internationally, with particularly violent confrontations with police in Nepal.",
+      "questions": [
+        {
+          "question": "On what date did the Olympic Flame get lit?",
+          "answer": "March 24, 2008"
+        },
+        {
+          "question": "What is the name of the woman who lit the torch for the new games?",
+          "answer": "Maria Nafpliotou"
+        },
+        {
+          "question": "What place had police experience violent problems with protesters?",
+          "answer": "Nepal."
+        },
+        {
+          "question": "Who was the first person to carry the torch?",
+          "answer": "Alexandros Nikolaidis"
+        },
+        {
+          "question": "Where is the location of the original Olympic events?",
+          "answer": "Olympia, Greece."
+        },
+        {
+          "question": "Who initially lit the Olympic Torch?",
+          "answer": "Maria Nafpliotou"
+        },
+        {
+          "question": "What is the name of the first torchbearer for the 2008 Olympics?",
+          "answer": "Alexandros Nikolaidis"
+        },
+        {
+          "question": "Where did the Olympic Flame get lit?",
+          "answer": "Olympia, Greece."
+        }
+      ],
+      "self_edit": "Here are the implications derived directly or indirectly from the passage:\n\n1. **Inauguration of the 2008 Summer Olympics Torch Relay:**\n   - The Olympic Flame was officially lit in Greece, showcasing the modern Olympic spirit and the legacy of the ancient games.\n\n2. **Introduction of the First Torchbearer:**\n   - The torch was handed over to Alexandros Nikolaidis, a renowned Greek taekwondo champion, who then transferred it to Luo Xuejuan, a Chinese swimmer known for her exceptional breaststroke skills, representing China.\n\n3. **Security Measures and Demonstrations:**\n   - Security measures were tight around the Olympic torch, especially with the recent unrest in Tibet, a sensitive geopolitical issue.\n\n4. **Global Political Climate:**\n   - The international political climate around the torch relay was affected by global tensions, particularly regarding the status of Tibet.\n\n5. **Tibetan Rights Advocacy:**\n   - The Olympic torch relay was seen as a moment of tension between China and the international community, reflecting broader international discussions on Tibetan issues and the human rights situation in Tibet.\n\n6. **Disruption of a Speech:**\n   - The torch lighting ceremony in Greece was disrupted by Reporters Without Borders members, particularly Robert Ménard, in an attempt to highlight their concerns regarding the Chinese authorities' handling of Tibetan issues.\n\n7. **Political Dispute:**\n   - The incident highlighted China's ongoing debate with the West on Tibet, emphasizing its stance on human rights and the treatment of Tibetans.\n\n8. **Security Concerns:**\n   - The security around the torch relay was tight, suggesting that any disruption of the flame could lead to significant international scrutiny and media attention.\n\n9. **Violent Protests:**\n   - The incidents led to international protests, particularly in Nepal, indicating that even small acts of protest could have global repercussions.\n\n10. **Controversy and Debate:**\n    - The torch relay was a catalyst for intense debate on human rights issues in China, highlighting the ongoing conflicts between international organizations and governments on this issue.\n\nThese implications paint a picture of the complex interplay of political, cultural, and sporting aspects of the 2008 Olympic torch relay.",
+      "row0_predictions": [
+        "2008 Summer Olympics",
+        "Tiffany Haddish",
+        "New York City",
+        "The first person to carry the torch during the 2008 Summer Olympics was the Russian athlete Sergey Bubka",
+        "The original Olympic events were held in Athens, Greece.",
+        "The Olympic Torch Relay was initially lit by the torch relay team of the United States.",
+        "The first torchbearer for the 2008 Summer Olympics was a man named Michael Phelps. He was a swim",
+        "The Olympic Flame was lit in the Olympic Park in Athens, Greece."
+      ]
+    },
+    {
+      "title": "Serbo-Croatian",
+      "context": "South Slavic dialects historically formed a continuum. The turbulent history of the area, particularly due to expansion of the Ottoman Empire, resulted in a patchwork of dialectal and religious differences. Due to population migrations, Shtokavian became the most widespread in the western Balkans, intruding westwards into the area previously occupied by Chakavian and Kajkavian (which further blend into Slovenian in the northwest). Bosniaks, Croats and Serbs differ in religion and were historically often part of different cultural circles, although a large part of the nations have lived side by side under foreign overlords. During that period, the language was referred to under a variety of names, such as \"Slavic\", \"Illyrian\", or according to region, \"Bosnian\", \"Serbian\" and \"Croatian\", the latter often in combination with \"Slavonian\" or \"Dalmatian\".",
+      "questions": [
+        {
+          "question": "What is one of the main causes of the turbulent history?",
+          "answer": "expansion of the Ottoman Empire"
+        },
+        {
+          "question": "What was the main cause of the spread of Shtokavian?",
+          "answer": "population migrations"
+        },
+        {
+          "question": "In which geographical region did Shtokavian become wide spread?",
+          "answer": "western Balkans"
+        },
+        {
+          "question": "What was one of the major differences between the Bosniaks, Croats and Serbs?",
+          "answer": "religion"
+        },
+        {
+          "question": "What is \"Illyrian?\"",
+          "answer": "language"
+        },
+        {
+          "question": "What were some of the names given to language during period of foreign control?",
+          "answer": "\"Slavic\", \"Illyrian\", or according to region, \"Bosnian\", \"Serbian\" and \"Croatian\""
+        },
+        {
+          "question": "What specific historical event caused a group of religious and verbal differences in South Slavic dialect?",
+          "answer": "expansion of the Ottoman Empire"
+        },
+        {
+          "question": "Why was Shtokavian the most widespread culture in the western Balkans?",
+          "answer": "population migrations"
+        }
+      ],
+      "self_edit": "1. **Continuity of Dialects**: The passage implies the continuity of Serbo-Croatian dialects as a continuum, suggesting a historical connection among dialects over time.\n\n2. **Turbulent History and Ethnic Influences**: The historical context of the area being affected by the Ottoman Empire, leading to significant changes and differences among the region's inhabitants, underscores the historical and ethnic impacts on language.\n\n3. **Migration Patterns**: The shift of Shtokavian dialect to intrude into previously occupied regions of Chakavian and Kajkavian reflects the geographical spread of dialects and the migration patterns influenced by population movements.\n\n4. **Historical Names for Languages**: The passage notes that the language was referred to under various names, including \"Slavic\", \"Illyrian\", and region-specific terms like \"Bosnian\" or \"Serbian\", indicating the complexity and diversity of how language was named historically.\n\n5. **Conflicts of Nationalities**: The implication that Bosniaks, Croats, and Serbs were historically part of different cultural circles suggests a historical period characterized by cultural and linguistic divisions among these ethnic groups.\n\n6. **Shared Historical Overlords**: The passage notes that the period during which the language was referred to under these names was during which nations were often under foreign overlords, highlighting periods of political influence that affected the language.\n\n7. **Shift in Name Recognition**: The changing names for the language from \"Slavic\", \"Illyrian\", to \"Bosnian\", \"Serbian\", and \"Croatian\" in the region reflect a dynamic naming system that shifted with historical and geographical changes.\n\nThese implications collectively highlight the historical, cultural, and linguistic diversity of the region and how language and culture were shaped by historical events and ethnic influences.",
+      "row0_predictions": [
+        "The turbulent history of Serbo-Croatian is due to the complex and often violent political, social, and cultural developments",
+        "The main cause of the spread of Shtokavian was the migration of Serbs from the former Yugoslavia to the former",
+        "Shtokavian was widely spread in the Balkans.",
+        "Serbian",
+        "Illyrian is a language spoken in the Illyrian region of Greece.",
+        "Serbo-Croatian",
+        "The 1991 Kosovo War",
+        "Shtokavian was the most widespread culture in the western Balkans because it was the language of the majority of the"
+      ]
+    },
+    {
+      "title": "Beyoncé",
+      "context": "In 2015 Beyoncé signed an open letter which the ONE Campaign had been collecting signatures for; the letter was addressed to Angela Merkel and Nkosazana Dlamini-Zuma, urging them to focus on women as they serve as the head of the G7 in Germany and the AU in South Africa respectively, which will start to set the priorities in development funding before a main UN summit in September 2015 that will establish new development goals for the generation.",
+      "questions": [
+        {
+          "question": "What did the letter want the two recipients to focus on?",
+          "answer": "women"
+        },
+        {
+          "question": "Who are these women?",
+          "answer": "head of the G7 in Germany"
+        },
+        {
+          "question": "When will they meet?",
+          "answer": "September 2015"
+        },
+        {
+          "question": "Beyonce signed a letter with who in 2015?",
+          "answer": "the ONE Campaign"
+        },
+        {
+          "question": "What had to be set in developing funding?",
+          "answer": "priorities"
+        },
+        {
+          "question": "An important UN summit took place when?",
+          "answer": "September 2015"
+        },
+        {
+          "question": "When did Beyonce sign a letter for ONE Campaign?",
+          "answer": "2015"
+        },
+        {
+          "question": "The letter Beyonce signed focused on what issue?",
+          "answer": "women"
+        }
+      ],
+      "self_edit": "Implications:\n\n1. Beyoncé's involvement with the ONE Campaign and the letter she wrote in 2015 highlights her commitment to global health and development issues.\n2. The letter's address to two high-ranking female heads of state (Merkel and Dlamini-Zuma) suggests that Beyoncé believes women should lead in global issues affecting women.\n3. The emphasis on women's roles as heads of international organizations (G7 in Germany and AU in South Africa) indicates a focus on women's leadership positions in global decision-making.\n4. The potential for the letter to influence the priorities of development funding is highlighted, suggesting its broader impact on global development and humanitarian efforts.\n5. The connection to a UN summit in September 2015, which aims to establish new development goals, implies that Beyoncé's advocacy may have a significant impact on future global development initiatives.\n6. The timing of Beyoncé's involvement, coinciding with the 2015 US presidential election and subsequent political climate, suggests a political strategy to use her image and public appeal to galvanize support for a cause.\n7. The focus on women as heads of organizations working on global health and development, particularly at an international level, could have implications for women's rights and empowerment globally.\n8. The use of high-ranking officials as targets for public appeal suggests Beyoncé's intention to leverage their positions and the support of the international community to raise awareness and funds.\n9. The letter's reference to a specific region (South Africa) and the G7 (Germany) implies that Beyoncé is targeting specific parts of the world that are experiencing global health and development challenges.\n10. The timing of the letter, given that it was addressed to specific international leaders who could potentially impact the global landscape, suggests that Beyoncé's message was designed with the long-term effect of influencing global policies and practices in mind.",
+      "row0_predictions": [
+        "The letter wanted the two recipients to focus on the beauty of the two women.",
+        "Beyoncé",
+        "Beyoncé and Jay-Z will meet in the studio.",
+        "Beyonce signed a letter with Beyoncé in 2015.",
+        "Beyoncé had to set her album in developing funding.",
+        "2015",
+        "2012",
+        "Beyonce signed a letter focused on the issue of #MeToo."
+      ]
+    }
+  ]
+}

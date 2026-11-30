@@ -37,11 +37,17 @@ def free_memory(*objs) -> None:
     for o in objs:
         del o
     gc.collect()
-    if torch.backends.mps.is_available():
+    if torch.cuda.is_available():
+        torch.cuda.empty_cache()
+    elif torch.backends.mps.is_available():
         torch.mps.empty_cache()
 
 
 def get_device() -> torch.device:
+    # CUDA added for the NVIDIA GPU. This is the ONLY behavioural change from
+    # the original file, so results stay comparable to the original Mac run.
+    if torch.cuda.is_available():
+        return torch.device("cuda")
     if torch.backends.mps.is_available():
         return torch.device("mps")
     return torch.device("cpu")
@@ -149,7 +155,9 @@ def train_lora_step(
             # alone, which points at an autograd reference cycle that plain
             # refcounting doesn't clear -- gc.collect() breaks it.
             gc.collect()
-            if torch.backends.mps.is_available():
+            if torch.cuda.is_available():
+                torch.cuda.empty_cache()
+            elif torch.backends.mps.is_available():
                 torch.mps.empty_cache()
     model.eval()
     for p in params:
